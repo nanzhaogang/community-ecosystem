@@ -1,18 +1,171 @@
 {
-  "generatedAt": "2026-11-28T21:58:33.862Z",
+  "generatedAt": "2026-11-29T21:59:26.644Z",
   "items": [
+    {
+      "number": 846,
+      "title": "refactor(harness): name the service Profile receipt module",
+      "author": "Dong1017",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-11-29T16:17:12Z",
+      "mergedAt": "2026-11-29T17:22:45Z",
+      "closedAt": "2026-11-29T17:22:45Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "area:harness"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/846"
+    },
+    {
+      "number": 845,
+      "title": "feat(harness): publish live Profile evidence after verified cleanup",
+      "author": "Dong1017",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-11-29T13:39:46Z",
+      "mergedAt": "2026-11-29T14:56:05Z",
+      "closedAt": "2026-11-29T14:56:05Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "area:harness"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/845"
+    },
+    {
+      "number": 844,
+      "title": "Preserve the vLLM provenance guide for legacy package reads",
+      "author": "Dong1017",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-11-29T06:54:10Z",
+      "mergedAt": "2026-11-29T08:46:40Z",
+      "closedAt": "2026-11-29T08:46:41Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "area:knowledge"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/844"
+    },
+    {
+      "number": 843,
+      "title": "Reconcile legacy package receipts against atomic originals",
+      "author": "Dong1017",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-11-29T06:54:10Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 15.087956666666667,
+      "comments": 3,
+      "labels": [
+        "area:knowledge"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/843"
+    },
+    {
+      "number": 842,
+      "title": "Migrate the vLLM-RLT finalization skill to atomic knowledge",
+      "author": "Dong1017",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-11-29T03:34:02Z",
+      "mergedAt": "2026-11-29T08:07:50Z",
+      "closedAt": "2026-11-29T08:07:50Z",
+      "waitingHours": null,
+      "comments": 4,
+      "labels": [
+        "area:knowledge"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/842"
+    },
+    {
+      "number": 841,
+      "title": "Preserve AFD P2P engine knowledge in the atomic candidate",
+      "author": "Dong1017",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-11-29T03:12:16Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 18.78629,
+      "comments": 1,
+      "labels": [
+        "area:knowledge"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/841"
+    },
+    {
+      "number": 840,
+      "title": "knowledge: migrate DeepInfer verification and scheduling checkouts",
+      "author": "Dong1017",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-11-28T23:44:55Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 22.242123333333332,
+      "comments": 3,
+      "labels": [
+        "area:knowledge"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/840"
+    },
+    {
+      "number": 839,
+      "title": "knowledge: migrate MLX-LM generation cache lifecycle",
+      "author": "Dong1017",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-11-28T23:44:54Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 22.24240111111111,
+      "comments": 4,
+      "labels": [
+        "area:knowledge"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/839"
+    },
+    {
+      "number": 838,
+      "title": "knowledge: migrate the LMCache KV tier checkout",
+      "author": "Dong1017",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-11-28T23:11:17Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 22.802678888888888,
+      "comments": 2,
+      "labels": [
+        "area:knowledge"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/838"
+    },
     {
       "number": 837,
       "title": "refactor(harness): name Executor entry and capture modules directly",
       "author": "Dong1017",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-11-28T20:31:13Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 1.455795,
-      "comments": 2,
+      "mergedAt": "2026-11-28T22:52:42Z",
+      "closedAt": "2026-11-28T22:52:42Z",
+      "waitingHours": null,
+      "comments": 3,
       "labels": [
         "area:harness"
       ],
@@ -23,13 +176,13 @@
       "title": "knowledge: retain v0.3.4 task originals for package reads",
       "author": "Dong1017",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-11-28T20:00:14Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 1.972183888888889,
-      "comments": 1,
+      "mergedAt": "2026-11-29T02:04:43Z",
+      "closedAt": "2026-11-29T02:04:44Z",
+      "waitingHours": null,
+      "comments": 2,
       "labels": [
         "area:knowledge"
       ],
@@ -45,7 +198,7 @@
       "createdAt": "2026-11-28T19:28:30Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 2.501072777777778,
+      "waitingHours": 26.515734444444444,
       "comments": 0,
       "labels": [
         "area:knowledge"
@@ -57,13 +210,13 @@
       "title": "knowledge: migrate ComfyUI Engine originals",
       "author": "Dong1017",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-11-28T18:29:18Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 3.4877394444444443,
-      "comments": 1,
+      "mergedAt": "2026-11-29T02:04:16Z",
+      "closedAt": "2026-11-29T02:04:16Z",
+      "waitingHours": null,
+      "comments": 2,
       "labels": [
         "area:knowledge"
       ],
@@ -108,13 +261,13 @@
       "title": "Bind legacy package resources to sealed knowledge atoms",
       "author": "Dong1017",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-11-28T17:45:50Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 4.212183888888889,
-      "comments": 1,
+      "mergedAt": "2026-11-29T00:57:20Z",
+      "closedAt": "2026-11-29T00:57:20Z",
+      "waitingHours": null,
+      "comments": 2,
       "labels": [
         "area:knowledge"
       ],
@@ -125,13 +278,13 @@
       "title": "knowledge: migrate Local Dream to atomic knowledge",
       "author": "Dong1017",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-11-28T16:56:42Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 5.031072777777778,
-      "comments": 1,
+      "mergedAt": "2026-11-29T00:56:55Z",
+      "closedAt": "2026-11-29T00:56:55Z",
+      "waitingHours": null,
+      "comments": 2,
       "labels": [
         "area:knowledge"
       ],
@@ -142,13 +295,13 @@
       "title": "feat(harness): retain immutable profile evidence for offline replay",
       "author": "Dong1017",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-11-28T16:04:23Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 5.903017222222222,
-      "comments": 5,
+      "mergedAt": "2026-11-29T12:40:13Z",
+      "closedAt": "2026-11-29T12:40:13Z",
+      "waitingHours": null,
+      "comments": 10,
       "labels": [
         "area:harness"
       ],
@@ -211,13 +364,13 @@
       "title": "feat(apps): switch public session and evidence commands",
       "author": "Dong1017",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-11-28T14:06:39Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 7.865239444444445,
-      "comments": 6,
+      "mergedAt": "2026-11-28T23:56:59Z",
+      "closedAt": "2026-11-28T23:56:59Z",
+      "waitingHours": null,
+      "comments": 7,
       "labels": [
         "area:apps"
       ],
@@ -233,7 +386,7 @@
       "createdAt": "2026-11-28T12:20:16Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 9.638295,
+      "waitingHours": 33.65295666666667,
       "comments": 0,
       "labels": [
         "area:knowledge"
@@ -475,7 +628,7 @@
       "createdAt": "2026-11-28T05:23:06Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 16.59107277777778,
+      "waitingHours": 40.605734444444444,
       "comments": 1,
       "labels": [
         "area:knowledge"
@@ -487,12 +640,12 @@
       "title": "knowledge: atomize Project Maya engine checkout",
       "author": "Dong1017",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-11-28T04:06:24Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 17.86940611111111,
+      "mergedAt": "2026-11-29T17:32:15Z",
+      "closedAt": "2026-11-29T17:32:15Z",
+      "waitingHours": null,
       "comments": 1,
       "labels": [
         "area:knowledge"
@@ -521,13 +674,13 @@
       "title": "Preserve mistral.rs engine knowledge in the atomic candidate",
       "author": "Dong1017",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-11-28T03:12:10Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 18.773295,
-      "comments": 4,
+      "mergedAt": "2026-11-29T03:49:15Z",
+      "closedAt": "2026-11-29T03:49:15Z",
+      "waitingHours": null,
+      "comments": 5,
       "labels": [
         "area:knowledge"
       ],
@@ -555,13 +708,13 @@
       "title": "Read pinned installed knowledge from the public CLI",
       "author": "Dong1017",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-11-28T02:11:33Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 19.783572777777778,
-      "comments": 6,
+      "mergedAt": "2026-11-29T09:59:31Z",
+      "closedAt": "2026-11-29T09:59:31Z",
+      "waitingHours": null,
+      "comments": 14,
       "labels": [
         "area:knowledge",
         "area:apps"
@@ -578,7 +731,7 @@
       "createdAt": "2026-11-28T01:34:50Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 20.39551722222222,
+      "waitingHours": 44.410178888888886,
       "comments": 0,
       "labels": [
         "area:benchmark"
@@ -765,7 +918,7 @@
       "createdAt": "2026-11-27T17:42:05Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 28.274683888888887,
+      "waitingHours": 52.289345555555556,
       "comments": 7,
       "labels": [
         "area:knowledge"
@@ -799,7 +952,7 @@
       "createdAt": "2026-11-27T16:04:52Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 29.894961666666667,
+      "waitingHours": 53.909623333333336,
       "comments": 1,
       "labels": [
         "area:apps"
@@ -833,7 +986,7 @@
       "createdAt": "2026-11-27T13:14:15Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 32.738572777777776,
+      "waitingHours": 56.753234444444445,
       "comments": 3,
       "labels": [
         "area:usability",
@@ -851,7 +1004,7 @@
       "createdAt": "2026-11-27T12:17:20Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 33.68718388888889,
+      "waitingHours": 57.70184555555556,
       "comments": 10,
       "labels": [
         "area:harness"
@@ -953,7 +1106,7 @@
       "createdAt": "2026-11-27T10:27:40Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 35.514961666666665,
+      "waitingHours": 59.52962333333333,
       "comments": 1,
       "labels": [
         "area:harness"
@@ -1005,7 +1158,7 @@
       "createdAt": "2026-11-27T09:05:32Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 36.883850555555554,
+      "waitingHours": 60.89851222222222,
       "comments": 1,
       "labels": [
         "area:knowledge"
@@ -1022,7 +1175,7 @@
       "createdAt": "2026-11-27T09:05:30Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 36.88440611111111,
+      "waitingHours": 60.89906777777778,
       "comments": 1,
       "labels": [
         "area:harness",
@@ -1041,7 +1194,7 @@
       "createdAt": "2026-11-27T09:05:19Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 36.88746166666667,
+      "waitingHours": 60.902123333333336,
       "comments": 1,
       "labels": [
         "area:knowledge"
@@ -1058,7 +1211,7 @@
       "createdAt": "2026-11-27T09:05:16Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 36.888295,
+      "waitingHours": 60.90295666666667,
       "comments": 1,
       "labels": [
         "area:harness"
@@ -1247,7 +1400,7 @@
       "createdAt": "2026-11-27T03:37:33Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 42.35023944444445,
+      "waitingHours": 66.36490111111111,
       "comments": 8,
       "labels": [
         "area:harness",
@@ -1302,8 +1455,8 @@
       "createdAt": "2026-11-27T01:48:09Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 44.17357277777778,
-      "comments": 8,
+      "waitingHours": 68.18823444444445,
+      "comments": 12,
       "labels": [
         "area:knowledge"
       ],
@@ -1889,7 +2042,7 @@
       "createdAt": "2026-11-25T16:31:17Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 77.4546838888889,
+      "waitingHours": 101.46934555555555,
       "comments": 0,
       "labels": [
         "area:harness"
@@ -1906,7 +2059,7 @@
       "createdAt": "2026-11-25T13:51:34Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 80.11662833333334,
+      "waitingHours": 104.13129,
       "comments": 0,
       "labels": [
         "area:harness"
@@ -2076,12 +2229,12 @@
       "title": "test: add a three-round Qwen-Image optimization E2E case on Ascend A2",
       "author": "zengchuang-hw",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-11-25T08:22:33Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 85.60023944444444,
+      "mergedAt": "2026-11-29T14:44:24Z",
+      "closedAt": "2026-11-29T14:44:24Z",
+      "waitingHours": null,
       "comments": 8,
       "labels": [
         "kind:task",
@@ -2152,7 +2305,7 @@
       "createdAt": "2026-11-25T06:25:46Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 87.54662833333333,
+      "waitingHours": 111.56129,
       "comments": 1,
       "labels": [
         "kind:task",
@@ -2206,7 +2359,7 @@
       "createdAt": "2026-11-25T04:08:54Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 89.82773944444445,
+      "waitingHours": 113.84240111111112,
       "comments": 5,
       "labels": [
         "kind:task",
@@ -3695,7 +3848,7 @@
       "createdAt": "2026-11-20T03:07:07Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 210.85746166666667,
+      "waitingHours": 234.87212333333332,
       "comments": 12,
       "labels": [
         "kind:task",
@@ -3784,7 +3937,7 @@
       "createdAt": "2026-11-19T15:29:33Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 222.48357277777777,
+      "waitingHours": 246.49823444444445,
       "comments": 2,
       "labels": [
         "kind:task",
@@ -3891,8 +4044,8 @@
       "createdAt": "2026-11-19T07:30:44Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 230.46385055555555,
-      "comments": 69,
+      "waitingHours": 254.47851222222224,
+      "comments": 71,
       "labels": [
         "kind:task",
         "area:knowledge"
@@ -4034,8 +4187,8 @@
       "createdAt": "2026-11-18T16:51:04Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 245.12496166666668,
-      "comments": 14,
+      "waitingHours": 269.13962333333336,
+      "comments": 16,
       "labels": [
         "kind:task",
         "area:knowledge"
@@ -4177,7 +4330,7 @@
       "createdAt": "2026-11-18T06:52:41Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 255.0980172222222,
+      "waitingHours": 279.11267888888887,
       "comments": 3,
       "labels": [
         "kind:task",
@@ -4303,7 +4456,7 @@
       "createdAt": "2026-11-17T09:31:07Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 276.4574616666667,
+      "waitingHours": 300.47212333333334,
       "comments": 12,
       "labels": [
         "kind:task",
@@ -5588,7 +5741,7 @@
       "createdAt": "2026-11-04T08:41:20Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 589.2871838888889,
+      "waitingHours": 613.3018455555556,
       "comments": 3,
       "labels": [
         "kind:task",
@@ -5750,7 +5903,7 @@
       "createdAt": "2026-11-03T04:59:34Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 616.983295,
+      "waitingHours": 640.9979566666667,
       "comments": 27,
       "labels": [
         "kind:task",
