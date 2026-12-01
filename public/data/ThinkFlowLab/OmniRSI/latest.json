@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-11-29T21:59:26.644Z",
+  "generatedAt": "2026-12-01T05:21:42.699Z",
   "repo": {
-    "stars": 140,
-    "forks": 41,
+    "stars": 160,
+    "forks": 44,
     "watchers": 0,
-    "openIssuesAndPrs": 101
+    "openIssuesAndPrs": 122
   },
   "contributors": {
-    "total": 31,
-    "activeLast30d": 26,
-    "newLast30d": 18,
+    "total": 33,
+    "activeLast30d": 28,
+    "newLast30d": 19,
     "composition": {
       "internal": 3,
-      "external": 28,
+      "external": 30,
       "unknown": 0
     }
   },
   "pulls": {
-    "total": 562,
-    "open": 32,
-    "merged": 503,
-    "closedUnmerged": 27,
+    "total": 599,
+    "open": 41,
+    "merged": 530,
+    "closedUnmerged": 28,
     "composition": {
-      "internal": 56,
-      "external": 506,
+      "internal": 60,
+      "external": 539,
       "unknown": 0
     }
   },
   "issues": {
-    "total": 284,
-    "open": 69,
-    "closed": 215,
+    "total": 307,
+    "open": 81,
+    "closed": 226,
     "composition": {
-      "internal": 41,
-      "external": 242,
+      "internal": 42,
+      "external": 264,
       "unknown": 1
     },
     "longOpen": {
       "thresholdDays": 30,
-      "count": 8,
+      "count": 10,
       "items": [
         {
           "number": 3,
           "title": "Acceptance: Qwen-Image-2.1-Turbo / B300×4 campaign",
           "author": "hsliuustc0106",
           "createdAt": "2026-10-11T00:56:41Z",
-          "waitingHours": 1197.0460122222223,
+          "waitingHours": 1228.417138611111,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/3"
         },
         {
@@ -53,7 +53,7 @@
           "title": "task: add MLX backend discovery and seed source-grounded MLX knowledge for Apple Silicon",
           "author": "shihongzhi",
           "createdAt": "2026-10-19T16:47:16Z",
-          "waitingHours": 989.2029566666666,
+          "waitingHours": 1020.5740830555555,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/38"
         },
         {
@@ -61,7 +61,7 @@
           "title": "[Roadmap] InferRSI: reusable knowledge, verifiable inference optimization",
           "author": "Dong1017",
           "createdAt": "2026-10-21T09:21:03Z",
-          "waitingHours": 948.6399011111112,
+          "waitingHours": 980.0110275,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/61"
         },
         {
@@ -69,7 +69,7 @@
           "title": "acceptance: Qwen3-TTS 0.6B C1 RTF optimization on RTX 4090",
           "author": "godnight",
           "createdAt": "2026-10-21T17:25:47Z",
-          "waitingHours": 940.5610122222222,
+          "waitingHours": 971.9321386111111,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/75"
         },
         {
@@ -77,7 +77,7 @@
           "title": "[Tracking] SearchSpace distillation coverage and knowledge consolidation",
           "author": "Dong1017",
           "createdAt": "2026-10-22T12:34:08Z",
-          "waitingHours": 921.4218455555556,
+          "waitingHours": 952.7929719444444,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/91"
         },
         {
@@ -85,7 +85,7 @@
           "title": "[Research Radar] AI inference performance & RSI — daily categorized insights",
           "author": "david6666666",
           "createdAt": "2026-10-27T08:32:26Z",
-          "waitingHours": 805.4501788888889,
+          "waitingHours": 836.8213052777778,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/177"
         },
         {
@@ -93,7 +93,7 @@
           "title": "task: pre-registered campaign on experience and context compaction for agents on the #75 task (Qwen3-TTS 0.6B, RTX 4090), with exploratory results",
           "author": "ZX271848",
           "createdAt": "2026-10-28T10:49:34Z",
-          "waitingHours": 779.1646233333333,
+          "waitingHours": 810.5357497222222,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/220"
         },
         {
@@ -101,8 +101,24 @@
           "title": "task: parallel optimization rounds with orthogonal lanes for multi-agent harnesses",
           "author": "david6666666",
           "createdAt": "2026-10-29T07:50:06Z",
-          "waitingHours": 758.1557344444444,
+          "waitingHours": 789.5268608333333,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/249"
+        },
+        {
+          "number": 289,
+          "title": "[RFC] Integrate AISBench as an optional benchmark tool",
+          "author": "wuhang2014",
+          "createdAt": "2026-10-31T09:39:40Z",
+          "waitingHours": 739.7007497222222,
+          "url": "https://github.com/InferMatrixLab/InferRSI/issues/289"
+        },
+        {
+          "number": 295,
+          "title": "[Draft RFC / Experimental] Async Workbench：独立 manager 与 loop worker 的上下文和生命周期",
+          "author": "Dong1017",
+          "createdAt": "2026-11-01T01:56:59Z",
+          "waitingHours": 723.4121386111111,
+          "url": "https://github.com/InferMatrixLab/InferRSI/issues/295"
         }
       ]
     }

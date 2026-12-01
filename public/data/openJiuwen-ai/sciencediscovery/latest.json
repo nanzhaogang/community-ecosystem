@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T21:59:26.644Z",
+  "generatedAt": "2026-12-01T05:21:42.699Z",
   "repo": {
-    "stars": 305,
+    "stars": 306,
     "forks": 43,
     "watchers": 1,
-    "openIssuesAndPrs": 115
+    "openIssuesAndPrs": 144
   },
   "contributors": {
     "total": 32,
@@ -17,24 +17,24 @@
     }
   },
   "pulls": {
-    "total": 940,
-    "open": 54,
-    "merged": 714,
-    "closedUnmerged": 172,
+    "total": 978,
+    "open": 68,
+    "merged": 737,
+    "closedUnmerged": 173,
     "composition": {
-      "internal": 582,
-      "external": 196,
-      "unknown": 162
+      "internal": 599,
+      "external": 197,
+      "unknown": 182
     }
   },
   "issues": {
-    "total": 665,
-    "open": 61,
-    "closed": 604,
+    "total": 703,
+    "open": 76,
+    "closed": 627,
     "composition": {
-      "internal": 449,
-      "external": 187,
-      "unknown": 29
+      "internal": 484,
+      "external": 188,
+      "unknown": 31
     },
     "longOpen": {
       "thresholdDays": 30,
@@ -45,7 +45,7 @@
           "title": "[Feature] Notify users of new releases, and support self-update",
           "author": "Birfy",
           "createdAt": "2026-09-16T09:28:26Z",
-          "waitingHours": 1788.5168455555556,
+          "waitingHours": 1819.8879719444444,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/32"
         },
         {
@@ -53,7 +53,7 @@
           "title": "[Feature] Support general cloud compute as a third remote job mode",
           "author": "Birfy",
           "createdAt": "2026-09-16T09:28:29Z",
-          "waitingHours": 1788.5160122222221,
+          "waitingHours": 1819.8871386111111,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/33"
         },
         {
@@ -61,7 +61,7 @@
           "title": "[Feature] RSI — evolve the agent's own harness against a task dataset, reusing the agentdescent search",
           "author": "Birfy",
           "createdAt": "2026-09-17T00:50:20Z",
-          "waitingHours": 1773.1518455555556,
+          "waitingHours": 1804.5229719444444,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/54"
         },
         {
@@ -69,7 +69,7 @@
           "title": "[Feature] Reuse JiuwenSwarm backend - sub-task: artifact / provenance / CAS service (including papers)",
           "author": "Birfy",
           "createdAt": "2026-09-20T11:25:35Z",
-          "waitingHours": 1690.5643455555555,
+          "waitingHours": 1721.9354719444445,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/98"
         },
         {
@@ -77,7 +77,7 @@
           "title": "[Rfc] Evaluate native JiuwenSwarm multi-agent orchestration versus the current platform task integration",
           "author": "zy95-12",
           "createdAt": "2026-09-22T12:03:57Z",
-          "waitingHours": 1641.924901111111,
+          "waitingHours": 1673.2960275,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/141"
         },
         {
@@ -85,7 +85,7 @@
           "title": "[Feature] Reduce real research memory footprint for personal machines: worker peaks reach 11.12 GiB",
           "author": "zy95-12",
           "createdAt": "2026-09-27T07:56:55Z",
-          "waitingHours": 1526.0421233333334,
+          "waitingHours": 1557.4132497222222,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/215"
         },
         {
@@ -93,7 +93,7 @@
           "title": "[Feature] test(e2e): take the sub-agent precondition from the stack instead of the E2E_SWARM_TASK switch",
           "author": "zhaozhaozz",
           "createdAt": "2026-10-11T06:46:31Z",
-          "waitingHours": 1191.2154566666666,
+          "waitingHours": 1222.5865830555556,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/260"
         },
         {
@@ -101,7 +101,7 @@
           "title": "[Feature] Natural-language program evolution: turn /evolve-design from a hidden slash command into a framework-recommended, natural-language interaction",
           "author": "HugoXK",
           "createdAt": "2026-10-15T03:28:33Z",
-          "waitingHours": 1098.5149011111112,
+          "waitingHours": 1129.8860275,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/310"
         },
         {
@@ -109,7 +109,7 @@
           "title": "[Feature] Support recovery of failed long-running tasks",
           "author": "wyhohyw",
           "createdAt": "2026-10-19T02:34:05Z",
-          "waitingHours": 1003.4226788888889,
+          "waitingHours": 1034.7938052777777,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/401"
         },
         {
@@ -117,7 +117,7 @@
           "title": "[Feature] Complete MCP integration for domain-specific scientific databases",
           "author": "HongyeZhou",
           "createdAt": "2026-10-19T15:11:03Z",
-          "waitingHours": 990.8065677777778,
+          "waitingHours": 1022.1776941666667,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/420"
         },
         {
@@ -125,7 +125,7 @@
           "title": "[Feature] [Usability] paper-reproduce sessions need attachable full text (NatureBench packages ship no PDF)",
           "author": "zy95-12",
           "createdAt": "2026-10-20T06:54:20Z",
-          "waitingHours": 975.0851788888889,
+          "waitingHours": 1006.4563052777778,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/437"
         },
         {
@@ -133,7 +133,7 @@
           "title": "[Feature] specialist: 配置选 runtime+拉SDK、主对话加密代配、右侧CLI与重启",
           "author": "zy95-12",
           "createdAt": "2026-10-20T13:21:16Z",
-          "waitingHours": 968.63629,
+          "waitingHours": 1000.0074163888889,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/455"
         },
         {
@@ -141,7 +141,7 @@
           "title": "[Feature] 针对手动添加的SKILL：1. 需要调用API;2. 需要安装才能使用，如何避免在新会话和新项目重复安装。",
           "author": "ybzhouni",
           "createdAt": "2026-10-23T02:45:21Z",
-          "waitingHours": 907.2349011111111,
+          "waitingHours": 938.6060275,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/508"
         },
         {
@@ -149,7 +149,7 @@
           "title": "[Feature] Remaining delivery and acceptance for #37 — Empty-state onboarding steps are static text; make them actionable and add a one-click sample analysis",
           "author": "HongyeZhou",
           "createdAt": "2026-10-27T02:56:16Z",
-          "waitingHours": 811.0529566666667,
+          "waitingHours": 842.4240830555556,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/566"
         },
         {
@@ -157,7 +157,7 @@
           "title": "[Feature] Remaining delivery and acceptance for #170 — Make literature research handoffs incremental and recoverable",
           "author": "HongyeZhou",
           "createdAt": "2026-10-27T02:59:44Z",
-          "waitingHours": 810.9951788888889,
+          "waitingHours": 842.3663052777778,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/577"
         },
         {
@@ -165,7 +165,7 @@
           "title": "[Feature] Remaining delivery and acceptance for #283 — 【CI】Strengthen L1–L5 gates with full BiomniBench-DA regression checks and prioritized scientific journeys",
           "author": "HongyeZhou",
           "createdAt": "2026-10-27T03:00:18Z",
-          "waitingHours": 810.9857344444445,
+          "waitingHours": 842.3568608333334,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/579"
         },
         {
@@ -173,7 +173,7 @@
           "title": "[Feature] test(e2e): validate research-team budget metrics and cancellation end to end",
           "author": "HongyeZhou",
           "createdAt": "2026-10-27T09:14:55Z",
-          "waitingHours": 804.7421233333333,
+          "waitingHours": 836.1132497222222,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/586"
         },
         {
@@ -181,7 +181,7 @@
           "title": "[Feature] clearer fail-then-retry timeline narrative for tool recovery (from #335 S6)",
           "author": "HongyeZhou",
           "createdAt": "2026-10-27T11:44:49Z",
-          "waitingHours": 802.24379,
+          "waitingHours": 833.6149163888889,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/591"
         },
         {
@@ -189,7 +189,7 @@
           "title": "[Feature] Move a standalone (recent) conversation into a project",
           "author": "HongyeZhou",
           "createdAt": "2026-10-27T12:03:20Z",
-          "waitingHours": 801.9351788888889,
+          "waitingHours": 833.3063052777778,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/595"
         },
         {
@@ -197,7 +197,7 @@
           "title": "[Feature] Complete local Runner routing, activity aggregation and configuration migration",
           "author": "HongyeZhou",
           "createdAt": "2026-10-28T11:44:51Z",
-          "waitingHours": 778.2432344444444,
+          "waitingHours": 809.6143608333333,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/622"
         },
         {
@@ -205,7 +205,7 @@
           "title": "[Feature] Coordinate long-running offline tasks with Agents across turns",
           "author": "HongyeZhou",
           "createdAt": "2026-10-28T12:03:04Z",
-          "waitingHours": 777.9396233333333,
+          "waitingHours": 809.3107497222222,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/623"
         },
         {
@@ -213,7 +213,7 @@
           "title": "[Feature] Complete external Specialist runtimes and editor-facing ACP interoperability",
           "author": "yuanzhou75",
           "createdAt": "2026-10-29T04:46:06Z",
-          "waitingHours": 761.2224011111111,
+          "waitingHours": 792.5935275,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/668"
         },
         {
@@ -221,7 +221,7 @@
           "title": "[Feature] Make literature evidence verifiable and review coverage explicit",
           "author": "yuanzhou75",
           "createdAt": "2026-10-29T04:46:08Z",
-          "waitingHours": 761.2218455555555,
+          "waitingHours": 792.5929719444445,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/669"
         },
         {
@@ -229,7 +229,7 @@
           "title": "[Bug] web_fetch document truncation splits a surrogate pair at the 4096-char budget",
           "author": "HugoXK",
           "createdAt": "2026-10-29T04:57:50Z",
-          "waitingHours": 761.0268455555556,
+          "waitingHours": 792.3979719444444,
           "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/673"
         }
       ]
