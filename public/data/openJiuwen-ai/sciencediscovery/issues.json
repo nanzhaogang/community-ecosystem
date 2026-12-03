@@ -1,6 +1,659 @@
 {
-  "generatedAt": "2026-12-02T12:49:04.469Z",
+  "generatedAt": "2026-12-03T16:58:32.620Z",
   "items": [
+    {
+      "number": 1844,
+      "title": "[Feature]: 运行失败的卡片没有「重试」，用户只能把提示词重打一遍",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T16:16:48Z",
+      "closedAt": null,
+      "waitingHours": 0.6957277777777777,
+      "comments": 2,
+      "labels": [
+        "feature",
+        "bot-reviewed",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1844"
+    },
+    {
+      "number": 1843,
+      "title": "[Bug]: 所有标签条的 role=\"tablist\" 都没有实现方向键导航，标签面板也未与标签关联",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T16:15:04Z",
+      "closedAt": null,
+      "waitingHours": 0.7246166666666667,
+      "comments": 1,
+      "labels": [
+        "bot-reviewed"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1843"
+    },
+    {
+      "number": 1840,
+      "title": "[Bug]: 发送按钮不可用时 title 仍是「发送」，没有说明是缺模型/只读/未就绪",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T14:02:47Z",
+      "closedAt": null,
+      "waitingHours": 2.9293388888888887,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "confirmed",
+        "bug/P2",
+        "bot-reviewed",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1840"
+    },
+    {
+      "number": 1837,
+      "title": "[Feature]: 模型/技能/专家表单有未保存输入时关闭会静默丢弃，应确认或保留草稿",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T13:17:00Z",
+      "closedAt": null,
+      "waitingHours": 3.6923944444444445,
+      "comments": 3,
+      "labels": [
+        "feature",
+        "bot-reviewed",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1837"
+    },
+    {
+      "number": 1833,
+      "title": "[Feature]: Add a copy action to user prompts, matching the existing copy-answer button",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T11:36:18Z",
+      "closedAt": null,
+      "waitingHours": 5.370727777777778,
+      "comments": 2,
+      "labels": [
+        "enhancement",
+        "priority/unspecified",
+        "bot-reviewed",
+        "bot-developed"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1833"
+    },
+    {
+      "number": 1832,
+      "title": "[Tracking]: macOS 沙箱全灭故障的完整根因图谱 —— 一个表象下的三层独立缺陷与重启降级死路",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T11:11:54Z",
+      "closedAt": null,
+      "waitingHours": 5.777394444444444,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "confirmed",
+        "bug/P2",
+        "bot-reviewed"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1832"
+    },
+    {
+      "number": 1828,
+      "title": "[Feature]: toast 堆叠没有条数上限与最大高度，批量失败时会盖住输入框",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T08:12:16Z",
+      "closedAt": null,
+      "waitingHours": 8.771283333333333,
+      "comments": 4,
+      "labels": [
+        "feature",
+        "priority/unspecified",
+        "confirmed",
+        "bot-reviewed",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1828"
+    },
+    {
+      "number": 1827,
+      "title": "[Bug]: Windows 桌面端点链接不开在默认浏览器，而是在应用内新建 Electron 窗口",
+      "author": "agent-ci-infra-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T07:44:42Z",
+      "closedAt": null,
+      "waitingHours": 9.230727777777778,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "confirmed",
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1827"
+    },
+    {
+      "number": 1823,
+      "title": "[Feature]: 桌面端没有「关于 / 版本号」入口，packages 的 appVersion + repoCommit 无处可看",
+      "author": "agent-ci-infra-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T07:01:09Z",
+      "closedAt": null,
+      "waitingHours": 9.95656111111111,
+      "comments": 2,
+      "labels": [
+        "feature",
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1823"
+    },
+    {
+      "number": 1822,
+      "title": "[Bug]: 会话历史的滚动位置在不同会话之间串味：A 停在中间，去 B 滚到底再回 A，A 也跳到底（Windows 桌面版）",
+      "author": "agent-ci-infra-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T06:48:09Z",
+      "closedAt": null,
+      "waitingHours": 10.173227777777777,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "confirmed",
+        "bug/P2",
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1822"
+    },
+    {
+      "number": 1821,
+      "title": "[Bug]: Default 240 s gateway idle timeout ends agent runs during long tool or model steps",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "closed",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T06:46:52Z",
+      "closedAt": "2026-12-03T11:22:38Z",
+      "waitingHours": null,
+      "comments": 8,
+      "labels": [
+        "bug",
+        "need-human",
+        "bug/P2",
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1821"
+    },
+    {
+      "number": 1818,
+      "title": "[Bug]: start-stack.sh accepts no unsandboxed provider, so a source-mode macOS host without a usable sandbox-exec has no launch path",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T05:23:04Z",
+      "closedAt": null,
+      "waitingHours": 11.591283333333333,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "confirmed",
+        "need-human",
+        "bug/P2",
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1818"
+    },
+    {
+      "number": 1815,
+      "title": "[Bug]: Port epoch shift leaves the API pointing at the wrong Runner address, reporting RUNNER_UNAVAILABLE while the Runner is healthy",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "closed",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T05:17:10Z",
+      "closedAt": "2026-12-03T12:32:10Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "confirmed",
+        "bug/P2",
+        "bot-reviewed"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1815"
+    },
+    {
+      "number": 1814,
+      "title": "[Feature]: 设置面板有 16 个设置页却没有搜索/过滤，只能逐层翻找",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T05:12:17Z",
+      "closedAt": null,
+      "waitingHours": 11.771005555555556,
+      "comments": 2,
+      "labels": [
+        "feature",
+        "bot-reviewed",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1814"
+    },
+    {
+      "number": 1813,
+      "title": "[Feature]: Local Windows measurement chain for the six installer performance metrics (one-command, real-machine)",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T04:53:27Z",
+      "closedAt": null,
+      "waitingHours": 12.084894444444444,
+      "comments": 1,
+      "labels": [
+        "feature",
+        "needs-human",
+        "bot-reviewed",
+        "performance",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1813"
+    },
+    {
+      "number": 1812,
+      "title": "[Feature]: Frozen-payload packaged install with a fast boot chain (D3 backend freeze line through r23) — init_platform 5378ms→109ms, four structural startup taxes paid off",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T04:11:37Z",
+      "closedAt": null,
+      "waitingHours": 12.782116666666667,
+      "comments": 1,
+      "labels": [
+        "feature",
+        "priority/major",
+        "need-human",
+        "bot-reviewed",
+        "performance",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1812"
+    },
+    {
+      "number": 1811,
+      "title": "[Feature]: 内置能力盘点与收敛：Skill/Specialist 同名双份、技能三通道、后端双栈与 Skill 静态校验",
+      "author": "agent-ci-infra-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T03:45:01Z",
+      "closedAt": null,
+      "waitingHours": 13.22545,
+      "comments": 1,
+      "labels": [
+        "documentation",
+        "enhancement",
+        "feature",
+        "priority/unspecified",
+        "need-human",
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1811"
+    },
+    {
+      "number": 1810,
+      "title": "[Bug]: Windows local packaging hits three environment traps that masquerade as code bugs (compileall MAX_PATH 260, Defender EPERM on win-unpacked rename, inherited ELECTRON_RUN_AS_NODE)",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T03:35:13Z",
+      "closedAt": null,
+      "waitingHours": 13.388783333333333,
+      "comments": 2,
+      "labels": [
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1810"
+    },
+    {
+      "number": 1809,
+      "title": "[Feature]: PR CI silently skips the Windows installer build, so packaging-chain breakage merges green (three live failures from PR #1685)",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T03:34:43Z",
+      "closedAt": null,
+      "waitingHours": 13.397116666666667,
+      "comments": 1,
+      "labels": [
+        "feature",
+        "priority/unspecified",
+        "need-human",
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1809"
+    },
+    {
+      "number": 1808,
+      "title": "[Feature]: 同题同模型比对照产品慢 5.5 倍（7m9s vs 1m17s）且无交付：需要 run 级阶段耗时拆分与效率基线",
+      "author": "agent-ci-infra-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T03:31:23Z",
+      "closedAt": null,
+      "waitingHours": 13.452672222222223,
+      "comments": 1,
+      "labels": [
+        "enhancement",
+        "feature",
+        "need-human",
+        "bot-reviewed",
+        "performance",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1808"
+    },
+    {
+      "number": 1807,
+      "title": "[Feature]: 产物预览（Markdown/PDF/表格/代码）缺少全屏与阅读排版，长文档只能挤在 720px 的列里读",
+      "author": "agent-ci-infra-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T03:30:31Z",
+      "closedAt": null,
+      "waitingHours": 13.467116666666668,
+      "comments": 2,
+      "labels": [
+        "enhancement",
+        "feature",
+        "bot-reviewed",
+        "kind:idea",
+        "bot-developed"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1807"
+    },
+    {
+      "number": 1805,
+      "title": "[Bug]: 长任务跑 19 分钟后只报「运行异常 / semantic-error / interaction round execution failed」，技术详情看不到任何原因",
+      "author": "agent-ci-infra-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T02:59:58Z",
+      "closedAt": null,
+      "waitingHours": 13.976283333333333,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "confirmed",
+        "need-human",
+        "bug/P2",
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1805"
+    },
+    {
+      "number": 1803,
+      "title": "[Bug]: 错误/提示 toast 固定 4–8 秒自动消失、悬停不暂停，且错误与提示同一 live 等级",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T02:20:31Z",
+      "closedAt": null,
+      "waitingHours": 14.633783333333334,
+      "comments": 5,
+      "labels": [
+        "bug",
+        "confirmed",
+        "need-human",
+        "bug/P2",
+        "bot-reviewed",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1803"
+    },
+    {
+      "number": 1801,
+      "title": "[Feature]: 十个常用任务的 harness benchmark（SD / pi agent / DSH 同题对照）",
+      "author": "agent-ci-infra-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T02:05:04Z",
+      "closedAt": null,
+      "waitingHours": 14.891283333333334,
+      "comments": 1,
+      "labels": [
+        "enhancement",
+        "feature",
+        "need-human",
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1801"
+    },
+    {
+      "number": 1800,
+      "title": "[Bug]: Fully-lazy model-secret key resolution leaves synchronous ciphertext readers unguarded (boot crash for Neo4j users, false credential prompts during runs)",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T01:45:43Z",
+      "closedAt": null,
+      "waitingHours": 15.213783333333334,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "bug/P2",
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1800"
+    },
+    {
+      "number": 1799,
+      "title": "[Bug]: macOS 沙箱里 run_shell 调 python3 一律失败：Xcode shim 写 /var/folders 的 xcrun 缓存被拒（Operation not permitted）",
+      "author": "agent-ci-infra-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T01:42:58Z",
+      "closedAt": null,
+      "waitingHours": 15.259616666666666,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "needs info",
+        "bug/P2",
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1799"
+    },
+    {
+      "number": 1798,
+      "title": "[Bug]: Sandboxed agent cannot read a host path the user names in the conversation (Linux desktop, ENOENT outside the mount allowlist)",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T01:33:33Z",
+      "closedAt": null,
+      "waitingHours": 15.416561111111111,
+      "comments": 1,
+      "labels": [
+        "enhancement",
+        "priority/major",
+        "need-human",
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1798"
+    },
+    {
+      "number": 1797,
+      "title": "[Bug]: 生成的图在对话里看不到：正文只剩 SVG 源码、回合无文件行/缩略图（对比 DSH 同题差距明显）",
+      "author": "agent-ci-infra-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-03T01:26:02Z",
+      "closedAt": null,
+      "waitingHours": 15.541838888888888,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "need-human",
+        "bug/P2",
+        "bot-reviewed",
+        "kind:bug",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1797"
+    },
+    {
+      "number": 1791,
+      "title": "[Bug]: 搜索弹窗方向键选中项没有 ARIA 语义，读屏无法感知当前高亮",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-02T16:11:16Z",
+      "closedAt": null,
+      "waitingHours": 24.78795,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "confirmed",
+        "bot-reviewed",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1791"
+    },
+    {
+      "number": 1790,
+      "title": "[Bug]: 弹窗右上角「×」的可访问名称与「取消」重名，各弹窗也不统一",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-02T16:10:37Z",
+      "closedAt": null,
+      "waitingHours": 24.798783333333333,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "confirmed",
+        "bot-reviewed",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1790"
+    },
+    {
+      "number": 1778,
+      "title": "[Bug]: Seatbelt sandbox has no /workspace, so model-generated commands like cd /workspace fail on macOS",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "closed",
+      "isPullRequest": false,
+      "createdAt": "2026-12-02T14:57:54Z",
+      "closedAt": "2026-12-03T14:59:00Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1778"
+    },
+    {
+      "number": 1775,
+      "title": "[Feature]: 删除项目/会话的确认框增加输入名称确认，防止一次误点造成不可恢复丢失",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "closed",
+      "isPullRequest": false,
+      "createdAt": "2026-12-02T14:29:40Z",
+      "closedAt": "2026-12-03T09:03:59Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "feature",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1775"
+    },
+    {
+      "number": 1774,
+      "title": "[Bug] Structured MCP error payload is discarded by the Node client on isError responses",
+      "author": "JinhZhao",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-02T14:21:18Z",
+      "closedAt": null,
+      "waitingHours": 26.620727777777777,
+      "comments": 3,
+      "labels": [
+        "bot-reviewed",
+        "bot-needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1774"
+    },
+    {
+      "number": 1771,
+      "title": "Desktop: first run after sleep fails with \"Model authentication failed\" on an expired session token",
+      "author": "nanzhaogang",
+      "contributionType": "external",
+      "state": "closed",
+      "isPullRequest": false,
+      "createdAt": "2026-12-02T14:02:55Z",
+      "closedAt": "2026-12-03T01:59:20Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [
+        "bug"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1771"
+    },
     {
       "number": 1770,
       "title": "[Bug]: warm-restart first-chat warmup never fires (no log either) + first-chat segment budgets uncalibrated for real hardware (agent-build 2x, skills-import 3x over)",
@@ -10,7 +663,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T10:42:22Z",
       "closedAt": null,
-      "waitingHours": 2.1117969444444444,
+      "waitingHours": 30.269616666666668,
       "comments": 1,
       "labels": [
         "bot-reviewed",
@@ -20,21 +673,20 @@
     },
     {
       "number": 1768,
-      "title": "[Feature]: 桌面端队列交互补全：排队消息灰卡（贴输入框、拖拽调序、编辑/移出）与执行时问题先行上墙",
+      "title": "[Feature]: Desktop queue interaction completion: queued-message gray card by the composer (drag reorder, recall/remove) and the question shown first when its run starts",
       "author": "qingkwl",
       "contributionType": "external",
       "state": "open",
       "isPullRequest": false,
       "createdAt": "2026-12-02T10:16:35Z",
       "closedAt": null,
-      "waitingHours": 2.5415191666666668,
-      "comments": 1,
+      "waitingHours": 30.69933888888889,
+      "comments": 2,
       "labels": [
         "feature",
         "priority/unspecified",
         "need-human",
-        "bot-reviewed",
-        "bot-needs-human"
+        "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1768"
     },
@@ -61,10 +713,12 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T08:40:33Z",
       "closedAt": null,
-      "waitingHours": 4.1420747222222225,
-      "comments": 0,
+      "waitingHours": 32.29989444444445,
+      "comments": 1,
       "labels": [
-        "bug"
+        "bug",
+        "bot-reviewed",
+        "bot-needs-human"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1765"
     },
@@ -77,7 +731,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T07:32:41Z",
       "closedAt": null,
-      "waitingHours": 5.273185833333334,
+      "waitingHours": 33.43100555555556,
       "comments": 1,
       "labels": [
         "feature",
@@ -87,19 +741,17 @@
     },
     {
       "number": 1755,
-      "title": "[Feature]: 联网搜索的免费层只有 DuckDuckGo / Bing 两个抓取型引擎，需要替换或补强",
+      "title": "[Feature]: 联网搜索的免费层只有 DuckDuckGo / Bing 两个抓取型引擎，需要接入 Keenable 并退役低质抓取",
       "author": "agent-ci-infra-bot[bot]",
       "contributionType": "unknown",
       "state": "open",
       "isPullRequest": false,
       "createdAt": "2026-12-02T04:35:21Z",
       "closedAt": null,
-      "waitingHours": 8.228741388888889,
+      "waitingHours": 36.386561111111114,
       "comments": 1,
       "labels": [
-        "feature",
-        "bot-reviewed",
-        "bot-needs-human"
+        "feature"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1755"
     },
@@ -112,7 +764,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T03:36:58Z",
       "closedAt": null,
-      "waitingHours": 9.201796944444444,
+      "waitingHours": 37.35961666666667,
       "comments": 1,
       "labels": [
         "bug",
@@ -133,7 +785,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T03:08:31Z",
       "closedAt": null,
-      "waitingHours": 9.675963611111111,
+      "waitingHours": 37.833783333333336,
       "comments": 1,
       "labels": [
         "bug",
@@ -156,8 +808,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T02:57:57Z",
       "closedAt": null,
-      "waitingHours": 9.852074722222222,
-      "comments": 1,
+      "waitingHours": 38.00989444444444,
+      "comments": 3,
       "labels": [
         "bug",
         "confirmed",
@@ -173,18 +825,17 @@
       "title": "[Bug]: 聊天输入框无法用 Ctrl+V 粘贴图片，附件只能走「+」选择文件",
       "author": "agent-ci-infra-bot[bot]",
       "contributionType": "unknown",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-02T02:46:13Z",
-      "closedAt": null,
-      "waitingHours": 10.047630277777778,
-      "comments": 2,
+      "closedAt": "2026-12-03T15:22:12Z",
+      "waitingHours": null,
+      "comments": 3,
       "labels": [
         "bug",
         "confirmed",
         "bug/P2",
-        "bot-reviewed",
-        "bot-needs-human"
+        "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1748"
     },
@@ -193,12 +844,12 @@
       "title": "[Bug] MCP gateway loses upstream exception details and structured error information",
       "author": "JinhZhao",
       "contributionType": "external",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-02T00:49:50Z",
-      "closedAt": null,
-      "waitingHours": 11.9873525,
-      "comments": 2,
+      "closedAt": "2026-12-03T07:12:09Z",
+      "waitingHours": null,
+      "comments": 3,
       "labels": [
         "bug",
         "confirmed",
@@ -217,7 +868,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T00:02:32Z",
       "closedAt": null,
-      "waitingHours": 12.775685833333334,
+      "waitingHours": 40.933505555555556,
       "comments": 3,
       "labels": [
         "bug",
@@ -236,7 +887,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T16:11:58Z",
       "closedAt": null,
-      "waitingHours": 20.61846361111111,
+      "waitingHours": 48.77628333333333,
       "comments": 3,
       "labels": [
         "bug",
@@ -255,7 +906,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T16:11:38Z",
       "closedAt": null,
-      "waitingHours": 20.624019166666667,
+      "waitingHours": 48.78183888888889,
       "comments": 2,
       "labels": [
         "feature",
@@ -273,7 +924,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T16:02:22Z",
       "closedAt": null,
-      "waitingHours": 20.77846361111111,
+      "waitingHours": 48.936283333333336,
       "comments": 1,
       "labels": [
         "feature",
@@ -289,11 +940,11 @@
       "title": "[Feature]: 清理其余弹窗左上角重复的蓝色功能 chip（记忆删除 / 反馈 / 演化运行时）",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-01T15:11:31Z",
-      "closedAt": null,
-      "waitingHours": 21.62596361111111,
+      "closedAt": "2026-12-03T05:05:48Z",
+      "waitingHours": null,
       "comments": 4,
       "labels": [
         "feature",
@@ -311,7 +962,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T15:04:31Z",
       "closedAt": null,
-      "waitingHours": 21.742630277777778,
+      "waitingHours": 49.90045,
       "comments": 3,
       "labels": [
         "feature",
@@ -325,11 +976,11 @@
       "title": "[Bug]: 会话侧栏悬停按钮自带底色，与条目底色不一致",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-01T15:01:46Z",
-      "closedAt": null,
-      "waitingHours": 21.788463611111112,
+      "closedAt": "2026-12-03T05:28:49Z",
+      "waitingHours": null,
       "comments": 4,
       "labels": [
         "bug",
@@ -348,7 +999,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T15:00:19Z",
       "closedAt": null,
-      "waitingHours": 21.812630277777778,
+      "waitingHours": 49.97045,
       "comments": 3,
       "labels": [
         "feature",
@@ -366,7 +1017,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T14:57:21Z",
       "closedAt": null,
-      "waitingHours": 21.86207472222222,
+      "waitingHours": 50.019894444444446,
       "comments": 3,
       "labels": [
         "bug",
@@ -380,11 +1031,11 @@
       "title": "[Feature]: Delete confirmation — drop the redundant blue 「删除」 chip at the dialog's top-left",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-01T14:56:42Z",
-      "closedAt": null,
-      "waitingHours": 21.872908055555556,
+      "closedAt": "2026-12-03T04:51:12Z",
+      "waitingHours": null,
       "comments": 6,
       "labels": [
         "feature",
@@ -402,7 +1053,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T14:54:49Z",
       "closedAt": null,
-      "waitingHours": 21.904296944444443,
+      "waitingHours": 50.06211666666667,
       "comments": 3,
       "labels": [
         "bug",
@@ -438,7 +1089,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T14:44:15Z",
       "closedAt": null,
-      "waitingHours": 22.080408055555555,
+      "waitingHours": 50.23822777777778,
       "comments": 3,
       "labels": [
         "bug",
@@ -455,7 +1106,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T14:41:55Z",
       "closedAt": null,
-      "waitingHours": 22.119296944444443,
+      "waitingHours": 50.277116666666664,
       "comments": 3,
       "labels": [
         "bug",
@@ -492,12 +1143,12 @@
       "title": "[Bug]: 较新 macOS 移除 /usr/bin/sandbox-exec 后沙箱 Shell 无法启动；直接执行将 cwd 从 \"\" 改成 \".\" 被判授权 mismatched",
       "author": "Birfy",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-01T11:23:25Z",
-      "closedAt": null,
-      "waitingHours": 25.427630277777777,
-      "comments": 3,
+      "closedAt": "2026-12-03T11:38:42Z",
+      "waitingHours": null,
+      "comments": 4,
       "labels": [
         "bug",
         "needs info",
@@ -536,7 +1187,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T10:44:35Z",
       "closedAt": null,
-      "waitingHours": 26.0748525,
+      "waitingHours": 54.23267222222222,
       "comments": 3,
       "labels": [
         "bug",
@@ -558,7 +1209,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T09:18:11Z",
       "closedAt": null,
-      "waitingHours": 27.5148525,
+      "waitingHours": 55.672672222222225,
       "comments": 5,
       "labels": [
         "bug",
@@ -572,15 +1223,15 @@
     },
     {
       "number": 1690,
-      "title": "[Feature]: Windows sandbox support via the WSL2 plugin (Provider B) — design and delivery plan",
+      "title": "[Feature]: Windows native sandbox support via AppContainer isolation — design and delivery plan",
       "author": "qingkwl",
       "contributionType": "external",
       "state": "open",
       "isPullRequest": false,
       "createdAt": "2026-12-01T09:03:23Z",
       "closedAt": null,
-      "waitingHours": 27.761519166666666,
-      "comments": 2,
+      "waitingHours": 55.91933888888889,
+      "comments": 3,
       "labels": [
         "feature",
         "need-human",
@@ -598,7 +1249,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T07:32:21Z",
       "closedAt": null,
-      "waitingHours": 29.27874138888889,
+      "waitingHours": 57.43656111111111,
       "comments": 1,
       "labels": [
         "feature",
@@ -616,7 +1267,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T07:26:35Z",
       "closedAt": null,
-      "waitingHours": 29.3748525,
+      "waitingHours": 57.532672222222224,
       "comments": 3,
       "labels": [
         "feature",
@@ -634,7 +1285,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T07:25:48Z",
       "closedAt": null,
-      "waitingHours": 29.387908055555556,
+      "waitingHours": 57.54572777777778,
       "comments": 2,
       "labels": [
         "feature",
@@ -654,7 +1305,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T06:09:13Z",
       "closedAt": null,
-      "waitingHours": 30.664296944444445,
+      "waitingHours": 58.822116666666666,
       "comments": 1,
       "labels": [
         "feature",
@@ -673,7 +1324,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T02:39:16Z",
       "closedAt": null,
-      "waitingHours": 34.16346361111111,
+      "waitingHours": 62.321283333333334,
       "comments": 2,
       "labels": [
         "bug",
@@ -714,7 +1365,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T20:01:34Z",
       "closedAt": null,
-      "waitingHours": 40.79179694444444,
+      "waitingHours": 68.94961666666667,
       "comments": 5,
       "labels": [
         "bug",
@@ -734,7 +1385,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T18:54:11Z",
       "closedAt": null,
-      "waitingHours": 41.9148525,
+      "waitingHours": 70.07267222222222,
       "comments": 1,
       "labels": [
         "bug",
@@ -802,7 +1453,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T17:29:33Z",
       "closedAt": null,
-      "waitingHours": 43.325408055555556,
+      "waitingHours": 71.48322777777778,
       "comments": 4,
       "labels": [
         "bug",
@@ -822,7 +1473,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T14:31:33Z",
       "closedAt": null,
-      "waitingHours": 46.292074722222225,
+      "waitingHours": 74.44989444444444,
       "comments": 4,
       "labels": [
         "feature",
@@ -842,7 +1493,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T14:26:02Z",
       "closedAt": null,
-      "waitingHours": 46.38401916666667,
+      "waitingHours": 74.54183888888889,
       "comments": 5,
       "labels": [
         "bug",
@@ -863,7 +1514,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T14:22:54Z",
       "closedAt": null,
-      "waitingHours": 46.43624138888889,
+      "waitingHours": 74.59406111111112,
       "comments": 6,
       "labels": [
         "feature",
@@ -882,7 +1533,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T14:22:51Z",
       "closedAt": null,
-      "waitingHours": 46.43707472222222,
+      "waitingHours": 74.59489444444445,
       "comments": 6,
       "labels": [
         "feature",
@@ -898,11 +1549,11 @@
       "title": "[Bug]: 研究思路树任务面板没有整体滚动条，长任务描述会把画布挤出可视区",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-11-30T14:20:25Z",
-      "closedAt": null,
-      "waitingHours": 46.47763027777778,
+      "closedAt": "2026-12-03T05:05:48Z",
+      "waitingHours": null,
       "comments": 6,
       "labels": [
         "bug",
@@ -923,7 +1574,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T14:18:23Z",
       "closedAt": null,
-      "waitingHours": 46.511519166666666,
+      "waitingHours": 74.66933888888889,
       "comments": 5,
       "labels": [
         "feature",
@@ -941,7 +1592,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T13:57:34Z",
       "closedAt": null,
-      "waitingHours": 46.85846361111111,
+      "waitingHours": 75.01628333333333,
       "comments": 4,
       "labels": [
         "feature",
@@ -957,11 +1608,11 @@
       "title": "[Feature]: Desktop settings — move always-visible grey hints into an \"!\" hover/focus affordance",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-11-30T13:56:06Z",
-      "closedAt": null,
-      "waitingHours": 46.88290805555555,
+      "closedAt": "2026-12-03T04:17:05Z",
+      "waitingHours": null,
       "comments": 2,
       "labels": [
         "feature",
@@ -980,7 +1631,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T13:54:36Z",
       "closedAt": null,
-      "waitingHours": 46.90790805555555,
+      "waitingHours": 75.06572777777778,
       "comments": 4,
       "labels": [
         "feature",
@@ -998,7 +1649,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T13:51:13Z",
       "closedAt": null,
-      "waitingHours": 46.96429694444444,
+      "waitingHours": 75.12211666666667,
       "comments": 4,
       "labels": [
         "bug",
@@ -1014,11 +1665,11 @@
       "title": "[Bug]: 模型「测试」成功提示过长且成功/失败同为灰色，应精简并按结果着色",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-11-30T13:51:01Z",
-      "closedAt": null,
-      "waitingHours": 46.96763027777778,
+      "closedAt": "2026-12-03T09:32:36Z",
+      "waitingHours": null,
       "comments": 4,
       "labels": [
         "bug",
@@ -1033,11 +1684,11 @@
       "title": "[Bug]: 桌面端会话侧栏与工作区面板互斥，不能同时显示",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-11-30T13:50:50Z",
-      "closedAt": null,
-      "waitingHours": 46.970685833333334,
+      "closedAt": "2026-12-03T08:33:55Z",
+      "waitingHours": null,
       "comments": 4,
       "labels": [
         "bug",
@@ -1096,7 +1747,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T12:42:30Z",
       "closedAt": null,
-      "waitingHours": 48.10957472222222,
+      "waitingHours": 76.26739444444445,
       "comments": 2,
       "labels": [
         "bug",
@@ -1117,7 +1768,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T12:42:26Z",
       "closedAt": null,
-      "waitingHours": 48.110685833333335,
+      "waitingHours": 76.26850555555555,
       "comments": 2,
       "labels": [
         "bug",
@@ -1138,7 +1789,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T12:42:22Z",
       "closedAt": null,
-      "waitingHours": 48.11179694444444,
+      "waitingHours": 76.26961666666666,
       "comments": 2,
       "labels": [
         "bug",
@@ -1159,7 +1810,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T12:42:05Z",
       "closedAt": null,
-      "waitingHours": 48.11651916666667,
+      "waitingHours": 76.27433888888889,
       "comments": 3,
       "labels": [
         "bug",
@@ -1199,7 +1850,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T12:41:41Z",
       "closedAt": null,
-      "waitingHours": 48.12318583333333,
+      "waitingHours": 76.28100555555555,
       "comments": 3,
       "labels": [
         "bug",
@@ -1243,7 +1894,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T10:53:00Z",
       "closedAt": null,
-      "waitingHours": 49.93457472222222,
+      "waitingHours": 78.09239444444444,
       "comments": 2,
       "labels": [
         "bug",
@@ -1335,7 +1986,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T07:08:38Z",
       "closedAt": null,
-      "waitingHours": 53.67401916666667,
+      "waitingHours": 81.83183888888888,
       "comments": 6,
       "labels": [
         "bug",
@@ -1373,7 +2024,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T07:05:51Z",
       "closedAt": null,
-      "waitingHours": 53.72040805555555,
+      "waitingHours": 81.87822777777778,
       "comments": 2,
       "labels": [
         "bug",
@@ -1451,7 +2102,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-29T14:08:13Z",
       "closedAt": null,
-      "waitingHours": 70.68096361111111,
+      "waitingHours": 98.83878333333334,
       "comments": 2,
       "labels": [
         "bug",
@@ -1512,7 +2163,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-29T13:43:25Z",
       "closedAt": null,
-      "waitingHours": 71.09429694444445,
+      "waitingHours": 99.25211666666667,
       "comments": 1,
       "labels": [
         "bug",
@@ -1568,7 +2219,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-29T13:22:33Z",
       "closedAt": null,
-      "waitingHours": 71.44207472222222,
+      "waitingHours": 99.59989444444444,
       "comments": 1,
       "labels": [
         "bug",
@@ -1629,7 +2280,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-29T13:22:17Z",
       "closedAt": null,
-      "waitingHours": 71.44651916666666,
+      "waitingHours": 99.60433888888889,
       "comments": 2,
       "labels": [
         "bug",
@@ -1729,7 +2380,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-29T12:36:46Z",
       "closedAt": null,
-      "waitingHours": 72.20513027777778,
+      "waitingHours": 100.36295,
       "comments": 1,
       "labels": [
         "feature",
@@ -1806,7 +2457,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-28T09:27:58Z",
       "closedAt": null,
-      "waitingHours": 99.35179694444444,
+      "waitingHours": 127.50961666666667,
       "comments": 3,
       "labels": [
         "bug",
@@ -1900,11 +2551,11 @@
       "title": "[Bug]: A complete export that includes the full trajectory can exceed the importer's 64 MiB metadata bound, and then inspect and import answer 500",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-11-28T08:01:16Z",
-      "closedAt": null,
-      "waitingHours": 100.79679694444444,
+      "closedAt": "2026-12-03T05:05:48Z",
+      "waitingHours": null,
       "comments": 9,
       "labels": [
         "bug",
@@ -1924,7 +2575,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-28T07:39:17Z",
       "closedAt": null,
-      "waitingHours": 101.16318583333333,
+      "waitingHours": 129.32100555555556,
       "comments": 2,
       "labels": [
         "bug",
@@ -2004,7 +2655,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-28T06:50:58Z",
       "closedAt": null,
-      "waitingHours": 101.9684636111111,
+      "waitingHours": 130.12628333333333,
       "comments": 2,
       "labels": [
         "bug",
@@ -2024,7 +2675,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-28T06:50:48Z",
       "closedAt": null,
-      "waitingHours": 101.97124138888888,
+      "waitingHours": 130.1290611111111,
       "comments": 3,
       "labels": [
         "bug",
@@ -2085,7 +2736,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-28T06:49:37Z",
       "closedAt": null,
-      "waitingHours": 101.99096361111111,
+      "waitingHours": 130.14878333333334,
       "comments": 1,
       "labels": [
         "bug",
@@ -2181,7 +2832,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-28T02:23:15Z",
       "closedAt": null,
-      "waitingHours": 106.43040805555556,
+      "waitingHours": 134.58822777777777,
       "comments": 1,
       "labels": [
         "documentation",
@@ -2200,7 +2851,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-28T02:23:13Z",
       "closedAt": null,
-      "waitingHours": 106.43096361111111,
+      "waitingHours": 134.58878333333334,
       "comments": 1,
       "labels": [
         "enhancement",
@@ -2319,7 +2970,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-27T06:40:18Z",
       "closedAt": null,
-      "waitingHours": 126.14624138888888,
+      "waitingHours": 154.3040611111111,
       "comments": 3,
       "labels": [
         "bug",
@@ -3286,7 +3937,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-24T15:58:31Z",
       "closedAt": null,
-      "waitingHours": 188.84263027777777,
+      "waitingHours": 217.00045,
       "comments": 3,
       "labels": [
         "bug",
@@ -4344,7 +4995,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-18T20:05:06Z",
       "closedAt": null,
-      "waitingHours": 328.7329080555556,
+      "waitingHours": 356.8907277777778,
       "comments": 4,
       "labels": [
         "ci-failed",
@@ -4381,7 +5032,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-18T19:43:11Z",
       "closedAt": null,
-      "waitingHours": 329.09818583333333,
+      "waitingHours": 357.25600555555553,
       "comments": 5,
       "labels": [
         "bot-developed"
@@ -5428,7 +6079,7 @@
       "createdAt": "2026-11-11T13:59:17Z",
       "closedAt": "2026-11-12T04:48:18Z",
       "waitingHours": null,
-      "comments": 2,
+      "comments": 3,
       "labels": [
         "bug",
         "priority/major",
@@ -5782,7 +6433,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-09T12:31:23Z",
       "closedAt": null,
-      "waitingHours": 552.2948525,
+      "waitingHours": 580.4526722222222,
       "comments": 1,
       "labels": [
         "bot-develop"
@@ -7508,7 +8159,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-04T01:45:26Z",
       "closedAt": null,
-      "waitingHours": 683.0606858333333,
+      "waitingHours": 711.2185055555556,
       "comments": 2,
       "labels": [
         "feature",
@@ -8510,7 +9161,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-29T04:57:50Z",
       "closedAt": null,
-      "waitingHours": 823.8540191666667,
+      "waitingHours": 852.0118388888889,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/673"
@@ -8554,7 +9205,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-29T04:46:08Z",
       "closedAt": null,
-      "waitingHours": 824.0490191666667,
+      "waitingHours": 852.2068388888889,
       "comments": 0,
       "labels": [
         "enhancement"
@@ -8570,7 +9221,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-29T04:46:06Z",
       "closedAt": null,
-      "waitingHours": 824.0495747222222,
+      "waitingHours": 852.2073944444444,
       "comments": 0,
       "labels": [
         "enhancement"
@@ -8918,10 +9569,12 @@
       "isPullRequest": false,
       "createdAt": "2026-10-28T12:03:04Z",
       "closedAt": null,
-      "waitingHours": 840.7667969444444,
-      "comments": 0,
+      "waitingHours": 868.9246166666667,
+      "comments": 2,
       "labels": [
-        "feature"
+        "feature",
+        "bot-reviewed",
+        "bot-needs-human"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/623"
     },
@@ -8934,7 +9587,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-28T11:44:51Z",
       "closedAt": null,
-      "waitingHours": 841.0704080555555,
+      "waitingHours": 869.2282277777778,
       "comments": 0,
       "labels": [
         "feature",
@@ -8982,7 +9635,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T12:03:20Z",
       "closedAt": null,
-      "waitingHours": 864.7623525,
+      "waitingHours": 892.9201722222223,
       "comments": 1,
       "labels": [
         "enhancement",
@@ -9035,7 +9688,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T11:44:49Z",
       "closedAt": null,
-      "waitingHours": 865.0709636111111,
+      "waitingHours": 893.2287833333334,
       "comments": 0,
       "labels": [
         "feature",
@@ -9121,7 +9774,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T09:14:55Z",
       "closedAt": null,
-      "waitingHours": 867.5692969444444,
+      "waitingHours": 895.7271166666667,
       "comments": 4,
       "labels": [
         "feature"
@@ -9203,7 +9856,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T03:00:18Z",
       "closedAt": null,
-      "waitingHours": 873.8129080555556,
+      "waitingHours": 901.9707277777778,
       "comments": 1,
       "labels": [
         "feature",
@@ -9237,11 +9890,14 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T02:59:44Z",
       "closedAt": null,
-      "waitingHours": 873.8223525,
-      "comments": 0,
+      "waitingHours": 901.9801722222222,
+      "comments": 2,
       "labels": [
         "feature",
-        "release/remain"
+        "need-human",
+        "release/remain",
+        "bot-reviewed",
+        "bot-needs-human"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/577"
     },
@@ -9424,7 +10080,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T02:56:16Z",
       "closedAt": null,
-      "waitingHours": 873.8801302777778,
+      "waitingHours": 902.03795,
       "comments": 1,
       "labels": [
         "feature",
@@ -9614,7 +10270,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-23T02:45:21Z",
       "closedAt": null,
-      "waitingHours": 970.0620747222222,
+      "waitingHours": 998.2198944444444,
       "comments": 5,
       "labels": [
         "enhancement",
@@ -10066,7 +10722,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-20T13:21:16Z",
       "closedAt": null,
-      "waitingHours": 1031.4634636111111,
+      "waitingHours": 1059.6212833333334,
       "comments": 2,
       "labels": [
         "enhancement",
@@ -10250,7 +10906,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-20T06:54:20Z",
       "closedAt": null,
-      "waitingHours": 1037.9123525,
+      "waitingHours": 1066.0701722222223,
       "comments": 2,
       "labels": [
         "enhancement",
@@ -10404,7 +11060,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-19T15:11:03Z",
       "closedAt": null,
-      "waitingHours": 1053.633741388889,
+      "waitingHours": 1081.7915611111112,
       "comments": 1,
       "labels": [
         "enhancement",
@@ -10605,7 +11261,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-19T02:34:05Z",
       "closedAt": null,
-      "waitingHours": 1066.2498525,
+      "waitingHours": 1094.4076722222221,
       "comments": 3,
       "labels": [
         "enhancement",
@@ -11287,7 +11943,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-15T03:28:33Z",
       "closedAt": null,
-      "waitingHours": 1161.3420747222222,
+      "waitingHours": 1189.4998944444444,
       "comments": 3,
       "labels": [
         "enhancement"
@@ -11691,7 +12347,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-11T06:46:31Z",
       "closedAt": null,
-      "waitingHours": 1254.0426302777778,
+      "waitingHours": 1282.20045,
       "comments": 3,
       "labels": [
         "enhancement",
@@ -11992,7 +12648,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-27T07:56:55Z",
       "closedAt": null,
-      "waitingHours": 1588.8692969444444,
+      "waitingHours": 1617.0271166666666,
       "comments": 0,
       "labels": [
         "feature"
@@ -12144,7 +12800,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-22T12:03:57Z",
       "closedAt": null,
-      "waitingHours": 1704.7520747222222,
+      "waitingHours": 1732.9098944444445,
       "comments": 0,
       "labels": [
         "feature",
@@ -12487,7 +13143,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-20T11:25:35Z",
       "closedAt": null,
-      "waitingHours": 1753.3915191666667,
+      "waitingHours": 1781.549338888889,
       "comments": 5,
       "labels": [
         "help wanted",
@@ -12860,7 +13516,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-17T00:50:20Z",
       "closedAt": null,
-      "waitingHours": 1835.9790191666666,
+      "waitingHours": 1864.1368388888889,
       "comments": 0,
       "labels": [
         "feature"
@@ -13131,7 +13787,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-16T09:28:29Z",
       "closedAt": null,
-      "waitingHours": 1851.3431858333333,
+      "waitingHours": 1879.5010055555556,
       "comments": 0,
       "labels": [
         "feature"
@@ -13147,7 +13803,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-16T09:28:26Z",
       "closedAt": null,
-      "waitingHours": 1851.3440191666666,
+      "waitingHours": 1879.5018388888889,
       "comments": 0,
       "labels": [
         "feature",

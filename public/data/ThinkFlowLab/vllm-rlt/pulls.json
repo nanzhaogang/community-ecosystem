@@ -1,24 +1,84 @@
 {
-  "generatedAt": "2026-12-02T12:49:04.469Z",
+  "generatedAt": "2026-12-03T16:58:32.620Z",
   "items": [
+    {
+      "number": 235,
+      "title": "[Recipe] [docs] add Inkling-2 Mini VarLoop recipe",
+      "author": "bjf-frz",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-03T12:56:15Z",
+      "mergedAt": "2026-12-03T12:57:44Z",
+      "closedAt": "2026-12-03T12:57:44Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [],
+      "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/235"
+    },
+    {
+      "number": 234,
+      "title": "[Perf] Upload pending Ouro CORE sample rows asynchronously in MRv2",
+      "author": "bjf-frz",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-03T09:22:47Z",
+      "mergedAt": "2026-12-03T11:38:16Z",
+      "closedAt": "2026-12-03T11:38:16Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [],
+      "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/234"
+    },
+    {
+      "number": 233,
+      "title": "fix(cli): stop and collect profile artifacts before closing LLM",
+      "author": "Prajwal7-2002",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-03T05:50:28Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 11.134616666666666,
+      "comments": 0,
+      "labels": [],
+      "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/233"
+    },
+    {
+      "number": 231,
+      "title": "[Ascend] Enable and optimize prefix caching for Ouro inference",
+      "author": "NEMOyota",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-02T14:06:48Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 26.862394444444444,
+      "comments": 0,
+      "labels": [],
+      "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/231"
+    },
     {
       "number": 230,
       "title": "[PERF] Capture fused Inkling decode tokens in one whole-token FULL CUDA graph",
       "author": "jiaran-king",
       "contributionType": "external",
-      "state": "open",
+      "state": "closed",
       "isDraft": true,
       "createdAt": "2026-12-02T02:50:44Z",
       "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 9.9723525,
-      "comments": 0,
+      "closedAt": "2026-12-03T07:21:42Z",
+      "waitingHours": null,
+      "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/230"
     },
     {
       "number": 229,
-      "title": "[PERF] Chain uniform decode CORE steps and fuse whole-token decode dispatches (5x -> 1x)",
+      "title": "[PERF] Chain uniform decode CORE dispatches (5x -> 3x)",
       "author": "jiaran-king",
       "contributionType": "external",
       "state": "open",
@@ -26,23 +86,23 @@
       "createdAt": "2026-12-02T02:42:43Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 10.105963611111111,
+      "waitingHours": 38.263783333333336,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/229"
     },
     {
       "number": 228,
-      "title": "[PERF] Reduce Inkling Host overhead across scheduler, KV, CUDA graph cache, bimodal CODA, and UVA rings",
+      "title": "[PERF] Reduce Inkling Host overhead across scheduler, KV, CUDA graph cache, full-loop CODA merge, and UVA rings",
       "author": "jiaran-king",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-02T02:26:23Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 10.378185833333333,
-      "comments": 0,
+      "mergedAt": "2026-12-03T11:37:23Z",
+      "closedAt": "2026-12-03T11:37:24Z",
+      "waitingHours": null,
+      "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/228"
     },
@@ -116,7 +176,7 @@
       "createdAt": "2026-11-30T08:12:50Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 52.60401916666667,
+      "waitingHours": 80.76183888888889,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/223"
@@ -146,7 +206,7 @@
       "createdAt": "2026-11-29T10:16:16Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 74.54679694444444,
+      "waitingHours": 102.70461666666667,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/221"
@@ -161,7 +221,7 @@
       "createdAt": "2026-11-28T08:22:11Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 100.44818583333333,
+      "waitingHours": 128.60600555555556,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/219"
@@ -176,7 +236,7 @@
       "createdAt": "2026-11-24T15:06:17Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 189.71318583333334,
+      "waitingHours": 217.87100555555554,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/217"
@@ -191,7 +251,7 @@
       "createdAt": "2026-11-24T09:10:56Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 195.63568583333333,
+      "waitingHours": 223.79350555555556,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/215"
@@ -251,7 +311,7 @@
       "createdAt": "2026-11-24T02:54:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 201.91040805555556,
+      "waitingHours": 230.06822777777776,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/211"
@@ -281,7 +341,7 @@
       "createdAt": "2026-11-23T11:54:32Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 216.90901916666667,
+      "waitingHours": 245.0668388888889,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/209"
@@ -311,7 +371,7 @@
       "createdAt": "2026-11-23T09:31:47Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 219.28818583333333,
+      "waitingHours": 247.44600555555556,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/207"
@@ -326,7 +386,7 @@
       "createdAt": "2026-11-22T16:29:32Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 236.32568583333332,
+      "waitingHours": 264.48350555555555,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/206"
@@ -341,7 +401,7 @@
       "createdAt": "2026-11-22T16:29:06Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 236.33290805555555,
+      "waitingHours": 264.49072777777775,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/205"
@@ -356,7 +416,7 @@
       "createdAt": "2026-11-21T04:35:01Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 272.23429694444445,
+      "waitingHours": 300.39211666666665,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/203"
@@ -371,7 +431,7 @@
       "createdAt": "2026-11-21T03:21:16Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 273.46346361111114,
+      "waitingHours": 301.62128333333334,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/202"
@@ -401,7 +461,7 @@
       "createdAt": "2026-11-19T15:11:10Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 309.63179694444443,
+      "waitingHours": 337.7896166666667,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/200"
@@ -416,7 +476,7 @@
       "createdAt": "2026-11-19T05:51:50Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 318.9540191666667,
+      "waitingHours": 347.1118388888889,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/199"
@@ -431,7 +491,7 @@
       "createdAt": "2026-11-18T11:05:32Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 337.72568583333333,
+      "waitingHours": 365.88350555555553,
       "comments": 4,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/198"
@@ -446,7 +506,7 @@
       "createdAt": "2026-11-18T03:28:05Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 345.3498525,
+      "waitingHours": 373.5076722222222,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/197"
@@ -491,7 +551,7 @@
       "createdAt": "2026-11-17T07:37:42Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 365.18957472222223,
+      "waitingHours": 393.34739444444443,
       "comments": 6,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/194"
@@ -521,7 +581,7 @@
       "createdAt": "2026-11-16T09:00:13Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 387.81429694444444,
+      "waitingHours": 415.9721166666667,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/190"
@@ -671,7 +731,7 @@
       "createdAt": "2026-11-11T05:17:59Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 511.51818583333335,
+      "waitingHours": 539.6760055555555,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/174"
@@ -701,7 +761,7 @@
       "createdAt": "2026-11-04T15:22:09Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 669.4487413888888,
+      "waitingHours": 697.6065611111111,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/170"
@@ -731,7 +791,7 @@
       "createdAt": "2026-11-03T04:02:05Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 704.7831858333333,
+      "waitingHours": 732.9410055555555,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/167"
@@ -746,7 +806,7 @@
       "createdAt": "2026-11-03T03:47:03Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 705.0337413888889,
+      "waitingHours": 733.1915611111111,
       "comments": 7,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/166"
@@ -791,7 +851,7 @@
       "createdAt": "2026-11-02T07:04:12Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 725.7479080555555,
+      "waitingHours": 753.9057277777778,
       "comments": 4,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/162"
@@ -806,7 +866,7 @@
       "createdAt": "2026-11-01T06:31:02Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 750.3006858333333,
+      "waitingHours": 778.4585055555556,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/161"
@@ -851,7 +911,7 @@
       "createdAt": "2026-10-27T17:09:50Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 859.6540191666667,
+      "waitingHours": 887.8118388888889,
       "comments": 58,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/157"
@@ -881,7 +941,7 @@
       "createdAt": "2026-10-26T03:26:42Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 897.3729080555555,
+      "waitingHours": 925.5307277777778,
       "comments": 3,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/153"
@@ -926,7 +986,7 @@
       "createdAt": "2026-10-23T03:47:48Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 969.0212413888889,
+      "waitingHours": 997.1790611111111,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/142"
@@ -956,7 +1016,7 @@
       "createdAt": "2026-10-22T11:40:56Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 985.1356858333334,
+      "waitingHours": 1013.2935055555556,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/139"
@@ -971,7 +1031,7 @@
       "createdAt": "2026-10-22T11:13:49Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 985.5876302777777,
+      "waitingHours": 1013.74545,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/138"
@@ -1046,7 +1106,7 @@
       "createdAt": "2026-10-18T09:15:01Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1083.5676302777779,
+      "waitingHours": 1111.72545,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/133"
@@ -1106,7 +1166,7 @@
       "createdAt": "2026-10-14T16:47:12Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1172.031241388889,
+      "waitingHours": 1200.1890611111112,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/125"
@@ -1166,8 +1226,8 @@
       "createdAt": "2026-10-13T13:49:29Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1198.9931858333334,
-      "comments": 2,
+      "waitingHours": 1227.1510055555555,
+      "comments": 3,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/120"
     },
@@ -1181,7 +1241,7 @@
       "createdAt": "2026-10-12T21:31:09Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1215.2987413888889,
+      "waitingHours": 1243.4565611111111,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/119"
@@ -1271,7 +1331,7 @@
       "createdAt": "2026-10-10T08:14:06Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1276.5829080555557,
+      "waitingHours": 1304.7407277777777,
       "comments": 6,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/112"
@@ -1286,7 +1346,7 @@
       "createdAt": "2026-10-08T08:22:20Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1324.4456858333333,
+      "waitingHours": 1352.6035055555556,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/110"
@@ -1361,7 +1421,7 @@
       "createdAt": "2026-10-05T02:06:02Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1402.7173525,
+      "waitingHours": 1430.8751722222223,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/101"
@@ -1376,7 +1436,7 @@
       "createdAt": "2026-10-03T05:56:58Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1446.868463611111,
+      "waitingHours": 1475.0262833333334,
       "comments": 13,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/83"
@@ -1556,7 +1616,7 @@
       "createdAt": "2026-09-25T07:39:56Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1637.1523525,
+      "waitingHours": 1665.3101722222223,
       "comments": 8,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/62"
@@ -1706,7 +1766,7 @@
       "createdAt": "2026-09-23T13:06:33Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1679.708741388889,
+      "waitingHours": 1707.8665611111112,
       "comments": 4,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/pull/47"
