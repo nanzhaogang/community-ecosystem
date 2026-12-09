@@ -1,19 +1,1332 @@
 {
-  "generatedAt": "2026-12-08T03:55:17.717Z",
+  "generatedAt": "2026-12-09T01:06:21.670Z",
   "items": [
     {
-      "number": 2138,
-      "title": "fix(launcher): give the Linux binary the account service default",
-      "author": "nanzhaogang",
+      "number": 2238,
+      "title": "fix(mac): resolve the manifest/notary tension — sign everything, re-snapshot after signing",
+      "author": "qingkwl",
       "contributionType": "external",
       "state": "open",
       "isDraft": false,
-      "createdAt": "2026-12-08T03:35:07Z",
+      "createdAt": "2026-12-08T23:33:09Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 0.3363102777777778,
+      "waitingHours": 1.5535194444444445,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "release:fix",
+        "bot-reviewed",
+        "priority:P2",
+        "source:ci-gate",
+        "area:packaging"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2238"
+    },
+    {
+      "number": 2237,
+      "title": "test(evolve): finish the remaining evolve cases",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": true,
+      "createdAt": "2026-12-08T22:15:21Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 2.8501861111111113,
+      "comments": 0,
+      "labels": [
+        "release:internal"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2237"
+    },
+    {
+      "number": 2236,
+      "title": "fix(ci): judge D7 uninstall residue by data footprint, not an empty dir (#2234)",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T20:47:29Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 4.3146305555555555,
+      "comments": 3,
+      "labels": [
+        "release:fix",
+        "needs-human",
+        "area:desktop",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2236"
+    },
+    {
+      "number": 2235,
+      "title": "test(idea-tree): accept the settled end answer in the pause-to-end journey",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T20:40:24Z",
+      "mergedAt": "2026-12-08T22:21:44Z",
+      "closedAt": "2026-12-08T22:21:44Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "release:internal"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2235"
+    },
+    {
+      "number": 2232,
+      "title": "fix(desktop): a refusal is a state of the turn, on the card and in the docs (#1599)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T16:58:05Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 8.137963888888889,
+      "comments": 4,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop",
+        "area:web"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2232"
+    },
+    {
+      "number": 2231,
+      "title": "test(ci): guard the Windows provisioning step's pinned PyInstaller",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T16:39:11Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 8.452963888888888,
+      "comments": 4,
+      "labels": [
+        "release:internal",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2231"
+    },
+    {
+      "number": 2230,
+      "title": "fix(desktop): an empty Session draws no task header (#2217)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T15:13:58Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 9.873241666666667,
+      "comments": 4,
+      "labels": [
+        "bug",
+        "release:fix",
+        "bot-reviewed",
+        "UI",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2230"
+    },
+    {
+      "number": 2229,
+      "title": "fix(desktop): align a Project name with its child Sessions and draw 项目's + as the shared icon (#2213)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T14:32:40Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 10.561575,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "release:fix",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2229"
+    },
+    {
+      "number": 2228,
+      "title": "feat(feedback): show each report's processing status in 我的反馈",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": true,
+      "createdAt": "2026-12-08T14:32:27Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 10.56518611111111,
+      "comments": 0,
+      "labels": [
+        "release:feature"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2228"
+    },
+    {
+      "number": 2227,
+      "title": "feat(feedback): expose a receipt-bound processing status read",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T14:14:12Z",
+      "mergedAt": "2026-12-08T16:12:51Z",
+      "closedAt": "2026-12-08T16:12:51Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "release:feature"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2227"
+    },
+    {
+      "number": 2226,
+      "title": "fix(desktop): keep reply duration above the answer",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T13:48:03Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 11.30518611111111,
+      "comments": 0,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2226"
+    },
+    {
+      "number": 2225,
+      "title": "docs(memory): document the Artifact-version repair path and pin its idempotency",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T13:46:35Z",
+      "mergedAt": "2026-12-08T15:04:44Z",
+      "closedAt": "2026-12-08T15:04:44Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [
+        "release:docs"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2225"
+    },
+    {
+      "number": 2224,
+      "title": "fix(feedback): show the reported title and excerpt in the history row",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T13:35:57Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 11.506852777777778,
+      "comments": 9,
+      "labels": [
+        "bug",
+        "release:fix",
+        "bot-reviewed",
+        "priority:P2",
+        "area:desktop",
+        "area:web"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2224"
+    },
+    {
+      "number": 2222,
+      "title": "fix(desktop): configure the product web search settings instead of an unsupported notice",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T13:32:34Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 11.563241666666666,
+      "comments": 3,
+      "labels": [
+        "release:fix",
+        "bot-reviewed",
+        "UI",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2222"
+    },
+    {
+      "number": 2221,
+      "title": "fix(models): make a passing connection test one short verdict line",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T13:32:05Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 11.571297222222222,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "release:fix",
+        "bot-reviewed",
+        "priority:P2",
+        "area:desktop",
+        "area:web"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2221"
+    },
+    {
+      "number": 2220,
+      "title": "feat(desktop): mark unloaded requests and label the time column",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": true,
+      "createdAt": "2026-12-08T13:31:29Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 11.581297222222222,
+      "comments": 0,
+      "labels": [
+        "release:feature"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2220"
+    },
+    {
+      "number": 2219,
+      "title": "fix(packaging): derive the sd-services freeze list from the staged venv",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T13:28:45Z",
+      "mergedAt": "2026-12-09T00:58:47Z",
+      "closedAt": "2026-12-09T00:58:47Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "release:fix",
+        "area:packaging"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2219"
+    },
+    {
+      "number": 2218,
+      "title": "fix(desktop): keep the trajectory toolbar and columns usable when narrow",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": true,
+      "createdAt": "2026-12-08T13:14:03Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 11.871852777777777,
+      "comments": 0,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2218"
+    },
+    {
+      "number": 2216,
+      "title": "feat(trajectory): draw request boundaries as dots and pair tool calls with their results",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": true,
+      "createdAt": "2026-12-08T12:58:43Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 12.127408333333333,
+      "comments": 0,
+      "labels": [
+        "release:feature"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2216"
+    },
+    {
+      "number": 2211,
+      "title": "fix(mcp): record MCP transport failures as transport-error (#2114)",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T12:11:19Z",
+      "mergedAt": "2026-12-08T16:12:51Z",
+      "closedAt": "2026-12-08T16:12:51Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2211"
+    },
+    {
+      "number": 2210,
+      "title": "chore(release): bump the version to 1.0.0",
+      "author": "nanzhaogang",
+      "contributionType": "external",
+      "state": "closed",
+      "isDraft": false,
+      "createdAt": "2026-12-08T12:09:25Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-08T13:27:26Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2210"
+    },
+    {
+      "number": 2204,
+      "title": "chore(release): bump the version to 0.4.2",
+      "author": "nanzhaogang",
+      "contributionType": "external",
+      "state": "closed",
+      "isDraft": false,
+      "createdAt": "2026-12-08T11:59:07Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-08T12:07:44Z",
+      "waitingHours": null,
       "comments": 0,
       "labels": [],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2204"
+    },
+    {
+      "number": 2202,
+      "title": "test(desktop): walk one MCP tool through a result, a typed failure and a retry",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "closed",
+      "isDraft": false,
+      "createdAt": "2026-12-08T11:19:24Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-08T13:33:00Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2202"
+    },
+    {
+      "number": 2200,
+      "title": "ci(package): add GitCode release upload to the Package workflow",
+      "author": "nanzhaogang",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T11:12:24Z",
+      "mergedAt": "2026-12-08T14:18:26Z",
+      "closedAt": "2026-12-08T14:18:26Z",
+      "waitingHours": null,
+      "comments": 3,
+      "labels": [
+        "needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2200"
+    },
+    {
+      "number": 2199,
+      "title": "fix(package): stop a Windows build from a too-deep checkout early, and give the Windows installer job PyInstaller",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T11:09:05Z",
+      "mergedAt": "2026-12-08T14:19:50Z",
+      "closedAt": "2026-12-08T14:19:50Z",
+      "waitingHours": null,
+      "comments": 8,
+      "labels": [
+        "release:fix",
+        "needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2199"
+    },
+    {
+      "number": 2198,
+      "title": "fix(desktop): reset fetching for every keyed provider and gate the DeepSeek fetch source",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "closed",
+      "isDraft": false,
+      "createdAt": "2026-12-08T11:04:18Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-08T17:06:46Z",
+      "waitingHours": null,
+      "comments": 3,
+      "labels": [
+        "release:fix",
+        "needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2198"
+    },
+    {
+      "number": 2197,
+      "title": "fix(desktop): show each session's own run state in the sidebar",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T10:49:00Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 14.289352777777777,
+      "comments": 2,
+      "labels": [
+        "release:fix",
+        "area:desktop",
+        "area:api"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2197"
+    },
+    {
+      "number": 2196,
+      "title": "Add an in-product Hyperbot connection and keep unconfigured stacks usable",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T10:44:37Z",
+      "mergedAt": "2026-12-08T10:58:15Z",
+      "closedAt": "2026-12-08T10:58:15Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "release:fix",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2196"
+    },
+    {
+      "number": 2195,
+      "title": "feat(trajectory): show what each record says, with per-type detail tabs",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T10:39:20Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 14.450463888888889,
+      "comments": 4,
+      "labels": [
+        "feature",
+        "release:feature",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop",
+        "area:provenance"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2195"
+    },
+    {
+      "number": 2194,
+      "title": "fix(swarm): let picture outputs be image files",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T10:21:57Z",
+      "mergedAt": "2026-12-08T14:37:50Z",
+      "closedAt": "2026-12-08T14:37:51Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "release:fix",
+        "bot-reviewed",
+        "priority:P2",
+        "area:adapter-jw"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2194"
+    },
+    {
+      "number": 2193,
+      "title": "test(desktop): an MCP tool's failure is recorded and its retry recovers without a second write (#2091 M10)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T10:20:07Z",
+      "mergedAt": "2026-12-08T14:13:28Z",
+      "closedAt": "2026-12-08T14:13:28Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2193"
+    },
+    {
+      "number": 2192,
+      "title": "fix(desktop): list only the run's files that still exist",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T10:13:34Z",
+      "mergedAt": "2026-12-08T16:32:11Z",
+      "closedAt": "2026-12-08T16:32:11Z",
+      "waitingHours": null,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "release:fix",
+        "bot-reviewed",
+        "priority:P2",
+        "area:desktop",
+        "area:api"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2192"
+    },
+    {
+      "number": 2191,
+      "title": "feat(prompt): steer picture results into image files",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T09:55:49Z",
+      "mergedAt": "2026-12-08T13:59:50Z",
+      "closedAt": "2026-12-08T13:59:50Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "feature",
+        "release:feature",
+        "bot-reviewed",
+        "priority:P2"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2191"
+    },
+    {
+      "number": 2190,
+      "title": "fix(desktop): keep a one-sided comparison in one column",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T09:53:06Z",
+      "mergedAt": "2026-12-08T16:32:11Z",
+      "closedAt": "2026-12-08T16:32:11Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "release:fix",
+        "needs-human",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2190"
+    },
+    {
+      "number": 2189,
+      "title": "test(memory): finish the remaining memory cases on local storage",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T09:44:56Z",
+      "mergedAt": "2026-12-09T00:06:13Z",
+      "closedAt": "2026-12-09T00:06:13Z",
+      "waitingHours": null,
+      "comments": 7,
+      "labels": [
+        "release:internal",
+        "regression",
+        "bot-reviewed",
+        "priority:P1",
+        "area:desktop",
+        "area:api",
+        "area:memory"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2189"
+    },
+    {
+      "number": 2187,
+      "title": "test(memory): remove the cases that only served the web graph UI",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": true,
+      "createdAt": "2026-12-08T09:28:47Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 15.626297222222222,
+      "comments": 3,
+      "labels": [
+        "feature",
+        "release:internal",
+        "bot-reviewed",
+        "priority:P2",
+        "source:goal",
+        "area:web",
+        "area:memory",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2187"
+    },
+    {
+      "number": 2186,
+      "title": "fix(memory): cite a catalogued Artifact version the graph mirror missed",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T08:55:29Z",
+      "mergedAt": "2026-12-08T13:42:09Z",
+      "closedAt": "2026-12-08T13:42:09Z",
+      "waitingHours": null,
+      "comments": 4,
+      "labels": [
+        "bug",
+        "release:fix",
+        "bot-reviewed",
+        "priority:P0",
+        "source:manual-test",
+        "area:api",
+        "area:provenance",
+        "area:memory"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2186"
+    },
+    {
+      "number": 2185,
+      "title": "test(ci): guard the pinned freeze build tool in every provisioning path",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T08:50:13Z",
+      "mergedAt": "2026-12-08T14:04:21Z",
+      "closedAt": "2026-12-08T14:04:21Z",
+      "waitingHours": null,
+      "comments": 3,
+      "labels": [
+        "release:internal",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2185"
+    },
+    {
+      "number": 2184,
+      "title": "fix(mac): gates 3c/4 follow the venv-rail retirement (run 48016299863)",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T08:43:19Z",
+      "mergedAt": "2026-12-08T19:17:21Z",
+      "closedAt": "2026-12-08T19:17:21Z",
+      "waitingHours": null,
+      "comments": 5,
+      "labels": [
+        "release:fix",
+        "bot-reviewed",
+        "kind:bug",
+        "priority:P2",
+        "source:ci-gate",
+        "area:packaging"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2184"
+    },
+    {
+      "number": 2183,
+      "title": "Invalidate the desktop Hyperbot cache when the bundle recipe changes",
+      "author": "Birfy",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T08:39:47Z",
+      "mergedAt": "2026-12-08T08:40:13Z",
+      "closedAt": "2026-12-08T08:40:13Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2183"
+    },
+    {
+      "number": 2182,
+      "title": "Keep the bundled Hyperbot Worker within Windows path limits",
+      "author": "Birfy",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T08:37:53Z",
+      "mergedAt": "2026-12-08T08:38:01Z",
+      "closedAt": "2026-12-08T08:38:01Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2182"
+    },
+    {
+      "number": 2181,
+      "title": "fix(desktop): show uploaded artifacts in the 产物 list and open them by id",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T08:36:14Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 16.502130555555556,
+      "comments": 4,
+      "labels": [
+        "bug",
+        "release:fix",
+        "needs-human",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2181"
+    },
+    {
+      "number": 2180,
+      "title": "test(e2e): keep budget-derived request timeouts at one second",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T08:32:04Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 16.571575,
+      "comments": 3,
+      "labels": [
+        "release:internal"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2180"
+    },
+    {
+      "number": 2179,
+      "title": "fix(desktop): show real stage, idle budget and stall notice for long turns",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T08:31:02Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 16.588797222222222,
+      "comments": 2,
+      "labels": [
+        "release:fix",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2179"
+    },
+    {
+      "number": 2178,
+      "title": "fix(mcp): count custom records with numeric identifiers",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T08:30:03Z",
+      "mergedAt": "2026-12-08T11:40:55Z",
+      "closedAt": "2026-12-08T11:40:55Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2178"
+    },
+    {
+      "number": 2177,
+      "title": "Bundle Hyperbot in Windows and macOS desktop installers",
+      "author": "Birfy",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T08:29:20Z",
+      "mergedAt": "2026-12-08T08:33:03Z",
+      "closedAt": "2026-12-08T08:33:03Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [
+        "needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2177"
+    },
+    {
+      "number": 2176,
+      "title": "fix(desktop): render the native web search configuration instead of an unsupported notice",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "closed",
+      "isDraft": false,
+      "createdAt": "2026-12-08T08:19:31Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-08T17:06:49Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "release:fix",
+        "needs-human",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2176"
+    },
+    {
+      "number": 2172,
+      "title": "test(e2e): give the error-diagnostics journey its own session",
+      "author": "nanzhaogang",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T07:58:44Z",
+      "mergedAt": "2026-12-08T10:11:44Z",
+      "closedAt": "2026-12-08T10:11:44Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [
+        "release:internal",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2172"
+    },
+    {
+      "number": 2171,
+      "title": "fix(desktop): report a stopped Idea Tree sidecar and stop claiming no session is open",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T07:51:23Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 17.249630555555555,
+      "comments": 3,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2171"
+    },
+    {
+      "number": 2169,
+      "title": "fix(win-perf): stub Hyperbot so Windows first-chat smoke can measure ⑤",
+      "author": "Birfy",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T07:46:38Z",
+      "mergedAt": "2026-12-08T07:46:44Z",
+      "closedAt": "2026-12-08T07:46:44Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2169"
+    },
+    {
+      "number": 2168,
+      "title": "fix(research-package): dedupe repeat imports and show import feedback",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T07:44:11Z",
+      "mergedAt": "2026-12-08T14:37:50Z",
+      "closedAt": "2026-12-08T14:37:50Z",
+      "waitingHours": null,
+      "comments": 4,
+      "labels": [
+        "release:fix",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2168"
+    },
+    {
+      "number": 2165,
+      "title": "chore(ci): collapse priority:P3 into priority:P2 and stop emitting source:in-app in feedback-worker",
+      "author": "zhaochen39",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T07:33:22Z",
+      "mergedAt": "2026-12-08T10:20:35Z",
+      "closedAt": "2026-12-08T10:20:35Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "release:internal",
+        "bot-reviewed"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2165"
+    },
+    {
+      "number": 2162,
+      "title": "fix(desktop): hold Tab inside the five dialogs that only had Escape (#1745)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T07:06:07Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 18.004075,
+      "comments": 9,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "UI",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2162"
+    },
+    {
+      "number": 2160,
+      "title": "fix(governance): a refusal is a state of the turn, not of one tool call (#1599)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T06:53:46Z",
+      "mergedAt": "2026-12-08T11:40:55Z",
+      "closedAt": "2026-12-08T11:40:55Z",
+      "waitingHours": null,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "priority:P2",
+        "area:api"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2160"
+    },
+    {
+      "number": 2159,
+      "title": "fix(permissions): Always Allow covers host commands, and 允许同类 covers one subcommand (#2136)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T06:47:01Z",
+      "mergedAt": "2026-12-08T16:32:11Z",
+      "closedAt": "2026-12-08T16:32:11Z",
+      "waitingHours": null,
+      "comments": 23,
+      "labels": [
+        "bug",
+        "needs-human",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop",
+        "area:api"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2159"
+    },
+    {
+      "number": 2158,
+      "title": "fix(desktop): show a confirm hint for evolve checkpoints written as prose",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T06:34:50Z",
+      "mergedAt": "2026-12-08T14:37:50Z",
+      "closedAt": "2026-12-08T14:37:50Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "release:fix",
+        "needs-human",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2158"
+    },
+    {
+      "number": 2157,
+      "title": "fix(ci): stop a leaked jw group on a failed start and keep the macOS perf-smoke diagnostics",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T06:24:25Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 18.699075,
+      "comments": 2,
+      "labels": [
+        "release:fix",
+        "needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2157"
+    },
+    {
+      "number": 2156,
+      "title": "fix(mac): provision PyInstaller for both freeze venvs (run 47995254953)",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T06:21:19Z",
+      "mergedAt": "2026-12-08T08:04:19Z",
+      "closedAt": "2026-12-08T08:04:19Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2156"
+    },
+    {
+      "number": 2155,
+      "title": "fix(hyperbot): keep API up when Hyperbot is selected but unconfigured; stop win smoke early on stack exit",
+      "author": "Birfy",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T06:08:41Z",
+      "mergedAt": "2026-12-08T06:16:01Z",
+      "closedAt": "2026-12-08T06:16:01Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2155"
+    },
+    {
+      "number": 2154,
+      "title": "ci(linux): upload perf-metrics for single-file binary (size/extract/residue)",
+      "author": "Birfy",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T06:08:41Z",
+      "mergedAt": "2026-12-08T06:19:45Z",
+      "closedAt": "2026-12-08T06:19:46Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [
+        "needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2154"
+    },
+    {
+      "number": 2153,
+      "title": "fix(evolve): report unknown token usage instead of a definite zero",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T06:02:46Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 19.059908333333333,
+      "comments": 2,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2153"
+    },
+    {
+      "number": 2152,
+      "title": "feat(workspace): let a Project use a local folder as its external workspace",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T05:56:48Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 19.159352777777777,
+      "comments": 10,
+      "labels": [
+        "release:feature"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2152"
+    },
+    {
+      "number": 2151,
+      "title": "fix(web): recover a credits token the account gateway rejected",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T05:54:27Z",
+      "mergedAt": "2026-12-08T08:09:35Z",
+      "closedAt": "2026-12-08T08:09:36Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2151"
+    },
+    {
+      "number": 2150,
+      "title": "fix(desktop): end the session sidebar in the gutter instead of a stray 1px line",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T05:54:01Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 19.20574166666667,
+      "comments": 2,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2150"
+    },
+    {
+      "number": 2149,
+      "title": "fix(research-package): keep complete exports a superset and size estimates comparable",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T05:36:07Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 19.504075,
+      "comments": 1,
+      "labels": [
+        "release:fix",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2149"
+    },
+    {
+      "number": 2148,
+      "title": "feat(desktop): show storage locations and open their folders (#2134)",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T05:33:16Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 19.551575,
+      "comments": 2,
+      "labels": [
+        "release:feature",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2148"
+    },
+    {
+      "number": 2147,
+      "title": "fix(desktop): heal a credits token the account gateway rejected",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T05:28:59Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 19.62296388888889,
+      "comments": 5,
+      "labels": [
+        "release:fix",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2147"
+    },
+    {
+      "number": 2146,
+      "title": "fix(idea-tree): explain a spent round budget and keep the engine refusal",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-08T05:24:16Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 19.701575,
+      "comments": 2,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2146"
+    },
+    {
+      "number": 2145,
+      "title": "fix(desktop): stop a bare Idea Tree command from looking sendable",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T05:01:39Z",
+      "mergedAt": "2026-12-08T07:01:40Z",
+      "closedAt": "2026-12-08T07:01:40Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "release:fix",
+        "UI"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2145"
+    },
+    {
+      "number": 2144,
+      "title": "ci(win): wire perf-smoke-win into windows-desktop for sessions.json",
+      "author": "Birfy",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T05:00:14Z",
+      "mergedAt": "2026-12-08T05:00:24Z",
+      "closedAt": "2026-12-08T05:00:24Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2144"
+    },
+    {
+      "number": 2143,
+      "title": "fix(desktop): spell the frozen launcher per platform in the in-place env case",
+      "author": "qingkwl",
+      "contributionType": "external",
+      "state": "closed",
+      "isDraft": false,
+      "createdAt": "2026-12-08T04:46:51Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-08T05:22:01Z",
+      "waitingHours": null,
+      "comments": 3,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2143"
+    },
+    {
+      "number": 2138,
+      "title": "fix(linux): restore sign-in and the local token entry on the packaged build",
+      "author": "nanzhaogang",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-08T03:35:07Z",
+      "mergedAt": "2026-12-08T12:02:49Z",
+      "closedAt": "2026-12-08T12:02:49Z",
+      "waitingHours": null,
+      "comments": 11,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "priority:P0",
+        "source:user-feedback",
+        "area:desktop",
+        "area:api"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2138"
     },
     {
@@ -26,9 +1339,16 @@
       "createdAt": "2026-12-08T03:33:08Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 0.36936583333333334,
-      "comments": 0,
-      "labels": [],
+      "waitingHours": 21.553797222222222,
+      "comments": 2,
+      "labels": [
+        "bot-reviewed",
+        "performance",
+        "priority:P2",
+        "area:desktop",
+        "area:api",
+        "area:packaging"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2137"
     },
     {
@@ -41,7 +1361,7 @@
       "createdAt": "2026-12-08T03:03:21Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 0.8657547222222223,
+      "waitingHours": 22.05018611111111,
       "comments": 0,
       "labels": [
         "release:fix"
@@ -53,14 +1373,18 @@
       "title": "fix(api): keep a run's stream when one event cannot be persisted",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-08T02:38:33Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 1.2790880555555555,
-      "comments": 1,
-      "labels": [],
+      "mergedAt": "2026-12-08T05:35:38Z",
+      "closedAt": "2026-12-08T05:35:38Z",
+      "waitingHours": null,
+      "comments": 4,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "area:api"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2130"
     },
     {
@@ -68,14 +1392,19 @@
       "title": "test(mac): pin the host platform in the in-place packagedEnv test (run 47967555335)",
       "author": "qingkwl",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-08T02:32:21Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 1.382421388888889,
-      "comments": 1,
-      "labels": [],
+      "mergedAt": "2026-12-08T05:33:41Z",
+      "closedAt": "2026-12-08T05:33:42Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "source:ci-gate",
+        "area:packaging"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2129"
     },
     {
@@ -83,22 +1412,27 @@
       "title": "feat(models): keep the last connectivity test on the profile",
       "author": "ink999107",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-08T02:09:21Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 1.7657547222222223,
-      "comments": 0,
+      "mergedAt": "2026-12-08T14:04:21Z",
+      "closedAt": "2026-12-08T14:04:21Z",
+      "waitingHours": null,
+      "comments": 8,
       "labels": [
+        "feature",
         "release:feature",
-        "UI"
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop",
+        "area:api"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2128"
     },
     {
       "number": 2126,
-      "title": "chore(issues): require target completion date with priority-based SLA automation",
+      "title": "chore(issues): add optional target completion date with priority-based SLA automation",
       "author": "zhaochen39",
       "contributionType": "external",
       "state": "open",
@@ -106,11 +1440,14 @@
       "createdAt": "2026-12-08T01:36:19Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 2.3163102777777778,
-      "comments": 2,
+      "waitingHours": 23.500741666666666,
+      "comments": 17,
       "labels": [
+        "feature",
         "release:internal",
-        "needs-human"
+        "needs-human",
+        "bot-reviewed",
+        "area:ci"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2126"
     },
@@ -119,29 +1456,40 @@
       "title": "fix(win-perf): BOM-less judged logs, and a guard that sees the write verb",
       "author": "qingkwl",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T23:25:17Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 4.5001991666666665,
-      "comments": 0,
-      "labels": [],
+      "mergedAt": "2026-12-08T14:15:30Z",
+      "closedAt": "2026-12-08T14:15:30Z",
+      "waitingHours": null,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "release:internal",
+        "bot-reviewed",
+        "priority:P2",
+        "area:desktop"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2118"
     },
     {
       "number": 2117,
-      "title": "test(desktop): one package through export, download, import, reload and continue (#2090 P11)",
+      "title": "test(desktop): the Idea Tree and research-package journeys on the desktop UI (#2090 P11, I09)",
       "author": "yuanzhou75",
       "contributionType": "internal",
       "state": "open",
-      "isDraft": true,
+      "isDraft": false,
       "createdAt": "2026-12-07T22:06:06Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 5.819921388888889,
-      "comments": 0,
-      "labels": [],
+      "waitingHours": 27.00435277777778,
+      "comments": 6,
+      "labels": [
+        "bot-reviewed",
+        "priority:P2",
+        "area:desktop",
+        "area:ci"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2117"
     },
     {
@@ -150,13 +1498,17 @@
       "author": "yuanzhou75",
       "contributionType": "internal",
       "state": "open",
-      "isDraft": true,
+      "isDraft": false,
       "createdAt": "2026-12-07T17:37:26Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 10.297699166666666,
-      "comments": 1,
-      "labels": [],
+      "waitingHours": 31.482130555555557,
+      "comments": 9,
+      "labels": [
+        "release:internal",
+        "bot-reviewed",
+        "area:api"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2115"
     },
     {
@@ -184,8 +1536,8 @@
       "createdAt": "2026-12-07T16:53:14Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 11.034365833333334,
-      "comments": 0,
+      "waitingHours": 32.21879722222222,
+      "comments": 2,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2112"
     },
@@ -194,14 +1546,18 @@
       "title": "test(st): assert the MCP availability pre-check before an attempt (#2091 M01)",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T16:45:23Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 11.165199166666667,
-      "comments": 3,
-      "labels": [],
+      "mergedAt": "2026-12-08T10:20:35Z",
+      "closedAt": "2026-12-08T10:20:35Z",
+      "waitingHours": null,
+      "comments": 14,
+      "labels": [
+        "release:internal",
+        "bot-reviewed",
+        "area:api"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2111"
     },
     {
@@ -226,13 +1582,13 @@
       "title": "test(evolve): run an open-evolve search on a real model",
       "author": "ink999107",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T16:23:28Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 11.530476944444445,
-      "comments": 0,
+      "mergedAt": "2026-12-08T04:27:39Z",
+      "closedAt": "2026-12-08T04:27:39Z",
+      "waitingHours": null,
+      "comments": 2,
       "labels": [
         "release:internal"
       ],
@@ -243,15 +1599,18 @@
       "title": "test(reviewer): assert quick and deep reviews on a real model",
       "author": "ink999107",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T16:23:04Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 11.53714361111111,
-      "comments": 0,
+      "mergedAt": "2026-12-08T14:04:21Z",
+      "closedAt": "2026-12-08T14:04:22Z",
+      "waitingHours": null,
+      "comments": 5,
       "labels": [
-        "release:internal"
+        "feature",
+        "release:internal",
+        "bot-reviewed",
+        "area:ci"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2108"
     },
@@ -260,13 +1619,13 @@
       "title": "test(reviewer): cover in-flight, expanded and stale card states",
       "author": "ink999107",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T16:11:08Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 11.7360325,
-      "comments": 0,
+      "mergedAt": "2026-12-08T04:28:35Z",
+      "closedAt": "2026-12-08T04:28:35Z",
+      "waitingHours": null,
+      "comments": 2,
       "labels": [
         "release:internal"
       ],
@@ -277,13 +1636,13 @@
       "title": "test(evolve): cover stream resume, retry and refused stops",
       "author": "ink999107",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T16:10:37Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 11.744643611111112,
-      "comments": 0,
+      "mergedAt": "2026-12-08T04:28:13Z",
+      "closedAt": "2026-12-08T04:28:13Z",
+      "waitingHours": null,
+      "comments": 2,
       "labels": [
         "release:internal"
       ],
@@ -295,13 +1654,18 @@
       "author": "yuanzhou75",
       "contributionType": "internal",
       "state": "open",
-      "isDraft": true,
+      "isDraft": false,
       "createdAt": "2026-12-07T16:07:46Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 11.792143611111111,
-      "comments": 0,
-      "labels": [],
+      "waitingHours": 32.976575,
+      "comments": 4,
+      "labels": [
+        "release:internal",
+        "bot-reviewed",
+        "priority:P2",
+        "area:desktop"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2105"
     },
     {
@@ -309,15 +1673,19 @@
       "title": "test(memory): assert a real model declares citations and chips resolve",
       "author": "ink999107",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T16:01:47Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 11.891865833333334,
-      "comments": 0,
+      "mergedAt": "2026-12-08T14:04:21Z",
+      "closedAt": "2026-12-08T14:04:21Z",
+      "waitingHours": null,
+      "comments": 4,
       "labels": [
-        "release:internal"
+        "feature",
+        "release:internal",
+        "bot-reviewed",
+        "area:memory",
+        "area:ci"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2104"
     },
@@ -326,12 +1694,12 @@
       "title": "test(st): cover the research-package and Idea Tree public entry (#2090 P03/P08/I01/I05/I06)",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T13:21:17Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 14.566865833333333,
+      "mergedAt": "2026-12-08T04:42:32Z",
+      "closedAt": "2026-12-08T04:42:32Z",
+      "waitingHours": null,
       "comments": 3,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2097"
@@ -341,12 +1709,12 @@
       "title": "test(workspace): pin the three loss shapes the model view can report",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T12:47:21Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 15.132421388888888,
+      "mergedAt": "2026-12-08T04:28:35Z",
+      "closedAt": "2026-12-08T04:28:35Z",
+      "waitingHours": null,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2096"
@@ -356,13 +1724,13 @@
       "title": "test(api): apply the Idea Tree bound table to the server contract",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T12:46:01Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 15.15464361111111,
-      "comments": 4,
+      "mergedAt": "2026-12-08T04:28:35Z",
+      "closedAt": "2026-12-08T04:28:35Z",
+      "waitingHours": null,
+      "comments": 6,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2095"
     },
@@ -371,13 +1739,13 @@
       "title": "fix(desktop): keep the composer draft when switching Projects or Sessions",
       "author": "ink999107",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T12:24:27Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 15.514088055555556,
-      "comments": 2,
+      "mergedAt": "2026-12-08T05:35:38Z",
+      "closedAt": "2026-12-08T05:35:38Z",
+      "waitingHours": null,
+      "comments": 3,
       "labels": [
         "release:fix",
         "needs-human",
@@ -441,15 +1809,17 @@
       "title": "test(reviewer): cover deep source probing and the restricted sub-agent",
       "author": "ink999107",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T11:56:09Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 15.985754722222222,
-      "comments": 1,
+      "mergedAt": "2026-12-08T05:01:33Z",
+      "closedAt": "2026-12-08T05:01:33Z",
+      "waitingHours": null,
+      "comments": 3,
       "labels": [
-        "release:internal"
+        "feature",
+        "release:internal",
+        "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2088"
     },
@@ -530,7 +1900,7 @@
       "createdAt": "2026-12-07T11:40:48Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 16.241588055555557,
+      "waitingHours": 37.42601944444444,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2083"
@@ -540,17 +1910,20 @@
       "title": "feat(desktop): read artifact dialogs full screen, and offer a reader type size",
       "author": "ink999107",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T11:37:38Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 16.294365833333334,
-      "comments": 2,
+      "mergedAt": "2026-12-08T14:16:22Z",
+      "closedAt": "2026-12-08T14:16:22Z",
+      "waitingHours": null,
+      "comments": 7,
       "labels": [
+        "feature",
         "release:feature",
         "needs-human",
-        "UI"
+        "bot-reviewed",
+        "UI",
+        "area:desktop"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2082"
     },
@@ -559,17 +1932,21 @@
       "title": "fix(desktop): bound and report workspace media reads honestly",
       "author": "ink999107",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T11:34:07Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 16.352976944444446,
-      "comments": 1,
+      "mergedAt": "2026-12-08T14:37:50Z",
+      "closedAt": "2026-12-08T14:37:50Z",
+      "waitingHours": null,
+      "comments": 3,
       "labels": [
         "release:fix",
         "needs-human",
-        "UI"
+        "bot-reviewed",
+        "kind:bug",
+        "UI",
+        "priority:P2",
+        "area:desktop"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2081"
     },
@@ -612,17 +1989,21 @@
       "title": "feat(desktop): follow a running session's trajectory while it works",
       "author": "ink999107",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T10:26:53Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 17.4735325,
-      "comments": 2,
+      "mergedAt": "2026-12-08T13:42:09Z",
+      "closedAt": "2026-12-08T13:42:09Z",
+      "waitingHours": null,
+      "comments": 6,
       "labels": [
+        "feature",
         "release:feature",
         "needs-human",
-        "UI"
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2076"
     },
@@ -687,7 +2068,7 @@
       "createdAt": "2026-12-07T09:21:19Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 18.566310277777777,
+      "waitingHours": 39.75074166666667,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2068"
@@ -717,9 +2098,15 @@
       "createdAt": "2026-12-07T07:33:52Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 20.357143611111113,
-      "comments": 1,
-      "labels": [],
+      "waitingHours": 41.541575,
+      "comments": 10,
+      "labels": [
+        "feature",
+        "bot-reviewed",
+        "performance",
+        "area:api",
+        "area:packaging"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2062"
     },
     {
@@ -764,7 +2151,7 @@
       "createdAt": "2026-12-07T05:05:13Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 22.83464361111111,
+      "waitingHours": 44.019075,
       "comments": 0,
       "labels": [
         "release:feature"
@@ -781,10 +2168,14 @@
       "createdAt": "2026-12-07T05:05:10Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 22.835476944444444,
-      "comments": 0,
+      "waitingHours": 44.01990833333333,
+      "comments": 1,
       "labels": [
-        "release:feature"
+        "feature",
+        "release:feature",
+        "bot-reviewed",
+        "priority:P2",
+        "area:api"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2049"
     },
@@ -798,10 +2189,14 @@
       "createdAt": "2026-12-07T05:05:07Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 22.836310277777777,
-      "comments": 0,
+      "waitingHours": 44.020741666666666,
+      "comments": 1,
       "labels": [
-        "release:internal"
+        "feature",
+        "release:internal",
+        "bot-reviewed",
+        "priority:P2",
+        "area:api"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2048"
     },
@@ -815,10 +2210,11 @@
       "createdAt": "2026-12-07T05:04:30Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 22.846588055555557,
-      "comments": 0,
+      "waitingHours": 44.031019444444446,
+      "comments": 1,
       "labels": [
-        "release:internal"
+        "release:internal",
+        "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2047"
     },
@@ -832,11 +2228,16 @@
       "createdAt": "2026-12-07T05:04:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 22.84742138888889,
-      "comments": 0,
+      "waitingHours": 44.03185277777778,
+      "comments": 1,
       "labels": [
+        "feature",
         "release:internal",
-        "needs-human"
+        "needs-human",
+        "bot-reviewed",
+        "priority:P2",
+        "area:api",
+        "area:runner"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2046"
     },
@@ -914,8 +2315,8 @@
       "createdAt": "2026-12-06T11:57:32Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 39.96269916666667,
-      "comments": 15,
+      "waitingHours": 61.147130555555556,
+      "comments": 16,
       "labels": [
         "release:fix",
         "needs-human"
@@ -976,13 +2377,13 @@
       "title": "fix(desktop): simplify settings descriptions",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isDraft": false,
       "createdAt": "2026-12-05T09:13:00Z",
       "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 66.70492138888889,
-      "comments": 15,
+      "closedAt": "2026-12-08T08:45:04Z",
+      "waitingHours": null,
+      "comments": 18,
       "labels": [
         "release:fix"
       ],
@@ -993,13 +2394,13 @@
       "title": "fix(desktop): simplify settings and unify typography and dropdowns",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isDraft": false,
       "createdAt": "2026-12-05T09:11:58Z",
       "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 66.72214361111111,
-      "comments": 10,
+      "closedAt": "2026-12-08T08:43:59Z",
+      "waitingHours": null,
+      "comments": 13,
       "labels": [
         "release:fix"
       ],
@@ -1392,7 +2793,6 @@
       "labels": [
         "bug",
         "needs-human",
-        "bug/P2",
         "bot-reviewed",
         "UI"
       ],
@@ -1484,7 +2884,6 @@
       "comments": 5,
       "labels": [
         "feature",
-        "priority/unspecified",
         "release:feature",
         "bot-reviewed"
       ],
@@ -1600,7 +2999,6 @@
         "bug",
         "release:fix",
         "needs-human",
-        "bug/P2",
         "bot-reviewed",
         "UI"
       ],
@@ -1611,13 +3009,13 @@
       "title": "fix(desktop): give the tablists the keyboard behaviour they promise",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-04T03:07:42Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 96.79325472222222,
-      "comments": 14,
+      "mergedAt": "2026-12-08T05:01:33Z",
+      "closedAt": "2026-12-08T05:01:33Z",
+      "waitingHours": null,
+      "comments": 15,
       "labels": [
         "bug",
         "needs-human",
@@ -1631,13 +3029,13 @@
       "title": "fix(desktop): give the focus back when a dialog closes",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-04T02:18:18Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 97.61658805555555,
-      "comments": 12,
+      "mergedAt": "2026-12-08T11:40:55Z",
+      "closedAt": "2026-12-08T11:40:55Z",
+      "waitingHours": null,
+      "comments": 15,
       "labels": [
         "bug",
         "needs-human",
@@ -1674,10 +3072,9 @@
       "createdAt": "2026-12-04T01:58:11Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 97.95186583333333,
+      "waitingHours": 119.13629722222223,
       "comments": 5,
       "labels": [
-        "enhancement",
         "needs-human",
         "bot-reviewed"
       ],
@@ -1696,7 +3093,6 @@
       "waitingHours": null,
       "comments": 4,
       "labels": [
-        "enhancement",
         "release:internal",
         "needs-human",
         "bot-reviewed"
@@ -1738,7 +3134,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1846"
@@ -1758,7 +3153,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1845"
@@ -1796,7 +3190,6 @@
       "comments": 11,
       "labels": [
         "bug",
-        "bug/P2",
         "bot-reviewed",
         "UI"
       ],
@@ -1807,13 +3200,13 @@
       "title": "fix(desktop): ask before the model form throws an edit away",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-03T13:53:13Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 110.03464361111111,
-      "comments": 17,
+      "mergedAt": "2026-12-08T05:48:59Z",
+      "closedAt": "2026-12-08T05:48:59Z",
+      "waitingHours": null,
+      "comments": 22,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1839"
     },
@@ -1831,7 +3224,6 @@
       "comments": 4,
       "labels": [
         "bug",
-        "bug/P2",
         "bot-reviewed",
         "UI"
       ],
@@ -1853,7 +3245,6 @@
         "bug",
         "release:fix",
         "needs-human",
-        "bug/P2",
         "bot-reviewed",
         "UI"
       ],
@@ -1949,7 +3340,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed",
         "UI"
       ],
@@ -1987,7 +3377,6 @@
       "waitingHours": null,
       "comments": 6,
       "labels": [
-        "enhancement",
         "needs-human",
         "bot-reviewed",
         "UI"
@@ -2008,7 +3397,6 @@
       "comments": 3,
       "labels": [
         "feature",
-        "priority/unspecified",
         "needs-human",
         "bot-reviewed",
         "UI"
@@ -2025,7 +3413,7 @@
       "createdAt": "2026-12-03T06:34:37Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 117.34464361111111,
+      "waitingHours": 138.529075,
       "comments": 1,
       "labels": [
         "release:performance"
@@ -2085,7 +3473,6 @@
       "comments": 2,
       "labels": [
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1816"
@@ -2161,8 +3548,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "need-human",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1796"
@@ -2211,14 +3596,20 @@
       "title": "fix(desktop): give the search dialog's list its combobox semantics",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
-      "isDraft": true,
+      "state": "merged",
+      "isDraft": false,
       "createdAt": "2026-12-02T16:24:26Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 131.51436583333333,
-      "comments": 2,
-      "labels": [],
+      "mergedAt": "2026-12-08T15:29:02Z",
+      "closedAt": "2026-12-08T15:29:02Z",
+      "waitingHours": null,
+      "comments": 7,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1793"
     },
     {
@@ -2252,8 +3643,8 @@
       "createdAt": "2026-12-02T15:59:52Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 131.9238102777778,
-      "comments": 2,
+      "waitingHours": 153.10824166666666,
+      "comments": 3,
       "labels": [
         "release:fix",
         "bot-reviewed",
@@ -2271,8 +3662,8 @@
       "createdAt": "2026-12-02T15:59:48Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 131.9249213888889,
-      "comments": 2,
+      "waitingHours": 153.1093527777778,
+      "comments": 3,
       "labels": [
         "release:fix",
         "bot-reviewed",
@@ -2290,13 +3681,13 @@
       "createdAt": "2026-12-02T15:28:32Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 132.4460325,
+      "waitingHours": 153.6304638888889,
       "comments": 4,
       "labels": [
-        "enhancement",
         "release:fix",
         "bot-reviewed",
-        "UI"
+        "UI",
+        "area:desktop"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1787"
     },
@@ -2405,7 +3796,7 @@
       "createdAt": "2026-12-02T15:16:34Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 132.64547694444445,
+      "waitingHours": 153.82990833333332,
       "comments": 2,
       "labels": [
         "release:fix",
@@ -2465,7 +3856,6 @@
       "waitingHours": null,
       "comments": 1,
       "labels": [
-        "enhancement",
         "release:fix",
         "bot-reviewed",
         "UI"
@@ -2486,7 +3876,6 @@
       "comments": 2,
       "labels": [
         "feature",
-        "need-human",
         "bot-reviewed",
         "UI"
       ],
@@ -2558,11 +3947,9 @@
       "createdAt": "2026-12-02T09:53:19Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 138.03297694444444,
+      "waitingHours": 159.21740833333334,
       "comments": 14,
       "labels": [
-        "enhancement",
-        "priority/major",
         "needs-human",
         "bot-reviewed",
         "UI"
@@ -2579,7 +3966,7 @@
       "createdAt": "2026-12-02T08:09:14Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 139.76769916666666,
+      "waitingHours": 160.95213055555556,
       "comments": 25,
       "labels": [
         "feature",
@@ -2650,7 +4037,6 @@
       "comments": 3,
       "labels": [
         "feature",
-        "priority/unspecified",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1759"
@@ -2742,7 +4128,6 @@
       "comments": 3,
       "labels": [
         "feature",
-        "priority/unspecified",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1753"
@@ -2892,7 +4277,6 @@
       "comments": 2,
       "labels": [
         "feature",
-        "priority/unspecified",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1738"
@@ -2964,7 +4348,6 @@
       "comments": 15,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "needs-human",
         "bot-reviewed"
@@ -2976,18 +4359,17 @@
       "title": "fix(evolve): retry a broken model stream once, and show what a run lost",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-01T16:48:39Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 155.11075472222223,
-      "comments": 19,
+      "mergedAt": "2026-12-08T10:20:35Z",
+      "closedAt": "2026-12-08T10:20:35Z",
+      "waitingHours": null,
+      "comments": 20,
       "labels": [
         "bug",
         "release:fix",
         "needs-human",
-        "bug/P2",
         "bot-reviewed",
         "UI"
       ],
@@ -3042,7 +4424,7 @@
       "createdAt": "2026-12-01T15:57:41Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 155.96019916666665,
+      "waitingHours": 177.14463055555555,
       "comments": 0,
       "labels": [
         "release:internal"
@@ -3192,7 +4574,6 @@
       "comments": 7,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "needs-human",
         "bot-reviewed",
@@ -3402,7 +4783,6 @@
       "comments": 7,
       "labels": [
         "bug",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1698"
@@ -3421,9 +4801,7 @@
       "comments": 16,
       "labels": [
         "feature",
-        "priority/unspecified",
         "needs-human",
-        "need-human",
         "bot-reviewed",
         "UI"
       ],
@@ -3467,7 +4845,7 @@
     },
     {
       "number": 1685,
-      "title": "fix(installer): in-place same-root upgrade and the Windows update feed end to end (W17-W41)",
+      "title": "fix(installer): in-place same-root upgrade and the Windows update feed end to end (W17-W44)",
       "author": "qingkwl",
       "contributionType": "external",
       "state": "open",
@@ -3475,14 +4853,17 @@
       "createdAt": "2026-12-01T07:23:01Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 164.53797694444444,
-      "comments": 13,
+      "waitingHours": 185.72240833333333,
+      "comments": 17,
       "labels": [
         "bug",
         "needs-human",
         "bot-reviewed",
         "UI",
-        "performance"
+        "performance",
+        "priority:P2",
+        "area:desktop",
+        "area:packaging"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1685"
     },
@@ -3499,7 +4880,6 @@
       "waitingHours": null,
       "comments": 33,
       "labels": [
-        "enhancement",
         "needs-human",
         "bot-reviewed",
         "performance"
@@ -3734,13 +5114,13 @@
       "title": "style(desktop): space the sandbox settings modules and rule their rows",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isDraft": false,
       "createdAt": "2026-11-30T17:43:19Z",
       "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 178.1996436111111,
-      "comments": 12,
+      "closedAt": "2026-12-08T08:24:26Z",
+      "waitingHours": null,
+      "comments": 13,
       "labels": [
         "feature",
         "needs-human",
@@ -3818,7 +5198,6 @@
       "labels": [
         "bug",
         "needs-human",
-        "bug/P2",
         "bot-reviewed",
         "UI"
       ],
@@ -3858,7 +5237,6 @@
       "comments": 2,
       "labels": [
         "bug",
-        "priority/major",
         "bot-reviewed",
         "UI"
       ],
@@ -3924,13 +5302,13 @@
       "title": "style(desktop): draw the proxy page as a list instead of a stack of cards",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isDraft": false,
       "createdAt": "2026-11-30T15:03:52Z",
       "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 180.8571436111111,
-      "comments": 11,
+      "closedAt": "2026-12-08T08:24:43Z",
+      "waitingHours": null,
+      "comments": 12,
       "labels": [
         "needs-human",
         "bot-reviewed",
@@ -3953,7 +5331,6 @@
       "labels": [
         "bug",
         "needs-human",
-        "bug/P3",
         "bot-reviewed",
         "UI"
       ],
@@ -5945,7 +7322,7 @@
       "createdAt": "2026-11-26T10:25:38Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 281.49436583333335,
+      "waitingHours": 302.6787972222222,
       "comments": 3,
       "labels": [
         "bot-reviewed"
@@ -8050,7 +9427,6 @@
         "bug",
         "release:fix",
         "needs-human",
-        "need-human",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1258"
@@ -8089,9 +9465,7 @@
       "comments": 11,
       "labels": [
         "feature",
-        "priority/major",
         "release:feature",
-        "need-human",
         "bot-reviewed",
         "UI"
       ],
@@ -8111,7 +9485,6 @@
       "comments": 8,
       "labels": [
         "feature",
-        "priority/unspecified",
         "bot-reviewed",
         "UI"
       ],
@@ -8152,7 +9525,6 @@
       "labels": [
         "bug",
         "release:internal",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1248"
@@ -8221,7 +9593,6 @@
       "comments": 16,
       "labels": [
         "bug",
-        "priority/unspecified",
         "needs-human",
         "bot-reviewed",
         "UI"
@@ -8238,7 +9609,7 @@
       "createdAt": "2026-11-18T21:03:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 462.86408805555556,
+      "waitingHours": 484.0485194444444,
       "comments": 5,
       "labels": [
         "bug",
@@ -8276,7 +9647,6 @@
       "labels": [
         "feature",
         "needs-human",
-        "need-human",
         "bot-reviewed",
         "UI"
       ],
@@ -8403,7 +9773,6 @@
       "comments": 27,
       "labels": [
         "feature",
-        "priority/major",
         "needs-human",
         "bot-reviewed",
         "UI"
@@ -8443,7 +9812,6 @@
       "labels": [
         "bug",
         "feature",
-        "priority/major",
         "release:feature",
         "needs-human",
         "bot-reviewed",
@@ -8480,7 +9848,6 @@
       "comments": 8,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "bot-reviewed"
       ],
@@ -8500,7 +9867,6 @@
       "comments": 20,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "needs-human",
         "bot-reviewed",
@@ -8560,7 +9926,6 @@
       "comments": 7,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "regression",
         "needs-human",
@@ -8677,7 +10042,6 @@
       "comments": 8,
       "labels": [
         "feature",
-        "priority/major",
         "release:feature",
         "bot-reviewed",
         "performance"
@@ -8778,7 +10142,6 @@
       "comments": 4,
       "labels": [
         "bug",
-        "bug/P3",
         "bot-reviewed",
         "UI"
       ],
@@ -8817,7 +10180,6 @@
       "comments": 2,
       "labels": [
         "feature",
-        "priority/unspecified",
         "release:fix",
         "bot-reviewed",
         "performance"
@@ -8908,7 +10270,6 @@
       "comments": 10,
       "labels": [
         "feature",
-        "priority/major",
         "needs-human",
         "bot-reviewed",
         "UI"
@@ -8950,7 +10311,6 @@
       "comments": 2,
       "labels": [
         "release:performance",
-        "bug/P1",
         "bot-reviewed",
         "performance"
       ],
@@ -9082,7 +10442,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1153"
@@ -9159,7 +10518,6 @@
       "labels": [
         "release:fix",
         "needs-human",
-        "bug/P1",
         "bot-reviewed",
         "UI",
         "performance"
@@ -9214,7 +10572,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1145"
@@ -9284,7 +10641,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1141"
@@ -9354,7 +10710,6 @@
       "comments": 2,
       "labels": [
         "feature",
-        "priority/unspecified",
         "release:feature",
         "bot-reviewed"
       ],
@@ -9439,7 +10794,7 @@
       "createdAt": "2026-11-12T07:37:43Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 620.2929769444445,
+      "waitingHours": 641.4774083333333,
       "comments": 4,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1127"
@@ -9549,7 +10904,6 @@
       "comments": 12,
       "labels": [
         "bug",
-        "priority/major",
         "needs-human",
         "bot-reviewed",
         "UI"
@@ -9570,7 +10924,6 @@
       "comments": 12,
       "labels": [
         "bug",
-        "priority/major",
         "needs-human",
         "bot-reviewed",
         "UI"
@@ -9642,7 +10995,6 @@
         "bug",
         "release:fix",
         "needs-human",
-        "bug/P2",
         "bot-reviewed",
         "UI"
       ],
@@ -9662,7 +11014,6 @@
       "comments": 6,
       "labels": [
         "bug",
-        "priority/major",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1105"
@@ -9720,7 +11071,6 @@
       "comments": 4,
       "labels": [
         "bug",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1101"
@@ -9832,7 +11182,6 @@
       "comments": 6,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "bot-reviewed"
       ],
@@ -9851,7 +11200,6 @@
       "waitingHours": null,
       "comments": 1,
       "labels": [
-        "enhancement",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1092"
@@ -9890,7 +11238,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1088"
@@ -10017,7 +11364,6 @@
       "comments": 3,
       "labels": [
         "bug",
-        "priority/major",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1076"
@@ -10076,7 +11422,6 @@
       "comments": 4,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "bot-reviewed"
       ],
@@ -10097,7 +11442,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P1",
         "bot-reviewed",
         "performance"
       ],
@@ -10175,7 +11519,6 @@
       "comments": 6,
       "labels": [
         "bug",
-        "priority/major",
         "needs-human",
         "bot-reviewed",
         "UI"
@@ -10227,7 +11570,6 @@
       "waitingHours": null,
       "comments": 7,
       "labels": [
-        "priority/major",
         "release:performance",
         "bot-reviewed",
         "performance"
@@ -10352,8 +11694,6 @@
       "waitingHours": null,
       "comments": 39,
       "labels": [
-        "enhancement",
-        "priority/major",
         "release:feature",
         "needs-human",
         "bot-reviewed",
@@ -10547,7 +11887,6 @@
       "comments": 6,
       "labels": [
         "bug",
-        "priority/major",
         "release:internal",
         "bot-reviewed"
       ],
@@ -10578,7 +11917,7 @@
       "createdAt": "2026-11-09T17:56:23Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 681.9818658333334,
+      "waitingHours": 703.1662972222222,
       "comments": 3,
       "labels": [
         "release:internal"
@@ -10633,7 +11972,6 @@
       "comments": 18,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "needs-human",
         "bot-reviewed",
@@ -10651,7 +11989,7 @@
       "createdAt": "2026-11-09T12:59:12Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 686.9349213888889,
+      "waitingHours": 708.1193527777777,
       "comments": 4,
       "labels": [
         "release:fix"
@@ -10708,7 +12046,6 @@
       "comments": 2,
       "labels": [
         "bug",
-        "priority/major",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1025"
@@ -10727,7 +12064,6 @@
       "comments": 6,
       "labels": [
         "bug",
-        "bug/P1",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1022"
@@ -10746,7 +12082,6 @@
       "comments": 8,
       "labels": [
         "bug",
-        "priority/major",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1020"
@@ -10785,7 +12120,6 @@
       "comments": 12,
       "labels": [
         "bug",
-        "priority/unspecified",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/1016"
@@ -11293,7 +12627,6 @@
       "comments": 4,
       "labels": [
         "bug",
-        "priority/major",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/969"
@@ -11364,12 +12697,13 @@
       "createdAt": "2026-11-06T13:27:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 758.4640880555555,
+      "waitingHours": 779.6485194444444,
       "comments": 1,
       "labels": [
         "feature",
         "needs-human",
-        "bot-reviewed"
+        "bot-reviewed",
+        "priority:P1"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/965"
     },
@@ -11426,7 +12760,6 @@
       "comments": 4,
       "labels": [
         "bug",
-        "priority/major",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/960"
@@ -11466,7 +12799,6 @@
       "comments": 4,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "needs-human",
         "bot-reviewed",
@@ -11527,7 +12859,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/949"
@@ -11585,7 +12916,6 @@
       "comments": 9,
       "labels": [
         "bug",
-        "priority/unspecified",
         "release:fix",
         "bot-reviewed",
         "UI"
@@ -11607,7 +12937,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P3",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/941"
@@ -11626,7 +12955,6 @@
       "comments": 14,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "needs-human",
         "bot-reviewed"
@@ -11648,7 +12976,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/936"
@@ -11685,7 +13012,6 @@
       "comments": 7,
       "labels": [
         "bug",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/933"
@@ -11704,7 +13030,6 @@
       "comments": 9,
       "labels": [
         "bug",
-        "priority/unspecified",
         "release:fix",
         "bot-reviewed"
       ],
@@ -11746,7 +13071,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/929"
@@ -11766,7 +13090,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed",
         "UI"
       ],
@@ -11787,7 +13110,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed",
         "UI"
       ],
@@ -11863,7 +13185,6 @@
       "comments": 14,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "bot-reviewed",
         "UI"
@@ -11943,7 +13264,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/908"
@@ -11961,7 +13281,6 @@
       "waitingHours": null,
       "comments": 10,
       "labels": [
-        "enhancement",
         "release:feature",
         "bot-reviewed",
         "UI"
@@ -12060,7 +13379,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/901"
@@ -12080,7 +13398,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/895"
@@ -12099,7 +13416,6 @@
       "comments": 5,
       "labels": [
         "bug",
-        "priority/unspecified",
         "release:fix",
         "bot-reviewed",
         "UI"
@@ -12178,7 +13494,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P3",
         "bot-reviewed",
         "UI"
       ],
@@ -12255,7 +13570,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/876"
@@ -12334,7 +13648,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/868"
@@ -12354,7 +13667,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/865"
@@ -12410,7 +13722,6 @@
       "comments": 22,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "bot-reviewed"
       ],
@@ -12431,7 +13742,6 @@
       "labels": [
         "bug",
         "release:fix",
-        "bug/P3",
         "bot-reviewed",
         "UI"
       ],
@@ -12467,7 +13777,6 @@
       "waitingHours": null,
       "comments": 22,
       "labels": [
-        "priority/major",
         "release:performance",
         "bot-reviewed"
       ],
@@ -12525,7 +13834,6 @@
       "comments": 24,
       "labels": [
         "feature",
-        "priority/unspecified",
         "release:feature",
         "bot-reviewed",
         "UI"
@@ -12542,11 +13850,10 @@
       "createdAt": "2026-11-04T02:33:34Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 817.3621436111112,
+      "waitingHours": 838.546575,
       "comments": 13,
       "labels": [
         "feature",
-        "priority/unspecified",
         "release:feature",
         "bot-reviewed"
       ],
@@ -12584,8 +13891,6 @@
       "waitingHours": null,
       "comments": 30,
       "labels": [
-        "enhancement",
-        "priority/major",
         "release:performance",
         "dependencies",
         "bot-reviewed"
@@ -12606,7 +13911,6 @@
       "comments": 13,
       "labels": [
         "bug",
-        "priority/unspecified",
         "release:fix",
         "bot-reviewed",
         "UI"
@@ -12627,7 +13931,6 @@
       "comments": 7,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "bot-reviewed"
       ],
@@ -12666,7 +13969,6 @@
       "comments": 14,
       "labels": [
         "bug",
-        "priority/major",
         "release:fix",
         "bot-reviewed",
         "UI"
@@ -12977,7 +14279,6 @@
       "comments": 12,
       "labels": [
         "documentation",
-        "priority/unspecified",
         "release:internal",
         "bot-reviewed"
       ],
@@ -13014,7 +14315,6 @@
       "comments": 28,
       "labels": [
         "feature",
-        "priority/major",
         "release:feature",
         "needs-human",
         "bot-reviewed",
@@ -13066,7 +14366,6 @@
       "comments": 35,
       "labels": [
         "feature",
-        "priority/unspecified",
         "release:feature",
         "needs-human",
         "bot-reviewed",
@@ -13177,9 +14476,7 @@
       "waitingHours": null,
       "comments": 32,
       "labels": [
-        "enhancement",
         "feature",
-        "priority/unspecified",
         "release:feature",
         "needs-human",
         "bot-reviewed",
@@ -13261,7 +14558,6 @@
       "comments": 31,
       "labels": [
         "feature",
-        "priority/unspecified",
         "release:feature",
         "needs-human",
         "bot-reviewed",
@@ -13588,7 +14884,6 @@
       "comments": 34,
       "labels": [
         "feature",
-        "priority/unspecified",
         "release:feature",
         "bot-reviewed",
         "UI"
@@ -13626,7 +14921,6 @@
       "comments": 36,
       "labels": [
         "feature",
-        "priority/unspecified",
         "release:feature",
         "needs-human",
         "bot-reviewed",
@@ -13785,10 +15079,13 @@
       "createdAt": "2026-11-02T08:53:22Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 859.0321436111111,
-      "comments": 3,
+      "waitingHours": 880.216575,
+      "comments": 4,
       "labels": [
-        "needs-human"
+        "feature",
+        "needs-human",
+        "bot-reviewed",
+        "priority:P2"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/724"
     },
@@ -13838,7 +15135,6 @@
         "bug",
         "release:fix",
         "needs-human",
-        "bug/P2",
         "bot-reviewed"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/717"
@@ -14068,10 +15364,9 @@
       "createdAt": "2026-10-29T23:30:24Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 940.4149213888888,
+      "waitingHours": 961.5993527777778,
       "comments": 1,
       "labels": [
-        "conflicted",
         "release:feature"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/697"
@@ -14261,7 +15556,7 @@
       "createdAt": "2026-10-29T05:05:11Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 958.8351991666667,
+      "waitingHours": 980.0196305555555,
       "comments": 10,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/678"
@@ -14489,12 +15784,12 @@
       "title": "fix(web): build the workspace packages before the test suite runs",
       "author": "HugoXK",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-10-29T03:12:15Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 960.7174213888889,
+      "mergedAt": "2026-12-08T17:04:25Z",
+      "closedAt": "2026-12-08T17:04:25Z",
+      "waitingHours": null,
       "comments": 10,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/648"
@@ -14672,7 +15967,6 @@
       "waitingHours": null,
       "comments": 10,
       "labels": [
-        "conflicted",
         "release:breaking"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/625"
@@ -15398,10 +16692,9 @@
       "createdAt": "2026-10-25T13:23:00Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1046.5382547222223,
-      "comments": 4,
+      "waitingHours": 1067.7226861111112,
+      "comments": 5,
       "labels": [
-        "conflicted",
         "release:feature",
         "needs-human"
       ],
@@ -15889,7 +17182,7 @@
       "createdAt": "2026-10-23T11:45:19Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1096.1663102777777,
+      "waitingHours": 1117.3507416666666,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/509"
@@ -16013,7 +17306,6 @@
       "labels": [
         "bug",
         "feature",
-        "priority/major",
         "release:feature",
         "bot-reviewed",
         "UI"
@@ -16222,7 +17514,7 @@
       "createdAt": "2026-10-22T05:33:40Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1126.3604769444444,
+      "waitingHours": 1147.5449083333333,
       "comments": 7,
       "labels": [
         "release:internal",
@@ -16478,10 +17770,9 @@
       "createdAt": "2026-10-20T08:03:22Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1171.8654769444445,
+      "waitingHours": 1193.0499083333334,
       "comments": 0,
       "labels": [
-        "conflicted",
         "release:feature"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/441"
@@ -16840,7 +18131,7 @@
       "createdAt": "2026-10-18T12:14:25Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1215.6813102777778,
+      "waitingHours": 1236.8657416666667,
       "comments": 0,
       "labels": [
         "release:internal"
@@ -16912,7 +18203,6 @@
       "waitingHours": null,
       "comments": 16,
       "labels": [
-        "enhancement",
         "release:feature",
         "ready"
       ],
@@ -17107,10 +18397,9 @@
       "createdAt": "2026-10-17T11:28:22Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1240.4488102777777,
+      "waitingHours": 1261.6332416666667,
       "comments": 0,
       "labels": [
-        "conflicted",
         "release:fix"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/372"
@@ -17146,7 +18435,6 @@
       "waitingHours": null,
       "comments": 11,
       "labels": [
-        "enhancement",
         "release:feature",
         "needs-human",
         "ready"
@@ -17183,7 +18471,6 @@
       "waitingHours": null,
       "comments": 8,
       "labels": [
-        "enhancement",
         "release:feature",
         "needs-human"
       ],
@@ -17202,7 +18489,6 @@
       "waitingHours": null,
       "comments": 6,
       "labels": [
-        "enhancement",
         "release:feature",
         "needs-human"
       ],
@@ -17260,7 +18546,6 @@
       "waitingHours": null,
       "comments": 14,
       "labels": [
-        "enhancement",
         "release:feature",
         "needs-human"
       ],
@@ -17279,7 +18564,6 @@
       "waitingHours": null,
       "comments": 24,
       "labels": [
-        "enhancement",
         "release:feature",
         "needs-human",
         "ready"
@@ -17299,7 +18583,6 @@
       "waitingHours": null,
       "comments": 11,
       "labels": [
-        "enhancement",
         "release:feature"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/355"
@@ -17334,7 +18617,6 @@
       "waitingHours": null,
       "comments": 7,
       "labels": [
-        "enhancement",
         "release:feature"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/353"
@@ -17370,7 +18652,6 @@
       "waitingHours": null,
       "comments": 3,
       "labels": [
-        "enhancement",
         "release:feature"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/351"
@@ -17665,10 +18946,9 @@
       "createdAt": "2026-10-15T08:37:16Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1291.3004769444444,
+      "waitingHours": 1312.4849083333334,
       "comments": 6,
       "labels": [
-        "conflicted",
         "release:feature",
         "needs-human"
       ],
@@ -17684,7 +18964,7 @@
       "createdAt": "2026-10-15T06:39:38Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1293.2610325,
+      "waitingHours": 1314.445463888889,
       "comments": 22,
       "labels": [
         "release:feature",
@@ -17719,11 +18999,10 @@
       "createdAt": "2026-10-14T14:58:01Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1308.9546436111111,
+      "waitingHours": 1330.139075,
       "comments": 7,
       "labels": [
         "bug",
-        "conflicted",
         "release:fix",
         "needs-human",
         "bot-reviewed"
@@ -17847,7 +19126,6 @@
       "waitingHours": null,
       "comments": 3,
       "labels": [
-        "conflicted",
         "release:internal",
         "merge-conflict"
       ],
@@ -17863,10 +19141,9 @@
       "createdAt": "2026-10-13T10:31:49Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1337.3913102777778,
+      "waitingHours": 1358.5757416666668,
       "comments": 3,
       "labels": [
-        "enhancement",
         "release:fix"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/289"
@@ -18010,7 +19287,6 @@
       "waitingHours": null,
       "comments": 6,
       "labels": [
-        "enhancement",
         "release:feature"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/275"
@@ -18062,8 +19338,6 @@
       "waitingHours": null,
       "comments": 2,
       "labels": [
-        "enhancement",
-        "conflicted",
         "release:performance"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/271"
@@ -18147,10 +19421,9 @@
       "createdAt": "2026-10-11T07:31:55Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1388.389643611111,
+      "waitingHours": 1409.574075,
       "comments": 6,
       "labels": [
-        "conflicted",
         "release:internal"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/261"
@@ -18168,7 +19441,6 @@
       "waitingHours": null,
       "comments": 1,
       "labels": [
-        "enhancement",
         "release:internal"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/259"
@@ -18272,9 +19544,7 @@
       "closedAt": "2026-10-10T03:38:56Z",
       "waitingHours": null,
       "comments": 1,
-      "labels": [
-        "enhancement"
-      ],
+      "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/250"
     },
     {
@@ -18498,7 +19768,6 @@
       "comments": 23,
       "labels": [
         "feature",
-        "priority/major",
         "release:feature",
         "needs-human",
         "bot-reviewed"
@@ -18832,7 +20101,7 @@
       "createdAt": "2026-09-25T13:04:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1766.847421388889,
+      "waitingHours": 1788.0318527777779,
       "comments": 6,
       "labels": [
         "release:feature"
@@ -19216,10 +20485,9 @@
       "createdAt": "2026-09-23T14:49:55Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1813.0896436111111,
+      "waitingHours": 1834.274075,
       "comments": 0,
       "labels": [
-        "conflicted",
         "release:internal",
         "merge-conflict"
       ],
