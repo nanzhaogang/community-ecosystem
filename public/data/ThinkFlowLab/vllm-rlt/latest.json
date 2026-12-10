@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T01:06:21.670Z",
+  "generatedAt": "2026-12-10T05:23:45.304Z",
   "repo": {
-    "stars": 248,
+    "stars": 249,
     "forks": 55,
     "watchers": 3,
     "openIssuesAndPrs": 39
@@ -17,20 +17,20 @@
     }
   },
   "pulls": {
-    "total": 172,
-    "open": 26,
-    "merged": 89,
-    "closedUnmerged": 57,
+    "total": 176,
+    "open": 27,
+    "merged": 91,
+    "closedUnmerged": 58,
     "composition": {
-      "internal": 116,
-      "external": 56,
+      "internal": 117,
+      "external": 59,
       "unknown": 0
     }
   },
   "issues": {
     "total": 41,
-    "open": 13,
-    "closed": 28,
+    "open": 12,
+    "closed": 29,
     "composition": {
       "internal": 36,
       "external": 5,
@@ -38,14 +38,14 @@
     },
     "longOpen": {
       "thresholdDays": 30,
-      "count": 5,
+      "count": 4,
       "items": [
         {
           "number": 70,
           "title": "[RFC]: Training support and verl/vime integration for looped-transformer inference optimization",
           "author": "bjf-frz",
           "createdAt": "2026-09-29T03:35:21Z",
-          "waitingHours": 1701.5168527777778,
+          "waitingHours": 1729.806751111111,
           "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/70"
         },
         {
@@ -53,7 +53,7 @@
           "title": "Ouro LoopCD preemption",
           "author": "prettygirlisnotme",
           "createdAt": "2026-10-05T01:18:29Z",
-          "waitingHours": 1559.797963888889,
+          "waitingHours": 1588.0878622222222,
           "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/98"
         },
         {
@@ -61,23 +61,15 @@
           "title": "[RFC]: PD coordination and KV transfer contracts",
           "author": "YouHengfei",
           "createdAt": "2026-10-09T09:18:13Z",
-          "waitingHours": 1455.8024083333332,
+          "waitingHours": 1484.0923066666667,
           "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/111"
-        },
-        {
-          "number": 124,
-          "title": "[Doc]: Validation and benchmark artifacts for Ouro and Nanbeige",
-          "author": "ycjcx123",
-          "createdAt": "2026-10-14T08:18:05Z",
-          "waitingHours": 1336.8046305555556,
-          "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/124"
         },
         {
           "number": 156,
           "title": "[RFC]: FlashLoop integration — token-sparse prefill, sparse decode attention, and KV residual quantization",
           "author": "bjf-frz",
           "createdAt": "2026-10-27T12:31:24Z",
-          "waitingHours": 1020.5826861111111,
+          "waitingHours": 1048.8725844444446,
           "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/156"
         }
       ]
