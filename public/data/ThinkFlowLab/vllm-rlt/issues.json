@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-10T05:23:45.304Z",
+  "generatedAt": "2026-12-11T07:25:01.747Z",
   "items": [
+    {
+      "number": 269,
+      "title": "[Bug]: LoopScheduler omits KVCacheManager per-step new_step_starts, CoW copy, and block-zeroing lifecycle calls",
+      "author": "Prajwal7-2002",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-10T14:15:38Z",
+      "closedAt": null,
+      "waitingHours": 17.15659638888889,
+      "comments": 0,
+      "labels": [],
+      "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/269"
+    },
     {
       "number": 250,
       "title": "[Performance]: Cross-loop KV sharing and sensitivity profile on Ouro-1.4B",
@@ -10,7 +24,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-06T16:29:50Z",
       "closedAt": null,
-      "waitingHours": 84.89869555555556,
+      "waitingHours": 110.91992972222222,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/250"
@@ -24,7 +38,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T08:43:13Z",
       "closedAt": null,
-      "waitingHours": 140.67564,
+      "waitingHours": 166.69687416666667,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/240"
@@ -38,7 +52,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T03:47:58Z",
       "closedAt": null,
-      "waitingHours": 145.59647333333334,
+      "waitingHours": 171.6177075,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/239"
@@ -52,7 +66,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T03:13:46Z",
       "closedAt": null,
-      "waitingHours": 146.16647333333333,
+      "waitingHours": 172.1877075,
       "comments": 29,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/238"
@@ -66,8 +80,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T01:46:10Z",
       "closedAt": null,
-      "waitingHours": 147.62647333333334,
-      "comments": 20,
+      "waitingHours": 173.6477075,
+      "comments": 22,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/236"
     },
@@ -80,7 +94,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T05:26:10Z",
       "closedAt": null,
-      "waitingHours": 167.95980666666668,
+      "waitingHours": 193.98104083333334,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/232"
@@ -94,7 +108,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-29T10:12:07Z",
       "closedAt": null,
-      "waitingHours": 259.19397333333336,
+      "waitingHours": 285.2152075,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/220"
@@ -108,7 +122,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-25T09:56:31Z",
       "closedAt": null,
-      "waitingHours": 355.45397333333335,
+      "waitingHours": 381.4752075,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/218"
@@ -242,7 +256,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T12:31:24Z",
       "closedAt": null,
-      "waitingHours": 1048.8725844444446,
+      "waitingHours": 1074.893818611111,
       "comments": 33,
       "labels": [
         "RFC"
@@ -288,7 +302,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-09T09:18:13Z",
       "closedAt": null,
-      "waitingHours": 1484.0923066666667,
+      "waitingHours": 1510.1135408333334,
       "comments": 7,
       "labels": [
         "RFC"
@@ -304,7 +318,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-05T01:18:29Z",
       "closedAt": null,
-      "waitingHours": 1588.0878622222222,
+      "waitingHours": 1614.109096388889,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/98"
@@ -366,7 +380,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-29T03:35:21Z",
       "closedAt": null,
-      "waitingHours": 1729.806751111111,
+      "waitingHours": 1755.8279852777778,
       "comments": 21,
       "labels": [
         "RFC"
