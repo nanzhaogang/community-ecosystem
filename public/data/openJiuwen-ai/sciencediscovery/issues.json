@@ -1,6 +1,358 @@
 {
-  "generatedAt": "2026-12-11T07:25:01.747Z",
+  "generatedAt": "2026-12-12T07:21:08.969Z",
   "items": [
+    {
+      "number": 2465,
+      "title": "[Feature][UI]: 工作区里的 3D 结构视图去掉圆角，加「还原初始位置」按钮和鼠标操作提示",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-12T06:44:34Z",
+      "closedAt": null,
+      "waitingHours": 0.6097136111111111,
+      "comments": 2,
+      "labels": [
+        "feature",
+        "bot-reviewed",
+        "bot-developing",
+        "priority:P2",
+        "source:user-feedback",
+        "channel:bot-relay",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2465"
+    },
+    {
+      "number": 2461,
+      "title": "[Tracking #2454] gh api 分页解码助手 + 规则翻译的 3 样本对齐闸门",
+      "author": "hsliuustc0106",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-12T03:34:05Z",
+      "closedAt": null,
+      "waitingHours": 3.784435833333333,
+      "comments": 1,
+      "labels": [
+        "feature",
+        "bot-reviewed",
+        "bot-needs-human",
+        "priority:P2",
+        "source:manual-test",
+        "channel:github",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2461"
+    },
+    {
+      "number": 2460,
+      "title": "[Tracking #2454] 沙箱内 gh 凭证不可用导致每次只读查询都要授权往返",
+      "author": "hsliuustc0106",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-12T03:34:03Z",
+      "closedAt": null,
+      "waitingHours": 3.784991388888889,
+      "comments": 1,
+      "labels": [
+        "feature",
+        "bot-reviewed",
+        "bot-needs-human",
+        "priority:P2",
+        "source:manual-test",
+        "channel:github",
+        "area:runner"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2460"
+    },
+    {
+      "number": 2459,
+      "title": "[Tracking #2454] 把标签分诊扩展到 PR 侧（可观测模式，不写标签）",
+      "author": "hsliuustc0106",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-12T03:34:01Z",
+      "closedAt": null,
+      "waitingHours": 3.7855469444444445,
+      "comments": 1,
+      "labels": [
+        "feature",
+        "bot-reviewed",
+        "bot-needs-human",
+        "priority:P2",
+        "source:manual-test",
+        "channel:github",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2459"
+    },
+    {
+      "number": 2458,
+      "title": "[Tracking #2454] triage-policy 分离 policy 与 implementation default",
+      "author": "hsliuustc0106",
+      "contributionType": "internal",
+      "state": "closed",
+      "isPullRequest": false,
+      "createdAt": "2026-12-12T03:33:58Z",
+      "closedAt": "2026-12-12T04:49:37Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "documentation",
+        "bot-reviewed",
+        "bot-developed",
+        "priority:P2",
+        "source:manual-test",
+        "channel:github",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2458"
+    },
+    {
+      "number": 2457,
+      "title": "[Tracking #2454] 补齐 area:* 映射表的 31.9% 空洞",
+      "author": "hsliuustc0106",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-12T03:33:56Z",
+      "closedAt": null,
+      "waitingHours": 3.786935833333333,
+      "comments": 1,
+      "labels": [
+        "feature",
+        "bot-reviewed",
+        "bot-needs-human",
+        "priority:P2",
+        "source:manual-test",
+        "channel:github",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2457"
+    },
+    {
+      "number": 2456,
+      "title": "[Bug][CI]: daily 发布说明列出了 2026-12-11 的包，但四个下载链接全部 404",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-12T03:30:59Z",
+      "closedAt": null,
+      "waitingHours": 3.8361025,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "bot-needs-human",
+        "priority:P2",
+        "source:user-feedback",
+        "channel:bot-relay",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2456"
+    },
+    {
+      "number": 2455,
+      "title": "[Process] TODO: close contribution/review process gaps",
+      "author": "hsliuustc0106",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-12T03:30:23Z",
+      "closedAt": null,
+      "waitingHours": 3.8461025,
+      "comments": 3,
+      "labels": [
+        "bot-reviewed",
+        "bot-needs-human",
+        "rfc",
+        "channel:github",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2455"
+    },
+    {
+      "number": 2454,
+      "title": "[RFC]: 把标签治理扩展到 PR 侧，并补齐 area:* 映射表的 32% 空洞",
+      "author": "hsliuustc0106",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-12T03:23:34Z",
+      "closedAt": null,
+      "waitingHours": 3.9597136111111113,
+      "comments": 1,
+      "labels": [
+        "bot-reviewed",
+        "bot-needs-human",
+        "rfc",
+        "channel:github",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2454"
+    },
+    {
+      "number": 2452,
+      "title": "[CI]: Nightly's Gate never starts — nightly.yml passes a string to ci.yml's boolean `macos-signed` input (runs 48822853371, 48791036205, 48831423233)",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "closed",
+      "isPullRequest": false,
+      "createdAt": "2026-12-11T18:07:53Z",
+      "closedAt": "2026-12-12T04:04:20Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "ci-failed",
+        "confirmed",
+        "regression",
+        "bot-reviewed",
+        "bot",
+        "priority:P1",
+        "source:nightly",
+        "channel:bot-relay",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2452"
+    },
+    {
+      "number": 2448,
+      "title": "ci(nightly): a defaults dispatch after the boundary suppresses the night's signed, mirrored build",
+      "author": "nanzhaogang",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-11T12:13:47Z",
+      "closedAt": null,
+      "waitingHours": 19.122769166666668,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "bot-developed",
+        "priority:P2",
+        "source:ci-gate",
+        "channel:github",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2448"
+    },
+    {
+      "number": 2435,
+      "title": "[CI]: Nightly L4 rubric real E2E — a wrong judgeModelId reports \"0 usable grades\", and a judged run fails on grader spread",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-11T09:12:31Z",
+      "closedAt": null,
+      "waitingHours": 22.14388027777778,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "ci-failed",
+        "bot-reviewed",
+        "bot-needs-human",
+        "bot",
+        "priority:P1",
+        "source:nightly",
+        "channel:bot-relay",
+        "area:evolve",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2435"
+    },
+    {
+      "number": 2432,
+      "title": "[Bug]: 设计对齐 - 拖拽上传蒙层：只模糊会话列，并使用设计稿中的图标和标题",
+      "author": "HongyeZhou",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-11T07:44:23Z",
+      "closedAt": null,
+      "waitingHours": 23.612769166666666,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "priority:P2",
+        "source:manual-test",
+        "channel:github",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2432"
+    },
+    {
+      "number": 2431,
+      "title": "[Bug]: 设计对齐 - 文档内容区：为代码类文件提供带行号和语法高亮的源码视图",
+      "author": "HongyeZhou",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-11T07:44:15Z",
+      "closedAt": null,
+      "waitingHours": 23.61499138888889,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "bot-needs-human",
+        "priority:P2",
+        "source:manual-test",
+        "channel:github",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2431"
+    },
+    {
+      "number": 2430,
+      "title": "[Bug]: 设计对齐 - 工作区面板的文件列表与文档页签：面板页签行高度、列表行、类型图标、文字和同名页签",
+      "author": "HongyeZhou",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-11T07:44:11Z",
+      "closedAt": null,
+      "waitingHours": 23.6161025,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "bot-needs-human",
+        "priority:P2",
+        "source:manual-test",
+        "channel:github",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2430"
+    },
+    {
+      "number": 2429,
+      "title": "[Bug]: idea-tree 节点详情展开后收不起来——再点同一节点不会取消选中",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "closed",
+      "isPullRequest": false,
+      "createdAt": "2026-12-11T07:32:04Z",
+      "closedAt": "2026-12-12T02:44:23Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "priority:P2",
+        "source:user-feedback",
+        "channel:github",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2429"
+    },
     {
       "number": 2428,
       "title": "[Bug]: 设置页 UI 一致性设计对齐 - 技能卡片：字母方块、开关、名称字号和外部技能的更新时间",
@@ -10,9 +362,17 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T07:01:00Z",
       "closedAt": null,
-      "waitingHours": 0.40048527777777776,
-      "comments": 1,
-      "labels": [],
+      "waitingHours": 24.335824722222224,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "source:manual-test",
+        "channel:github",
+        "area:desktop"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2428"
     },
     {
@@ -20,13 +380,21 @@
       "title": "[Bug]: 设置页 UI 一致性设计对齐 - 开放网络确认弹窗：精简内容、按钮文案和遮罩",
       "author": "HongyeZhou",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-11T07:00:45Z",
-      "closedAt": null,
-      "waitingHours": 0.40465194444444447,
-      "comments": 1,
-      "labels": [],
+      "closedAt": "2026-12-12T03:22:35Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "bot-needs-human",
+        "priority:P2",
+        "source:manual-test",
+        "channel:github",
+        "area:desktop"
+      ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2427"
     },
     {
@@ -38,7 +406,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T07:00:26Z",
       "closedAt": null,
-      "waitingHours": 0.40992972222222224,
+      "waitingHours": 24.345269166666668,
       "comments": 2,
       "labels": [
         "bot-reviewed",
@@ -55,11 +423,16 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T07:00:00Z",
       "closedAt": null,
-      "waitingHours": 0.4171519444444444,
-      "comments": 2,
+      "waitingHours": 24.35249138888889,
+      "comments": 7,
       "labels": [
+        "bug",
         "bot-reviewed",
-        "bot-needs-human"
+        "bot-needs-human",
+        "priority:P2",
+        "source:manual-test",
+        "channel:github",
+        "area:desktop"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/2425"
     },
@@ -72,7 +445,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T06:59:28Z",
       "closedAt": null,
-      "waitingHours": 0.4260408333333333,
+      "waitingHours": 24.361380277777776,
       "comments": 2,
       "labels": [
         "bug",
@@ -93,7 +466,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T06:59:16Z",
       "closedAt": null,
-      "waitingHours": 0.42937416666666667,
+      "waitingHours": 24.36471361111111,
       "comments": 2,
       "labels": [
         "bug",
@@ -108,15 +481,15 @@
     },
     {
       "number": 2419,
-      "title": "[CI]: Nightly 151 — External ST's first run fails four Swarm wire tests; Real model ST and research-4 were environment failures",
+      "title": "[CI]: Nightly 151 — External ST's first run, Real model ST/research-4 environment failures, and research-10's llm_judge probe failure",
       "author": "sciencediscovery-bot[bot]",
       "contributionType": "unknown",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-11T05:58:27Z",
-      "closedAt": null,
-      "waitingHours": 1.4429852777777779,
-      "comments": 3,
+      "closedAt": "2026-12-11T09:57:41Z",
+      "waitingHours": null,
+      "comments": 5,
       "labels": [
         "bug",
         "ci-failed",
@@ -142,13 +515,13 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T05:57:22Z",
       "closedAt": null,
-      "waitingHours": 1.4610408333333333,
-      "comments": 2,
+      "waitingHours": 25.396380277777777,
+      "comments": 3,
       "labels": [
         "bug",
         "ci-failed",
         "bot-reviewed",
-        "bot-developing",
+        "bot-developed",
         "bot",
         "priority:P1",
         "source:nightly",
@@ -163,11 +536,11 @@
       "title": "[Bug][UI]: 面板里打开的 markdown 文档，图片永远不渲染（只退化成 alt 文本）",
       "author": "sciencediscovery-bot[bot]",
       "contributionType": "unknown",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-11T04:24:53Z",
-      "closedAt": null,
-      "waitingHours": 3.0024297222222223,
+      "closedAt": "2026-12-12T01:22:24Z",
+      "waitingHours": null,
       "comments": 2,
       "labels": [
         "bug",
@@ -205,7 +578,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T03:27:17Z",
       "closedAt": null,
-      "waitingHours": 3.9624297222222222,
+      "waitingHours": 27.897769166666667,
       "comments": 2,
       "labels": [
         "bug",
@@ -224,12 +597,12 @@
       "title": "[Bug]: idea-tree 任务卡全屏后画布只按宽度自适应，高树看不全",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-11T03:04:10Z",
-      "closedAt": null,
-      "waitingHours": 4.3477075,
-      "comments": 2,
+      "closedAt": "2026-12-12T03:36:04Z",
+      "waitingHours": null,
+      "comments": 3,
       "labels": [
         "bug",
         "bot-reviewed",
@@ -246,7 +619,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T02:54:09Z",
       "closedAt": null,
-      "waitingHours": 4.514651944444444,
+      "waitingHours": 28.44999138888889,
       "comments": 1,
       "labels": [
         "feature",
@@ -270,7 +643,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T02:50:43Z",
       "closedAt": null,
-      "waitingHours": 4.5718741666666665,
+      "waitingHours": 28.507213611111112,
       "comments": 2,
       "labels": [
         "bug",
@@ -292,7 +665,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T02:22:35Z",
       "closedAt": null,
-      "waitingHours": 5.040763055555556,
+      "waitingHours": 28.9761025,
       "comments": 3,
       "labels": [
         "feature",
@@ -314,8 +687,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T21:41:15Z",
       "closedAt": null,
-      "waitingHours": 9.729651944444445,
-      "comments": 2,
+      "waitingHours": 33.664991388888886,
+      "comments": 3,
       "labels": [
         "bug",
         "ci-failed",
@@ -339,7 +712,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T21:40:42Z",
       "closedAt": null,
-      "waitingHours": 9.73881861111111,
+      "waitingHours": 33.67415805555556,
       "comments": 2,
       "labels": [
         "bug",
@@ -365,7 +738,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T15:35:34Z",
       "closedAt": null,
-      "waitingHours": 15.824374166666667,
+      "waitingHours": 39.75971361111111,
       "comments": 1,
       "labels": [
         "bot-reviewed",
@@ -387,7 +760,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T15:09:52Z",
       "closedAt": null,
-      "waitingHours": 16.2527075,
+      "waitingHours": 40.188046944444444,
       "comments": 2,
       "labels": [
         "bug",
@@ -402,14 +775,14 @@
     },
     {
       "number": 2392,
-      "title": "[Bug]: 3_3 设计对齐 - 产物卡片与回复底部区域：卡片高度、顺序、箭头、文字和操作行位置",
+      "title": "[Bug]: 3_3 设计对齐 - 产物卡片尺寸、类型图标、箭头、文字与操作行位置",
       "author": "HongyeZhou",
       "contributionType": "internal",
       "state": "open",
       "isPullRequest": false,
       "createdAt": "2026-12-10T15:09:37Z",
       "closedAt": null,
-      "waitingHours": 16.256874166666666,
+      "waitingHours": 40.192213611111114,
       "comments": 3,
       "labels": [
         "bug",
@@ -430,7 +803,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T15:09:22Z",
       "closedAt": null,
-      "waitingHours": 16.261040833333333,
+      "waitingHours": 40.19638027777778,
       "comments": 5,
       "labels": [
         "bug",
@@ -445,19 +818,18 @@
     },
     {
       "number": 2390,
-      "title": "[Bug]: 3_3 设计对齐 - 会话页头：补页头分隔线并对齐标题字号",
+      "title": "[Bug]: 3_3 设计对齐 - 会话页头位置与标题字号",
       "author": "HongyeZhou",
       "contributionType": "internal",
       "state": "open",
       "isPullRequest": false,
       "createdAt": "2026-12-10T15:07:43Z",
       "closedAt": null,
-      "waitingHours": 16.288540833333332,
+      "waitingHours": 40.22388027777778,
       "comments": 3,
       "labels": [
         "bug",
         "bot-reviewed",
-        "bot-needs-human",
         "priority:P2",
         "source:manual-test",
         "channel:github",
@@ -474,7 +846,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T14:35:39Z",
       "closedAt": null,
-      "waitingHours": 16.82298527777778,
+      "waitingHours": 40.75832472222222,
       "comments": 3,
       "labels": [
         "bug",
@@ -517,7 +889,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T12:50:16Z",
       "closedAt": null,
-      "waitingHours": 18.579374166666668,
+      "waitingHours": 42.51471361111111,
       "comments": 1,
       "labels": [
         "feature",
@@ -539,7 +911,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T12:20:04Z",
       "closedAt": null,
-      "waitingHours": 19.0827075,
+      "waitingHours": 43.01804694444444,
       "comments": 2,
       "labels": [
         "bug",
@@ -563,7 +935,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T10:11:34Z",
       "closedAt": null,
-      "waitingHours": 21.224374166666667,
+      "waitingHours": 45.15971361111111,
       "comments": 2,
       "labels": [
         "bug",
@@ -607,11 +979,11 @@
       "title": "[Feature]: Group a provider's models under one card in Settings, and name the provider in the composer model menu",
       "author": "HongyeZhou",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-10T08:36:39Z",
-      "closedAt": null,
-      "waitingHours": 22.80631861111111,
+      "closedAt": "2026-12-12T03:39:55Z",
+      "waitingHours": null,
       "comments": 2,
       "labels": [
         "feature",
@@ -633,7 +1005,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T08:25:15Z",
       "closedAt": null,
-      "waitingHours": 22.99631861111111,
+      "waitingHours": 46.93165805555556,
       "comments": 5,
       "labels": [
         "bug",
@@ -656,7 +1028,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T08:08:52Z",
       "closedAt": null,
-      "waitingHours": 23.269374166666665,
+      "waitingHours": 47.20471361111111,
       "comments": 1,
       "labels": [
         "feature",
@@ -679,7 +1051,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T07:59:41Z",
       "closedAt": null,
-      "waitingHours": 23.422429722222223,
+      "waitingHours": 47.357769166666664,
       "comments": 1,
       "labels": [
         "feature",
@@ -702,7 +1074,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T07:31:04Z",
       "closedAt": null,
-      "waitingHours": 23.899374166666668,
+      "waitingHours": 47.83471361111111,
       "comments": 1,
       "labels": [
         "feature",
@@ -725,7 +1097,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T07:26:03Z",
       "closedAt": null,
-      "waitingHours": 23.98298527777778,
+      "waitingHours": 47.91832472222222,
       "comments": 2,
       "labels": [
         "bug",
@@ -740,15 +1112,15 @@
     },
     {
       "number": 2348,
-      "title": "[Bug]: 3_2 V3 - Use a compact authorization card with outlined inline actions",
+      "title": "[Bug]: 3_2 V3 - 紧凑授权卡与横排描边按钮（已并入 #2343）",
       "author": "HongyeZhou",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-10T04:07:49Z",
-      "closedAt": null,
-      "waitingHours": 27.286874166666667,
-      "comments": 2,
+      "closedAt": "2026-12-11T08:17:14Z",
+      "waitingHours": null,
+      "comments": 3,
       "labels": [
         "bug",
         "bot-reviewed",
@@ -761,15 +1133,15 @@
     },
     {
       "number": 2347,
-      "title": "[Bug]: 3_2 V2 - Use design-specific Markdown and text file icons",
+      "title": "[Bug]: 3_2 V2 - Markdown/文本文件图标（已并入 #2342）",
       "author": "HongyeZhou",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-10T04:07:36Z",
-      "closedAt": null,
-      "waitingHours": 27.290485277777776,
-      "comments": 2,
+      "closedAt": "2026-12-11T08:17:20Z",
+      "waitingHours": null,
+      "comments": 3,
       "labels": [
         "bug",
         "bot-reviewed",
@@ -783,15 +1155,15 @@
     },
     {
       "number": 2346,
-      "title": "[Bug]: 3_2 T2 - Align authorization decisions with truthful session scope",
+      "title": "[Bug]: 3_2 T2 - 授权决策的文案、顺序与作用域（已并入 #2343）",
       "author": "HongyeZhou",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-10T04:07:22Z",
-      "closedAt": null,
-      "waitingHours": 27.294374166666667,
-      "comments": 2,
+      "closedAt": "2026-12-11T08:17:06Z",
+      "waitingHours": null,
+      "comments": 3,
       "labels": [
         "bug",
         "bot-reviewed",
@@ -805,7 +1177,7 @@
     },
     {
       "number": 2345,
-      "title": "[Bug]: 3_2 L5 - Keep completed-run summaries before the final answer",
+      "title": "[Bug]: 3_2 设计对齐 - 完成摘要的位置（已并入 #2212）",
       "author": "HongyeZhou",
       "contributionType": "internal",
       "state": "closed",
@@ -826,14 +1198,14 @@
     },
     {
       "number": 2344,
-      "title": "[Bug]: 3_2 L4 - Align the authorization-page composer height and bottom spacing",
+      "title": "[Bug]: 3_2 设计对齐 - 操作授权页的输入框高度与底部留白",
       "author": "HongyeZhou",
       "contributionType": "internal",
       "state": "open",
       "isPullRequest": false,
       "createdAt": "2026-12-10T04:07:03Z",
       "closedAt": null,
-      "waitingHours": 27.299651944444445,
+      "waitingHours": 51.234991388888886,
       "comments": 2,
       "labels": [
         "bug",
@@ -846,14 +1218,14 @@
     },
     {
       "number": 2343,
-      "title": "[Bug]: 3_2 L3 - Keep pending authorization reachable above the composer",
+      "title": "[Bug]: 3_2 设计对齐 - 授权卡吸附位置与紧凑样式（T2 暂缓）",
       "author": "HongyeZhou",
       "contributionType": "internal",
       "state": "open",
       "isPullRequest": false,
       "createdAt": "2026-12-10T04:06:55Z",
       "closedAt": null,
-      "waitingHours": 27.301874166666668,
+      "waitingHours": 51.23721361111111,
       "comments": 2,
       "labels": [
         "bug",
@@ -867,14 +1239,14 @@
     },
     {
       "number": 2342,
-      "title": "[Bug]: 3_2 L2 - Stack conversation artifact cards vertically",
+      "title": "[Bug]: 3_2 设计对齐 - 对话中的产物卡片：纵向排列与类型图标",
       "author": "HongyeZhou",
       "contributionType": "internal",
       "state": "open",
       "isPullRequest": false,
       "createdAt": "2026-12-10T04:06:47Z",
       "closedAt": null,
-      "waitingHours": 27.30409638888889,
+      "waitingHours": 51.23943583333333,
       "comments": 2,
       "labels": [
         "bug",
@@ -918,7 +1290,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T02:35:48Z",
       "closedAt": null,
-      "waitingHours": 28.820485277777777,
+      "waitingHours": 52.75582472222222,
       "comments": 1,
       "labels": [
         "bug",
@@ -940,7 +1312,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T02:33:51Z",
       "closedAt": null,
-      "waitingHours": 28.852985277777776,
+      "waitingHours": 52.78832472222222,
       "comments": 1,
       "labels": [
         "bug",
@@ -960,7 +1332,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T02:29:20Z",
       "closedAt": null,
-      "waitingHours": 28.928263055555554,
+      "waitingHours": 52.8636025,
       "comments": 1,
       "labels": [
         "bug",
@@ -981,7 +1353,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T02:28:18Z",
       "closedAt": null,
-      "waitingHours": 28.945485277777777,
+      "waitingHours": 52.88082472222222,
       "comments": 1,
       "labels": [
         "feature",
@@ -1004,7 +1376,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T01:27:11Z",
       "closedAt": null,
-      "waitingHours": 29.96409638888889,
+      "waitingHours": 53.899435833333335,
       "comments": 1,
       "labels": [
         "documentation",
@@ -1028,7 +1400,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T01:26:23Z",
       "closedAt": null,
-      "waitingHours": 29.977429722222222,
+      "waitingHours": 53.91276916666666,
       "comments": 7,
       "labels": [
         "bug",
@@ -1050,7 +1422,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T00:59:44Z",
       "closedAt": null,
-      "waitingHours": 30.42159638888889,
+      "waitingHours": 54.35693583333333,
       "comments": 0,
       "labels": [
         "bug",
@@ -1149,7 +1521,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T17:29:59Z",
       "closedAt": null,
-      "waitingHours": 37.917429722222224,
+      "waitingHours": 61.85276916666667,
       "comments": 7,
       "labels": [
         "bug",
@@ -1174,7 +1546,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T16:40:59Z",
       "closedAt": null,
-      "waitingHours": 38.73409638888889,
+      "waitingHours": 62.66943583333333,
       "comments": 2,
       "labels": [
         "bug",
@@ -1197,7 +1569,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T15:11:42Z",
       "closedAt": null,
-      "waitingHours": 40.22215194444444,
+      "waitingHours": 64.15749138888889,
       "comments": 1,
       "labels": [
         "bot-reviewed",
@@ -1215,7 +1587,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T14:38:49Z",
       "closedAt": null,
-      "waitingHours": 40.7702075,
+      "waitingHours": 64.70554694444445,
       "comments": 3,
       "labels": [
         "bug",
@@ -1236,7 +1608,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T14:38:45Z",
       "closedAt": null,
-      "waitingHours": 40.77131861111111,
+      "waitingHours": 64.70665805555555,
       "comments": 3,
       "labels": [
         "bot-reviewed"
@@ -1275,7 +1647,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:52:14Z",
       "closedAt": null,
-      "waitingHours": 41.54659638888889,
+      "waitingHours": 65.48193583333334,
       "comments": 3,
       "labels": [
         "bug",
@@ -1296,7 +1668,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:52:10Z",
       "closedAt": null,
-      "waitingHours": 41.5477075,
+      "waitingHours": 65.48304694444444,
       "comments": 3,
       "labels": [
         "bug",
@@ -1319,7 +1691,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:52:07Z",
       "closedAt": null,
-      "waitingHours": 41.548540833333334,
+      "waitingHours": 65.48388027777777,
       "comments": 3,
       "labels": [
         "bug",
@@ -1339,7 +1711,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:51:32Z",
       "closedAt": null,
-      "waitingHours": 41.55826305555556,
+      "waitingHours": 65.4936025,
       "comments": 5,
       "labels": [
         "bug",
@@ -1356,11 +1728,11 @@
       "title": "[Bug]: Unfolding a Project keeps its session list expanded instead of returning to the first page",
       "author": "HongyeZhou",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:29:30Z",
-      "closedAt": null,
-      "waitingHours": 41.925485277777774,
+      "closedAt": "2026-12-12T03:23:33Z",
+      "waitingHours": null,
       "comments": 2,
       "labels": [
         "bug",
@@ -1381,7 +1753,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:13:19Z",
       "closedAt": null,
-      "waitingHours": 42.1952075,
+      "waitingHours": 66.13054694444445,
       "comments": 1,
       "labels": [
         "feature",
@@ -1403,7 +1775,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:13:16Z",
       "closedAt": null,
-      "waitingHours": 42.196040833333335,
+      "waitingHours": 66.13138027777778,
       "comments": 1,
       "labels": [
         "feature",
@@ -1427,7 +1799,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:13:13Z",
       "closedAt": null,
-      "waitingHours": 42.19687416666667,
+      "waitingHours": 66.13221361111111,
       "comments": 1,
       "labels": [
         "feature",
@@ -1451,7 +1823,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:13:09Z",
       "closedAt": null,
-      "waitingHours": 42.197985277777775,
+      "waitingHours": 66.13332472222223,
       "comments": 1,
       "labels": [
         "feature",
@@ -1473,7 +1845,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:12:22Z",
       "closedAt": null,
-      "waitingHours": 42.211040833333335,
+      "waitingHours": 66.14638027777778,
       "comments": 1,
       "labels": [
         "bot-reviewed",
@@ -1494,7 +1866,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:02:23Z",
       "closedAt": null,
-      "waitingHours": 42.377429722222224,
+      "waitingHours": 66.31276916666667,
       "comments": 1,
       "labels": [
         "bot-reviewed",
@@ -1511,7 +1883,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:02:01Z",
       "closedAt": null,
-      "waitingHours": 42.383540833333335,
+      "waitingHours": 66.31888027777778,
       "comments": 1,
       "labels": [
         "documentation",
@@ -1532,7 +1904,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T13:01:58Z",
       "closedAt": null,
-      "waitingHours": 42.38437416666667,
+      "waitingHours": 66.31971361111111,
       "comments": 2,
       "labels": [
         "documentation",
@@ -1680,7 +2052,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T08:57:52Z",
       "closedAt": null,
-      "waitingHours": 46.4527075,
+      "waitingHours": 70.38804694444444,
       "comments": 2,
       "labels": [
         "bug",
@@ -1705,7 +2077,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T08:51:51Z",
       "closedAt": null,
-      "waitingHours": 46.55298527777778,
+      "waitingHours": 70.48832472222222,
       "comments": 1,
       "labels": [
         "feature",
@@ -1723,11 +2095,11 @@
       "title": "[Bug][UI]: `/` 技能面板只列前 8 项且上下键不滚动，靠后的技能选不到",
       "author": "sciencediscovery-bot[bot]",
       "contributionType": "unknown",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-09T08:45:43Z",
-      "closedAt": null,
-      "waitingHours": 46.6552075,
+      "closedAt": "2026-12-12T03:23:33Z",
+      "waitingHours": null,
       "comments": 2,
       "labels": [
         "bug",
@@ -1751,7 +2123,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T08:38:10Z",
       "closedAt": null,
-      "waitingHours": 46.781040833333336,
+      "waitingHours": 70.71638027777777,
       "comments": 2,
       "labels": [
         "feature",
@@ -1774,7 +2146,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T04:50:12Z",
       "closedAt": null,
-      "waitingHours": 50.580485277777775,
+      "waitingHours": 74.51582472222222,
       "comments": 2,
       "labels": [
         "feature",
@@ -1796,7 +2168,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T04:49:58Z",
       "closedAt": null,
-      "waitingHours": 50.58437416666667,
+      "waitingHours": 74.51971361111111,
       "comments": 1,
       "labels": [
         "feature",
@@ -1817,7 +2189,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T03:18:35Z",
       "closedAt": null,
-      "waitingHours": 52.10742972222222,
+      "waitingHours": 76.04276916666667,
       "comments": 1,
       "labels": [
         "feature",
@@ -1861,7 +2233,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T02:45:31Z",
       "closedAt": null,
-      "waitingHours": 52.65854083333333,
+      "waitingHours": 76.59388027777777,
       "comments": 2,
       "labels": [
         "feature",
@@ -1906,7 +2278,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T02:45:29Z",
       "closedAt": null,
-      "waitingHours": 52.65909638888889,
+      "waitingHours": 76.59443583333334,
       "comments": 1,
       "labels": [
         "feature",
@@ -1929,7 +2301,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T02:35:06Z",
       "closedAt": null,
-      "waitingHours": 52.83215194444445,
+      "waitingHours": 76.76749138888889,
       "comments": 4,
       "labels": [
         "feature",
@@ -1951,7 +2323,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T01:29:27Z",
       "closedAt": null,
-      "waitingHours": 53.926318611111114,
+      "waitingHours": 77.86165805555555,
       "comments": 3,
       "labels": [
         "bot-reviewed",
@@ -2084,7 +2456,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T12:54:03Z",
       "closedAt": null,
-      "waitingHours": 66.51631861111112,
+      "waitingHours": 90.45165805555555,
       "comments": 3,
       "labels": [
         "bug",
@@ -2183,7 +2555,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T12:05:27Z",
       "closedAt": null,
-      "waitingHours": 67.3263186111111,
+      "waitingHours": 91.26165805555556,
       "comments": 0,
       "labels": [
         "bug"
@@ -2199,7 +2571,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T12:03:44Z",
       "closedAt": null,
-      "waitingHours": 67.35492972222222,
+      "waitingHours": 91.29026916666666,
       "comments": 1,
       "labels": [
         "feature",
@@ -2237,7 +2609,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T12:02:34Z",
       "closedAt": null,
-      "waitingHours": 67.37437416666667,
+      "waitingHours": 91.3097136111111,
       "comments": 1,
       "labels": [
         "bug",
@@ -2301,7 +2673,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T09:44:26Z",
       "closedAt": null,
-      "waitingHours": 69.67659638888888,
+      "waitingHours": 93.61193583333333,
       "comments": 1,
       "labels": [
         "bug",
@@ -2323,7 +2695,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T08:13:34Z",
       "closedAt": null,
-      "waitingHours": 71.19104083333333,
+      "waitingHours": 95.12638027777778,
       "comments": 1,
       "labels": [
         "bug",
@@ -2367,7 +2739,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T08:08:56Z",
       "closedAt": null,
-      "waitingHours": 71.26826305555555,
+      "waitingHours": 95.2036025,
       "comments": 2,
       "labels": [
         "bug",
@@ -2390,7 +2762,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T07:49:08Z",
       "closedAt": null,
-      "waitingHours": 71.59826305555555,
+      "waitingHours": 95.5336025,
       "comments": 3,
       "labels": [
         "bug",
@@ -2409,11 +2781,11 @@
       "title": "[Bug]: 只有当前会话才显示「运行中」转圈，切到别的会话就完全看不出后台还在跑",
       "author": "sciencediscovery-bot[bot]",
       "contributionType": "unknown",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-08T07:36:15Z",
-      "closedAt": null,
-      "waitingHours": 71.81298527777778,
+      "closedAt": "2026-12-12T03:39:55Z",
+      "waitingHours": null,
       "comments": 2,
       "labels": [
         "bug",
@@ -2431,11 +2803,11 @@
       "title": "[Bug]: 选中会话后父项目行也同时被染色，两层灰底叠在一起很难看",
       "author": "sciencediscovery-bot[bot]",
       "contributionType": "unknown",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-08T07:35:31Z",
-      "closedAt": null,
-      "waitingHours": 71.8252075,
+      "closedAt": "2026-12-12T03:39:55Z",
+      "waitingHours": null,
       "comments": 2,
       "labels": [
         "bug",
@@ -2458,7 +2830,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T07:32:08Z",
       "closedAt": null,
-      "waitingHours": 71.8815963888889,
+      "waitingHours": 95.81693583333333,
       "comments": 8,
       "labels": [
         "bug",
@@ -2482,7 +2854,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T07:14:57Z",
       "closedAt": null,
-      "waitingHours": 72.16798527777777,
+      "waitingHours": 96.10332472222223,
       "comments": 1,
       "labels": [
         "feature",
@@ -2500,7 +2872,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T07:00:44Z",
       "closedAt": null,
-      "waitingHours": 72.40492972222222,
+      "waitingHours": 96.34026916666667,
       "comments": 1,
       "labels": [
         "bug",
@@ -2523,7 +2895,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T04:29:32Z",
       "closedAt": null,
-      "waitingHours": 74.92492972222222,
+      "waitingHours": 98.86026916666667,
       "comments": 4,
       "labels": [
         "feature",
@@ -2566,7 +2938,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T03:40:46Z",
       "closedAt": null,
-      "waitingHours": 75.7377075,
+      "waitingHours": 99.67304694444445,
       "comments": 1,
       "labels": [
         "feature",
@@ -2647,7 +3019,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T03:19:11Z",
       "closedAt": null,
-      "waitingHours": 76.09742972222222,
+      "waitingHours": 100.03276916666667,
       "comments": 3,
       "labels": [
         "feature",
@@ -2669,7 +3041,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T03:17:37Z",
       "closedAt": null,
-      "waitingHours": 76.12354083333334,
+      "waitingHours": 100.05888027777777,
       "comments": 1,
       "labels": [
         "bug",
@@ -2733,7 +3105,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T00:12:42Z",
       "closedAt": null,
-      "waitingHours": 79.20548527777778,
+      "waitingHours": 103.14082472222222,
       "comments": 1,
       "labels": [
         "bug",
@@ -2755,7 +3127,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T00:12:37Z",
       "closedAt": null,
-      "waitingHours": 79.20687416666667,
+      "waitingHours": 103.14221361111112,
       "comments": 1,
       "labels": [
         "bug",
@@ -2777,7 +3149,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T00:12:35Z",
       "closedAt": null,
-      "waitingHours": 79.20742972222222,
+      "waitingHours": 103.14276916666667,
       "comments": 2,
       "labels": [
         "bug",
@@ -2800,7 +3172,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T00:12:33Z",
       "closedAt": null,
-      "waitingHours": 79.20798527777778,
+      "waitingHours": 103.14332472222222,
       "comments": 1,
       "labels": [
         "bug",
@@ -2824,7 +3196,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T00:12:29Z",
       "closedAt": null,
-      "waitingHours": 79.2090963888889,
+      "waitingHours": 103.14443583333333,
       "comments": 1,
       "labels": [
         "bug",
@@ -2850,7 +3222,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T00:12:27Z",
       "closedAt": null,
-      "waitingHours": 79.20965194444445,
+      "waitingHours": 103.14499138888888,
       "comments": 1,
       "labels": [
         "bug",
@@ -2873,7 +3245,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T00:12:25Z",
       "closedAt": null,
-      "waitingHours": 79.2102075,
+      "waitingHours": 103.14554694444445,
       "comments": 2,
       "labels": [
         "bug",
@@ -2985,7 +3357,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T14:49:24Z",
       "closedAt": null,
-      "waitingHours": 88.59381861111112,
+      "waitingHours": 112.52915805555556,
       "comments": 1,
       "labels": [
         "feature",
@@ -3007,7 +3379,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T14:49:19Z",
       "closedAt": null,
-      "waitingHours": 88.5952075,
+      "waitingHours": 112.53054694444444,
       "comments": 1,
       "labels": [
         "bot-reviewed",
@@ -3026,7 +3398,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T14:49:15Z",
       "closedAt": null,
-      "waitingHours": 88.59631861111112,
+      "waitingHours": 112.53165805555555,
       "comments": 1,
       "labels": [
         "feature",
@@ -3044,12 +3416,12 @@
       "title": "[Feature]: 在用户反馈中展示处理进展和处理结果",
       "author": "HongyeZhou",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-07T14:49:09Z",
-      "closedAt": null,
-      "waitingHours": 88.59798527777778,
-      "comments": 4,
+      "closedAt": "2026-12-11T10:49:09Z",
+      "waitingHours": null,
+      "comments": 5,
       "labels": [
         "bot-reviewed",
         "bot-needs-human",
@@ -3138,7 +3510,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T10:44:17Z",
       "closedAt": null,
-      "waitingHours": 92.6790963888889,
+      "waitingHours": 116.61443583333333,
       "comments": 1,
       "labels": [
         "feature",
@@ -3159,7 +3531,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T09:42:42Z",
       "closedAt": null,
-      "waitingHours": 93.70548527777778,
+      "waitingHours": 117.64082472222222,
       "comments": 4,
       "labels": [
         "bug",
@@ -3226,7 +3598,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T09:25:20Z",
       "closedAt": null,
-      "waitingHours": 93.99492972222222,
+      "waitingHours": 117.93026916666666,
       "comments": 2,
       "labels": [
         "feature",
@@ -3249,7 +3621,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T09:05:07Z",
       "closedAt": null,
-      "waitingHours": 94.33187416666667,
+      "waitingHours": 118.26721361111112,
       "comments": 1,
       "labels": [
         "bug",
@@ -3272,7 +3644,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T08:21:37Z",
       "closedAt": null,
-      "waitingHours": 95.05687416666666,
+      "waitingHours": 118.99221361111111,
       "comments": 1,
       "labels": [
         "bot-reviewed",
@@ -3327,7 +3699,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T07:28:55Z",
       "closedAt": null,
-      "waitingHours": 95.9352075,
+      "waitingHours": 119.87054694444444,
       "comments": 3,
       "labels": [
         "bug",
@@ -3345,7 +3717,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T07:19:07Z",
       "closedAt": null,
-      "waitingHours": 96.09854083333333,
+      "waitingHours": 120.03388027777778,
       "comments": 4,
       "labels": [
         "bot-reviewed",
@@ -3408,7 +3780,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T07:16:10Z",
       "closedAt": null,
-      "waitingHours": 96.1477075,
+      "waitingHours": 120.08304694444445,
       "comments": 3,
       "labels": [
         "feature",
@@ -3431,7 +3803,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T07:15:57Z",
       "closedAt": null,
-      "waitingHours": 96.15131861111111,
+      "waitingHours": 120.08665805555556,
       "comments": 2,
       "labels": [
         "feature",
@@ -3453,7 +3825,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T07:15:48Z",
       "closedAt": null,
-      "waitingHours": 96.1538186111111,
+      "waitingHours": 120.08915805555556,
       "comments": 2,
       "labels": [
         "feature",
@@ -3510,7 +3882,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T04:57:02Z",
       "closedAt": null,
-      "waitingHours": 98.46659638888889,
+      "waitingHours": 122.40193583333334,
       "comments": 2,
       "labels": [
         "feature",
@@ -3579,7 +3951,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:45:19Z",
       "closedAt": null,
-      "waitingHours": 100.66187416666666,
+      "waitingHours": 124.59721361111112,
       "comments": 3,
       "labels": [
         "bug",
@@ -3612,7 +3984,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:44Z",
       "closedAt": null,
-      "waitingHours": 101.13826305555556,
+      "waitingHours": 125.0736025,
       "comments": 0,
       "labels": [
         "bug"
@@ -3628,7 +4000,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:41Z",
       "closedAt": null,
-      "waitingHours": 101.13909638888889,
+      "waitingHours": 125.07443583333334,
       "comments": 0,
       "labels": [
         "bug"
@@ -3644,7 +4016,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:39Z",
       "closedAt": null,
-      "waitingHours": 101.13965194444444,
+      "waitingHours": 125.07499138888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -3660,7 +4032,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:37Z",
       "closedAt": null,
-      "waitingHours": 101.1402075,
+      "waitingHours": 125.07554694444444,
       "comments": 0,
       "labels": [
         "bug"
@@ -3676,7 +4048,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:36Z",
       "closedAt": null,
-      "waitingHours": 101.14048527777778,
+      "waitingHours": 125.07582472222222,
       "comments": 0,
       "labels": [
         "bug"
@@ -3692,7 +4064,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:34Z",
       "closedAt": null,
-      "waitingHours": 101.14104083333334,
+      "waitingHours": 125.07638027777777,
       "comments": 0,
       "labels": [
         "bug"
@@ -3708,7 +4080,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:31Z",
       "closedAt": null,
-      "waitingHours": 101.14187416666667,
+      "waitingHours": 125.0772136111111,
       "comments": 0,
       "labels": [
         "bug"
@@ -3724,7 +4096,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:30Z",
       "closedAt": null,
-      "waitingHours": 101.14215194444445,
+      "waitingHours": 125.07749138888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -3740,7 +4112,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:28Z",
       "closedAt": null,
-      "waitingHours": 101.1427075,
+      "waitingHours": 125.07804694444444,
       "comments": 0,
       "labels": [
         "bug"
@@ -3756,7 +4128,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:26Z",
       "closedAt": null,
-      "waitingHours": 101.14326305555555,
+      "waitingHours": 125.0786025,
       "comments": 0,
       "labels": [
         "bug"
@@ -3772,7 +4144,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:24Z",
       "closedAt": null,
-      "waitingHours": 101.14381861111112,
+      "waitingHours": 125.07915805555555,
       "comments": 0,
       "labels": [
         "bug"
@@ -3788,7 +4160,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:21Z",
       "closedAt": null,
-      "waitingHours": 101.14465194444445,
+      "waitingHours": 125.07999138888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -3804,7 +4176,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:20Z",
       "closedAt": null,
-      "waitingHours": 101.14492972222222,
+      "waitingHours": 125.08026916666667,
       "comments": 0,
       "labels": [
         "bug"
@@ -3820,7 +4192,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:18Z",
       "closedAt": null,
-      "waitingHours": 101.14548527777778,
+      "waitingHours": 125.08082472222222,
       "comments": 0,
       "labels": [
         "bug"
@@ -3836,7 +4208,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:16Z",
       "closedAt": null,
-      "waitingHours": 101.14604083333333,
+      "waitingHours": 125.08138027777778,
       "comments": 0,
       "labels": [
         "bug"
@@ -3852,7 +4224,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:13Z",
       "closedAt": null,
-      "waitingHours": 101.14687416666666,
+      "waitingHours": 125.08221361111111,
       "comments": 0,
       "labels": [
         "bug"
@@ -3868,7 +4240,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:12Z",
       "closedAt": null,
-      "waitingHours": 101.14715194444445,
+      "waitingHours": 125.08249138888888,
       "comments": 0,
       "labels": [
         "bug"
@@ -3884,7 +4256,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:10Z",
       "closedAt": null,
-      "waitingHours": 101.1477075,
+      "waitingHours": 125.08304694444445,
       "comments": 0,
       "labels": [
         "bug"
@@ -3900,7 +4272,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:08Z",
       "closedAt": null,
-      "waitingHours": 101.14826305555556,
+      "waitingHours": 125.0836025,
       "comments": 0,
       "labels": [
         "bug"
@@ -3916,7 +4288,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:06Z",
       "closedAt": null,
-      "waitingHours": 101.14881861111111,
+      "waitingHours": 125.08415805555556,
       "comments": 0,
       "labels": [
         "bug"
@@ -3932,7 +4304,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:04Z",
       "closedAt": null,
-      "waitingHours": 101.14937416666666,
+      "waitingHours": 125.08471361111111,
       "comments": 0,
       "labels": [
         "bug"
@@ -3948,7 +4320,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:02Z",
       "closedAt": null,
-      "waitingHours": 101.14992972222223,
+      "waitingHours": 125.08526916666666,
       "comments": 0,
       "labels": [
         "bug"
@@ -3964,7 +4336,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:16:00Z",
       "closedAt": null,
-      "waitingHours": 101.15048527777778,
+      "waitingHours": 125.08582472222223,
       "comments": 0,
       "labels": [
         "bug"
@@ -3980,7 +4352,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:58Z",
       "closedAt": null,
-      "waitingHours": 101.15104083333334,
+      "waitingHours": 125.08638027777778,
       "comments": 0,
       "labels": [
         "bug"
@@ -3996,7 +4368,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:55Z",
       "closedAt": null,
-      "waitingHours": 101.15187416666667,
+      "waitingHours": 125.08721361111111,
       "comments": 0,
       "labels": [
         "bug"
@@ -4012,7 +4384,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:53Z",
       "closedAt": null,
-      "waitingHours": 101.15242972222222,
+      "waitingHours": 125.08776916666666,
       "comments": 0,
       "labels": [
         "bug"
@@ -4028,7 +4400,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:51Z",
       "closedAt": null,
-      "waitingHours": 101.15298527777777,
+      "waitingHours": 125.08832472222223,
       "comments": 0,
       "labels": [
         "bug"
@@ -4044,7 +4416,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:49Z",
       "closedAt": null,
-      "waitingHours": 101.15354083333334,
+      "waitingHours": 125.08888027777778,
       "comments": 0,
       "labels": [
         "bug"
@@ -4060,7 +4432,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:47Z",
       "closedAt": null,
-      "waitingHours": 101.15409638888889,
+      "waitingHours": 125.08943583333334,
       "comments": 0,
       "labels": [
         "bug"
@@ -4076,7 +4448,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:45Z",
       "closedAt": null,
-      "waitingHours": 101.15465194444444,
+      "waitingHours": 125.08999138888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -4092,7 +4464,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:42Z",
       "closedAt": null,
-      "waitingHours": 101.15548527777777,
+      "waitingHours": 125.09082472222222,
       "comments": 0,
       "labels": [
         "bug"
@@ -4108,7 +4480,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:38Z",
       "closedAt": null,
-      "waitingHours": 101.15659638888889,
+      "waitingHours": 125.09193583333334,
       "comments": 0,
       "labels": [
         "bug"
@@ -4124,7 +4496,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:36Z",
       "closedAt": null,
-      "waitingHours": 101.15715194444445,
+      "waitingHours": 125.09249138888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -4140,7 +4512,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:32Z",
       "closedAt": null,
-      "waitingHours": 101.15826305555555,
+      "waitingHours": 125.0936025,
       "comments": 0,
       "labels": [
         "bug"
@@ -4156,7 +4528,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:30Z",
       "closedAt": null,
-      "waitingHours": 101.15881861111112,
+      "waitingHours": 125.09415805555555,
       "comments": 0,
       "labels": [
         "bug"
@@ -4172,7 +4544,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:27Z",
       "closedAt": null,
-      "waitingHours": 101.15965194444445,
+      "waitingHours": 125.09499138888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -4188,7 +4560,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:25Z",
       "closedAt": null,
-      "waitingHours": 101.1602075,
+      "waitingHours": 125.09554694444445,
       "comments": 0,
       "labels": [
         "bug"
@@ -4204,7 +4576,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:20Z",
       "closedAt": null,
-      "waitingHours": 101.1615963888889,
+      "waitingHours": 125.09693583333333,
       "comments": 0,
       "labels": [
         "bug"
@@ -4220,7 +4592,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:17Z",
       "closedAt": null,
-      "waitingHours": 101.16242972222223,
+      "waitingHours": 125.09776916666667,
       "comments": 0,
       "labels": [
         "bug"
@@ -4236,7 +4608,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:15Z",
       "closedAt": null,
-      "waitingHours": 101.16298527777778,
+      "waitingHours": 125.09832472222222,
       "comments": 0,
       "labels": [
         "bug"
@@ -4252,7 +4624,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:13Z",
       "closedAt": null,
-      "waitingHours": 101.16354083333333,
+      "waitingHours": 125.09888027777778,
       "comments": 0,
       "labels": [
         "bug"
@@ -4268,7 +4640,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:10Z",
       "closedAt": null,
-      "waitingHours": 101.16437416666666,
+      "waitingHours": 125.09971361111111,
       "comments": 0,
       "labels": [
         "bug"
@@ -4284,7 +4656,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:07Z",
       "closedAt": null,
-      "waitingHours": 101.1652075,
+      "waitingHours": 125.10054694444445,
       "comments": 0,
       "labels": [
         "bug"
@@ -4300,7 +4672,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:05Z",
       "closedAt": null,
-      "waitingHours": 101.16576305555556,
+      "waitingHours": 125.1011025,
       "comments": 0,
       "labels": [
         "bug"
@@ -4316,7 +4688,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:03Z",
       "closedAt": null,
-      "waitingHours": 101.16631861111111,
+      "waitingHours": 125.10165805555556,
       "comments": 0,
       "labels": [
         "bug"
@@ -4332,7 +4704,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:15:00Z",
       "closedAt": null,
-      "waitingHours": 101.16715194444444,
+      "waitingHours": 125.1024913888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -4348,7 +4720,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:14:58Z",
       "closedAt": null,
-      "waitingHours": 101.1677075,
+      "waitingHours": 125.10304694444444,
       "comments": 0,
       "labels": [
         "bug"
@@ -4364,7 +4736,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:14:56Z",
       "closedAt": null,
-      "waitingHours": 101.16826305555556,
+      "waitingHours": 125.1036025,
       "comments": 0,
       "labels": [
         "bug"
@@ -4380,7 +4752,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:14:54Z",
       "closedAt": null,
-      "waitingHours": 101.1688186111111,
+      "waitingHours": 125.10415805555556,
       "comments": 0,
       "labels": [
         "bug"
@@ -4396,7 +4768,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:14:51Z",
       "closedAt": null,
-      "waitingHours": 101.16965194444444,
+      "waitingHours": 125.10499138888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -4412,7 +4784,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:14:50Z",
       "closedAt": null,
-      "waitingHours": 101.16992972222222,
+      "waitingHours": 125.10526916666667,
       "comments": 0,
       "labels": [
         "bug"
@@ -4428,7 +4800,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:14:47Z",
       "closedAt": null,
-      "waitingHours": 101.17076305555555,
+      "waitingHours": 125.1061025,
       "comments": 0,
       "labels": [
         "bug"
@@ -4444,7 +4816,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:14:44Z",
       "closedAt": null,
-      "waitingHours": 101.17159638888889,
+      "waitingHours": 125.10693583333334,
       "comments": 0,
       "labels": [
         "bug"
@@ -4460,7 +4832,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:14:40Z",
       "closedAt": null,
-      "waitingHours": 101.1727075,
+      "waitingHours": 125.10804694444444,
       "comments": 0,
       "labels": [
         "bug"
@@ -4476,7 +4848,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:09:36Z",
       "closedAt": null,
-      "waitingHours": 101.25715194444444,
+      "waitingHours": 125.19249138888888,
       "comments": 0,
       "labels": [
         "bug"
@@ -4492,7 +4864,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:09:34Z",
       "closedAt": null,
-      "waitingHours": 101.2577075,
+      "waitingHours": 125.19304694444445,
       "comments": 0,
       "labels": [
         "bug"
@@ -4508,7 +4880,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:09:32Z",
       "closedAt": null,
-      "waitingHours": 101.25826305555556,
+      "waitingHours": 125.1936025,
       "comments": 0,
       "labels": [
         "bug"
@@ -4524,7 +4896,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:09:30Z",
       "closedAt": null,
-      "waitingHours": 101.25881861111111,
+      "waitingHours": 125.19415805555556,
       "comments": 0,
       "labels": [
         "bug"
@@ -4540,7 +4912,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:09:29Z",
       "closedAt": null,
-      "waitingHours": 101.25909638888889,
+      "waitingHours": 125.19443583333333,
       "comments": 0,
       "labels": [
         "bug"
@@ -4556,7 +4928,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:09:26Z",
       "closedAt": null,
-      "waitingHours": 101.25992972222222,
+      "waitingHours": 125.19526916666666,
       "comments": 0,
       "labels": [
         "bug"
@@ -4572,7 +4944,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:09:24Z",
       "closedAt": null,
-      "waitingHours": 101.26048527777778,
+      "waitingHours": 125.19582472222223,
       "comments": 0,
       "labels": [
         "bug"
@@ -4588,7 +4960,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:09:21Z",
       "closedAt": null,
-      "waitingHours": 101.26131861111111,
+      "waitingHours": 125.19665805555556,
       "comments": 0,
       "labels": [
         "bug"
@@ -4604,7 +4976,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:09:19Z",
       "closedAt": null,
-      "waitingHours": 101.26187416666667,
+      "waitingHours": 125.19721361111111,
       "comments": 0,
       "labels": [
         "bug"
@@ -4620,7 +4992,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:09:17Z",
       "closedAt": null,
-      "waitingHours": 101.26242972222222,
+      "waitingHours": 125.19776916666666,
       "comments": 0,
       "labels": [
         "bug"
@@ -4636,7 +5008,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:09:15Z",
       "closedAt": null,
-      "waitingHours": 101.26298527777777,
+      "waitingHours": 125.19832472222222,
       "comments": 0,
       "labels": [
         "bug"
@@ -4652,7 +5024,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:05:13Z",
       "closedAt": null,
-      "waitingHours": 101.3302075,
+      "waitingHours": 125.26554694444444,
       "comments": 0,
       "labels": [
         "bug"
@@ -4668,7 +5040,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:05:11Z",
       "closedAt": null,
-      "waitingHours": 101.33076305555555,
+      "waitingHours": 125.2661025,
       "comments": 0,
       "labels": [
         "bug"
@@ -4684,7 +5056,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:05:09Z",
       "closedAt": null,
-      "waitingHours": 101.33131861111112,
+      "waitingHours": 125.26665805555555,
       "comments": 0,
       "labels": [
         "bug"
@@ -4700,7 +5072,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:05:06Z",
       "closedAt": null,
-      "waitingHours": 101.33215194444445,
+      "waitingHours": 125.26749138888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -4716,7 +5088,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:05:03Z",
       "closedAt": null,
-      "waitingHours": 101.33298527777778,
+      "waitingHours": 125.26832472222222,
       "comments": 0,
       "labels": [
         "bug"
@@ -4732,7 +5104,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:05:01Z",
       "closedAt": null,
-      "waitingHours": 101.33354083333333,
+      "waitingHours": 125.26888027777778,
       "comments": 0,
       "labels": [
         "bug"
@@ -4748,7 +5120,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:59Z",
       "closedAt": null,
-      "waitingHours": 101.3340963888889,
+      "waitingHours": 125.26943583333333,
       "comments": 0,
       "labels": [
         "bug"
@@ -4764,7 +5136,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:56Z",
       "closedAt": null,
-      "waitingHours": 101.33492972222223,
+      "waitingHours": 125.27026916666667,
       "comments": 0,
       "labels": [
         "bug"
@@ -4780,7 +5152,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:54Z",
       "closedAt": null,
-      "waitingHours": 101.33548527777778,
+      "waitingHours": 125.27082472222222,
       "comments": 0,
       "labels": [
         "bug"
@@ -4796,7 +5168,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:53Z",
       "closedAt": null,
-      "waitingHours": 101.33576305555556,
+      "waitingHours": 125.2711025,
       "comments": 0,
       "labels": [
         "bug"
@@ -4812,7 +5184,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:51Z",
       "closedAt": null,
-      "waitingHours": 101.33631861111111,
+      "waitingHours": 125.27165805555556,
       "comments": 0,
       "labels": [
         "bug"
@@ -4828,7 +5200,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:49Z",
       "closedAt": null,
-      "waitingHours": 101.33687416666666,
+      "waitingHours": 125.27221361111111,
       "comments": 0,
       "labels": [
         "bug"
@@ -4844,7 +5216,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:47Z",
       "closedAt": null,
-      "waitingHours": 101.33742972222223,
+      "waitingHours": 125.27276916666666,
       "comments": 0,
       "labels": [
         "bug"
@@ -4860,7 +5232,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:46Z",
       "closedAt": null,
-      "waitingHours": 101.3377075,
+      "waitingHours": 125.27304694444445,
       "comments": 0,
       "labels": [
         "bug"
@@ -4876,7 +5248,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:44Z",
       "closedAt": null,
-      "waitingHours": 101.33826305555556,
+      "waitingHours": 125.2736025,
       "comments": 0,
       "labels": [
         "bug"
@@ -4892,7 +5264,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:43Z",
       "closedAt": null,
-      "waitingHours": 101.33854083333334,
+      "waitingHours": 125.27388027777778,
       "comments": 0,
       "labels": [
         "bug"
@@ -4908,7 +5280,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:41Z",
       "closedAt": null,
-      "waitingHours": 101.33909638888889,
+      "waitingHours": 125.27443583333333,
       "comments": 0,
       "labels": [
         "bug"
@@ -4924,7 +5296,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:39Z",
       "closedAt": null,
-      "waitingHours": 101.33965194444444,
+      "waitingHours": 125.27499138888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -4940,7 +5312,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:38Z",
       "closedAt": null,
-      "waitingHours": 101.33992972222222,
+      "waitingHours": 125.27526916666666,
       "comments": 0,
       "labels": [
         "bug"
@@ -4956,7 +5328,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:36Z",
       "closedAt": null,
-      "waitingHours": 101.34048527777777,
+      "waitingHours": 125.27582472222223,
       "comments": 0,
       "labels": [
         "bug"
@@ -4972,7 +5344,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:35Z",
       "closedAt": null,
-      "waitingHours": 101.34076305555556,
+      "waitingHours": 125.2761025,
       "comments": 0,
       "labels": [
         "bug"
@@ -4988,7 +5360,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:33Z",
       "closedAt": null,
-      "waitingHours": 101.3413186111111,
+      "waitingHours": 125.27665805555556,
       "comments": 0,
       "labels": [
         "bug"
@@ -5004,7 +5376,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:31Z",
       "closedAt": null,
-      "waitingHours": 101.34187416666667,
+      "waitingHours": 125.27721361111111,
       "comments": 0,
       "labels": [
         "bug"
@@ -5020,7 +5392,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:30Z",
       "closedAt": null,
-      "waitingHours": 101.34215194444444,
+      "waitingHours": 125.27749138888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -5036,7 +5408,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:28Z",
       "closedAt": null,
-      "waitingHours": 101.3427075,
+      "waitingHours": 125.27804694444444,
       "comments": 0,
       "labels": [
         "bug"
@@ -5052,7 +5424,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:04:27Z",
       "closedAt": null,
-      "waitingHours": 101.34298527777777,
+      "waitingHours": 125.27832472222222,
       "comments": 0,
       "labels": [
         "bug"
@@ -5068,7 +5440,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:03:02Z",
       "closedAt": null,
-      "waitingHours": 101.3665963888889,
+      "waitingHours": 125.30193583333333,
       "comments": 0,
       "labels": [
         "bug"
@@ -5084,7 +5456,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:03:00Z",
       "closedAt": null,
-      "waitingHours": 101.36715194444444,
+      "waitingHours": 125.30249138888888,
       "comments": 0,
       "labels": [
         "bug"
@@ -5100,7 +5472,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:57Z",
       "closedAt": null,
-      "waitingHours": 101.36798527777778,
+      "waitingHours": 125.30332472222223,
       "comments": 0,
       "labels": [
         "bug"
@@ -5116,7 +5488,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:56Z",
       "closedAt": null,
-      "waitingHours": 101.36826305555556,
+      "waitingHours": 125.3036025,
       "comments": 0,
       "labels": [
         "bug"
@@ -5132,7 +5504,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:54Z",
       "closedAt": null,
-      "waitingHours": 101.36881861111111,
+      "waitingHours": 125.30415805555556,
       "comments": 0,
       "labels": [
         "bug"
@@ -5148,7 +5520,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:53Z",
       "closedAt": null,
-      "waitingHours": 101.36909638888889,
+      "waitingHours": 125.30443583333333,
       "comments": 0,
       "labels": [
         "bug"
@@ -5164,7 +5536,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:51Z",
       "closedAt": null,
-      "waitingHours": 101.36965194444444,
+      "waitingHours": 125.3049913888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -5180,7 +5552,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:50Z",
       "closedAt": null,
-      "waitingHours": 101.36992972222222,
+      "waitingHours": 125.30526916666666,
       "comments": 0,
       "labels": [
         "bug"
@@ -5196,7 +5568,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:48Z",
       "closedAt": null,
-      "waitingHours": 101.37048527777777,
+      "waitingHours": 125.30582472222223,
       "comments": 0,
       "labels": [
         "bug"
@@ -5212,7 +5584,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:46Z",
       "closedAt": null,
-      "waitingHours": 101.37104083333334,
+      "waitingHours": 125.30638027777778,
       "comments": 0,
       "labels": [
         "bug"
@@ -5228,7 +5600,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:45Z",
       "closedAt": null,
-      "waitingHours": 101.3713186111111,
+      "waitingHours": 125.30665805555556,
       "comments": 0,
       "labels": [
         "bug"
@@ -5244,7 +5616,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:42Z",
       "closedAt": null,
-      "waitingHours": 101.37215194444444,
+      "waitingHours": 125.30749138888889,
       "comments": 0,
       "labels": [
         "bug"
@@ -5260,7 +5632,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:39Z",
       "closedAt": null,
-      "waitingHours": 101.37298527777777,
+      "waitingHours": 125.30832472222222,
       "comments": 0,
       "labels": [
         "bug"
@@ -5276,7 +5648,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:37Z",
       "closedAt": null,
-      "waitingHours": 101.37354083333334,
+      "waitingHours": 125.30888027777777,
       "comments": 0,
       "labels": [
         "bug"
@@ -5292,7 +5664,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:36Z",
       "closedAt": null,
-      "waitingHours": 101.3738186111111,
+      "waitingHours": 125.30915805555556,
       "comments": 0,
       "labels": [
         "bug"
@@ -5308,7 +5680,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:34Z",
       "closedAt": null,
-      "waitingHours": 101.37437416666667,
+      "waitingHours": 125.3097136111111,
       "comments": 0,
       "labels": [
         "bug"
@@ -5324,7 +5696,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:32Z",
       "closedAt": null,
-      "waitingHours": 101.37492972222222,
+      "waitingHours": 125.31026916666667,
       "comments": 0,
       "labels": [
         "bug"
@@ -5340,7 +5712,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:31Z",
       "closedAt": null,
-      "waitingHours": 101.3752075,
+      "waitingHours": 125.31054694444444,
       "comments": 0,
       "labels": [
         "bug"
@@ -5356,7 +5728,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:29Z",
       "closedAt": null,
-      "waitingHours": 101.37576305555555,
+      "waitingHours": 125.3111025,
       "comments": 0,
       "labels": [
         "bug"
@@ -5372,7 +5744,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:28Z",
       "closedAt": null,
-      "waitingHours": 101.37604083333333,
+      "waitingHours": 125.31138027777777,
       "comments": 0,
       "labels": [
         "bug"
@@ -5388,7 +5760,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:26Z",
       "closedAt": null,
-      "waitingHours": 101.37659638888888,
+      "waitingHours": 125.31193583333334,
       "comments": 0,
       "labels": [
         "bug"
@@ -5404,7 +5776,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:25Z",
       "closedAt": null,
-      "waitingHours": 101.37687416666667,
+      "waitingHours": 125.3122136111111,
       "comments": 0,
       "labels": [
         "bug"
@@ -5420,7 +5792,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:23Z",
       "closedAt": null,
-      "waitingHours": 101.37742972222222,
+      "waitingHours": 125.31276916666667,
       "comments": 0,
       "labels": [
         "bug"
@@ -5436,7 +5808,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:02:11Z",
       "closedAt": null,
-      "waitingHours": 101.38076305555556,
+      "waitingHours": 125.3161025,
       "comments": 0,
       "labels": [
         "bug"
@@ -5452,7 +5824,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-06T00:41:38Z",
       "closedAt": null,
-      "waitingHours": 126.72326305555555,
+      "waitingHours": 150.6586025,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1920"
@@ -5466,7 +5838,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-06T00:41:36Z",
       "closedAt": null,
-      "waitingHours": 126.72381861111111,
+      "waitingHours": 150.65915805555557,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/1919"
@@ -5496,7 +5868,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-05T07:44:55Z",
       "closedAt": null,
-      "waitingHours": 143.66854083333334,
+      "waitingHours": 167.6038802777778,
       "comments": 0,
       "labels": [
         "priority:P2",
@@ -5711,7 +6083,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T10:34:34Z",
       "closedAt": null,
-      "waitingHours": 164.84104083333332,
+      "waitingHours": 188.77638027777778,
       "comments": 7,
       "labels": [
         "bug",
@@ -5794,7 +6166,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T07:36:07Z",
       "closedAt": null,
-      "waitingHours": 167.8152075,
+      "waitingHours": 191.75054694444444,
       "comments": 1,
       "labels": [
         "feature",
@@ -5892,7 +6264,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T03:11:31Z",
       "closedAt": null,
-      "waitingHours": 172.2252075,
+      "waitingHours": 196.16054694444443,
       "comments": 39,
       "labels": [
         "feature",
@@ -5957,7 +6329,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T18:59:08Z",
       "closedAt": null,
-      "waitingHours": 180.4315963888889,
+      "waitingHours": 204.36693583333334,
       "comments": 2,
       "labels": [
         "bug",
@@ -6284,7 +6656,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T03:45:01Z",
       "closedAt": null,
-      "waitingHours": 195.66687416666667,
+      "waitingHours": 219.60221361111113,
       "comments": 1,
       "labels": [
         "documentation",
@@ -6305,7 +6677,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T03:35:13Z",
       "closedAt": null,
-      "waitingHours": 195.8302075,
+      "waitingHours": 219.76554694444445,
       "comments": 3,
       "labels": [
         "bug",
@@ -6325,7 +6697,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T03:34:43Z",
       "closedAt": null,
-      "waitingHours": 195.83854083333333,
+      "waitingHours": 219.77388027777778,
       "comments": 3,
       "labels": [
         "feature",
@@ -6344,7 +6716,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T03:31:23Z",
       "closedAt": null,
-      "waitingHours": 195.8940963888889,
+      "waitingHours": 219.82943583333332,
       "comments": 1,
       "labels": [
         "feature",
@@ -6485,7 +6857,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T01:33:33Z",
       "closedAt": null,
-      "waitingHours": 197.85798527777777,
+      "waitingHours": 221.79332472222222,
       "comments": 1,
       "labels": [
         "feature",
@@ -6634,7 +7006,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T10:42:22Z",
       "closedAt": null,
-      "waitingHours": 212.71104083333333,
+      "waitingHours": 236.64638027777778,
       "comments": 2,
       "labels": [
         "bug",
@@ -6707,7 +7079,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T07:32:41Z",
       "closedAt": null,
-      "waitingHours": 215.87242972222222,
+      "waitingHours": 239.80776916666667,
       "comments": 1,
       "labels": [
         "feature",
@@ -6738,12 +7110,12 @@
       "title": "[Bug]: 我的反馈 lists only the receipt code - the text the user wrote is never shown, and the receipt has no consumer",
       "author": "HongyeZhou",
       "contributionType": "internal",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-02T03:36:58Z",
-      "closedAt": null,
-      "waitingHours": 219.80104083333333,
-      "comments": 3,
+      "closedAt": "2026-12-11T10:49:11Z",
+      "waitingHours": null,
+      "comments": 4,
       "labels": [
         "bug",
         "confirmed",
@@ -6842,7 +7214,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T00:02:32Z",
       "closedAt": null,
-      "waitingHours": 223.37492972222222,
+      "waitingHours": 247.31026916666667,
       "comments": 3,
       "labels": [
         "bug",
@@ -7157,7 +7529,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T10:44:35Z",
       "closedAt": null,
-      "waitingHours": 236.6740963888889,
+      "waitingHours": 260.60943583333335,
       "comments": 4,
       "labels": [
         "bug",
@@ -7200,7 +7572,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T09:03:23Z",
       "closedAt": null,
-      "waitingHours": 238.36076305555557,
+      "waitingHours": 262.2961025,
       "comments": 4,
       "labels": [
         "feature",
@@ -7222,7 +7594,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T07:32:21Z",
       "closedAt": null,
-      "waitingHours": 239.87798527777778,
+      "waitingHours": 263.8133247222222,
       "comments": 1,
       "labels": [
         "feature",
@@ -7297,7 +7669,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-01T02:39:16Z",
       "closedAt": null,
-      "waitingHours": 244.7627075,
+      "waitingHours": 268.69804694444446,
       "comments": 4,
       "labels": [
         "bug",
@@ -7338,7 +7710,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T20:01:34Z",
       "closedAt": null,
-      "waitingHours": 251.39104083333334,
+      "waitingHours": 275.3263802777778,
       "comments": 7,
       "labels": [
         "bug",
@@ -7446,7 +7818,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T14:31:33Z",
       "closedAt": null,
-      "waitingHours": 256.8913186111111,
+      "waitingHours": 280.8266580555556,
       "comments": 4,
       "labels": [
         "feature",
@@ -7736,7 +8108,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T12:42:26Z",
       "closedAt": null,
-      "waitingHours": 258.7099297222222,
+      "waitingHours": 282.64526916666665,
       "comments": 3,
       "labels": [
         "bug",
@@ -7778,7 +8150,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T12:42:05Z",
       "closedAt": null,
-      "waitingHours": 258.71576305555556,
+      "waitingHours": 282.6511025,
       "comments": 4,
       "labels": [
         "bug",
@@ -8130,7 +8502,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-29T13:43:25Z",
       "closedAt": null,
-      "waitingHours": 281.6935408333333,
+      "waitingHours": 305.6288802777778,
       "comments": 1,
       "labels": [
         "bug",
@@ -8185,7 +8557,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-29T13:22:33Z",
       "closedAt": null,
-      "waitingHours": 282.04131861111114,
+      "waitingHours": 305.97665805555556,
       "comments": 1,
       "labels": [
         "bug",
@@ -8345,7 +8717,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-29T12:36:46Z",
       "closedAt": null,
-      "waitingHours": 282.80437416666666,
+      "waitingHours": 306.7397136111111,
       "comments": 1,
       "labels": [
         "feature",
@@ -8701,7 +9073,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-28T06:49:37Z",
       "closedAt": null,
-      "waitingHours": 312.5902075,
+      "waitingHours": 336.52554694444444,
       "comments": 1,
       "labels": [
         "bug",
@@ -8796,7 +9168,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-28T02:23:15Z",
       "closedAt": null,
-      "waitingHours": 317.0296519444444,
+      "waitingHours": 340.9649913888889,
       "comments": 1,
       "labels": [
         "documentation",
@@ -8814,7 +9186,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-28T02:23:13Z",
       "closedAt": null,
-      "waitingHours": 317.0302075,
+      "waitingHours": 340.96554694444444,
       "comments": 1,
       "labels": [
         "feature",
@@ -10954,7 +11326,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-18T20:05:06Z",
       "closedAt": null,
-      "waitingHours": 539.3321519444445,
+      "waitingHours": 563.2674913888889,
       "comments": 4,
       "labels": [
         "ci-failed",
@@ -10991,7 +11363,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-18T19:43:11Z",
       "closedAt": null,
-      "waitingHours": 539.6974297222222,
+      "waitingHours": 563.6327691666667,
       "comments": 5,
       "labels": [
         "bot-developed"
@@ -12380,7 +12752,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-09T12:31:23Z",
       "closedAt": null,
-      "waitingHours": 762.8940963888889,
+      "waitingHours": 786.8294358333334,
       "comments": 1,
       "labels": [
         "bot-develop"
@@ -15061,7 +15433,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-29T04:57:50Z",
       "closedAt": null,
-      "waitingHours": 1034.4532630555555,
+      "waitingHours": 1058.3886025,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/issues/673"
@@ -15105,7 +15477,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-29T04:46:08Z",
       "closedAt": null,
-      "waitingHours": 1034.6482630555556,
+      "waitingHours": 1058.5836025,
       "comments": 0,
       "labels": [
         "feature"
@@ -15121,7 +15493,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-29T04:46:06Z",
       "closedAt": null,
-      "waitingHours": 1034.6488186111112,
+      "waitingHours": 1058.5841580555555,
       "comments": 0,
       "labels": [
         "feature"
@@ -15463,7 +15835,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-28T12:03:04Z",
       "closedAt": null,
-      "waitingHours": 1051.3660408333333,
+      "waitingHours": 1075.3013802777778,
       "comments": 2,
       "labels": [
         "feature",
@@ -15481,7 +15853,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-28T11:44:51Z",
       "closedAt": null,
-      "waitingHours": 1051.6696519444445,
+      "waitingHours": 1075.604991388889,
       "comments": 0,
       "labels": [
         "feature",
@@ -15529,7 +15901,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T12:03:20Z",
       "closedAt": null,
-      "waitingHours": 1075.361596388889,
+      "waitingHours": 1099.2969358333332,
       "comments": 1,
       "labels": [
         "feature",
@@ -15580,7 +15952,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T11:44:49Z",
       "closedAt": null,
-      "waitingHours": 1075.6702075,
+      "waitingHours": 1099.6055469444445,
       "comments": 0,
       "labels": [
         "feature",
@@ -15665,7 +16037,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T09:14:55Z",
       "closedAt": null,
-      "waitingHours": 1078.1685408333333,
+      "waitingHours": 1102.1038802777778,
       "comments": 4,
       "labels": [
         "feature"
@@ -15747,7 +16119,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T03:00:18Z",
       "closedAt": null,
-      "waitingHours": 1084.4121519444445,
+      "waitingHours": 1108.3474913888888,
       "comments": 1,
       "labels": [
         "feature",
@@ -15781,7 +16153,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T02:59:44Z",
       "closedAt": null,
-      "waitingHours": 1084.421596388889,
+      "waitingHours": 1108.3569358333334,
       "comments": 3,
       "labels": [
         "feature",
@@ -15970,7 +16342,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T02:56:16Z",
       "closedAt": null,
-      "waitingHours": 1084.4793741666667,
+      "waitingHours": 1108.4147136111112,
       "comments": 1,
       "labels": [
         "feature",
@@ -16159,7 +16531,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-23T02:45:21Z",
       "closedAt": null,
-      "waitingHours": 1180.661318611111,
+      "waitingHours": 1204.5966580555555,
       "comments": 5,
       "labels": [
         "feature",
@@ -16598,7 +16970,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-20T13:21:16Z",
       "closedAt": null,
-      "waitingHours": 1242.0627075,
+      "waitingHours": 1265.9980469444445,
       "comments": 2,
       "labels": [
         "feature",
@@ -16782,7 +17154,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-20T06:54:20Z",
       "closedAt": null,
-      "waitingHours": 1248.5115963888888,
+      "waitingHours": 1272.4469358333333,
       "comments": 2,
       "labels": [
         "feature",
@@ -16935,7 +17307,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-19T15:11:03Z",
       "closedAt": null,
-      "waitingHours": 1264.2329852777777,
+      "waitingHours": 1288.1683247222222,
       "comments": 1,
       "labels": [
         "feature"
@@ -17134,7 +17506,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-19T02:34:05Z",
       "closedAt": null,
-      "waitingHours": 1276.849096388889,
+      "waitingHours": 1300.7844358333334,
       "comments": 3,
       "labels": [
         "feature",
@@ -17812,7 +18184,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-15T03:28:33Z",
       "closedAt": null,
-      "waitingHours": 1371.941318611111,
+      "waitingHours": 1395.8766580555555,
       "comments": 3,
       "labels": [
         "feature"
@@ -18213,7 +18585,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-11T06:46:31Z",
       "closedAt": null,
-      "waitingHours": 1464.6418741666666,
+      "waitingHours": 1488.5772136111111,
       "comments": 3,
       "labels": [
         "feature",
@@ -18512,7 +18884,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-27T07:56:55Z",
       "closedAt": null,
-      "waitingHours": 1799.4685408333332,
+      "waitingHours": 1823.4038802777777,
       "comments": 0,
       "labels": [
         "feature"
@@ -18664,7 +19036,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-22T12:03:57Z",
       "closedAt": null,
-      "waitingHours": 1915.351318611111,
+      "waitingHours": 1939.2866580555556,
       "comments": 0,
       "labels": [
         "feature",
@@ -19007,7 +19379,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-20T11:25:35Z",
       "closedAt": null,
-      "waitingHours": 1963.9907630555556,
+      "waitingHours": 1987.9261025,
       "comments": 5,
       "labels": [
         "help wanted",
@@ -19379,7 +19751,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-17T00:50:20Z",
       "closedAt": null,
-      "waitingHours": 2046.5782630555555,
+      "waitingHours": 2070.5136025,
       "comments": 0,
       "labels": [
         "feature"
@@ -19650,7 +20022,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-16T09:28:29Z",
       "closedAt": null,
-      "waitingHours": 2061.942429722222,
+      "waitingHours": 2085.8777691666664,
       "comments": 0,
       "labels": [
         "feature"
