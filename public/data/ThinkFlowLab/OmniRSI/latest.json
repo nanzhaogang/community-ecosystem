@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T07:21:08.969Z",
+  "generatedAt": "2026-12-13T05:47:53.414Z",
   "repo": {
-    "stars": 273,
+    "stars": 275,
     "forks": 72,
     "watchers": 1,
-    "openIssuesAndPrs": 189
+    "openIssuesAndPrs": 198
   },
   "contributors": {
     "total": 49,
@@ -17,35 +17,35 @@
     }
   },
   "pulls": {
-    "total": 869,
-    "open": 39,
-    "merged": 783,
+    "total": 896,
+    "open": 44,
+    "merged": 805,
     "closedUnmerged": 47,
     "composition": {
       "internal": 62,
-      "external": 807,
+      "external": 834,
       "unknown": 0
     }
   },
   "issues": {
-    "total": 523,
-    "open": 150,
-    "closed": 373,
+    "total": 531,
+    "open": 154,
+    "closed": 377,
     "composition": {
       "internal": 46,
-      "external": 476,
+      "external": 484,
       "unknown": 1
     },
     "longOpen": {
       "thresholdDays": 30,
-      "count": 16,
+      "count": 18,
       "items": [
         {
           "number": 3,
           "title": "Acceptance: Qwen-Image-2.1-Turbo / B300×4 campaign",
           "author": "hsliuustc0106",
           "createdAt": "2026-10-11T00:56:41Z",
-          "waitingHours": 1494.4077691666666,
+          "waitingHours": 1516.8534483333333,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/3"
         },
         {
@@ -53,7 +53,7 @@
           "title": "[Roadmap] InferRSI: reusable knowledge, verifiable inference optimization",
           "author": "Dong1017",
           "createdAt": "2026-10-21T09:21:03Z",
-          "waitingHours": 1246.0016580555555,
+          "waitingHours": 1268.4473372222221,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/61"
         },
         {
@@ -61,7 +61,7 @@
           "title": "acceptance: Qwen3-TTS 0.6B C1 RTF optimization on RTX 4090",
           "author": "godnight",
           "createdAt": "2026-10-21T17:25:47Z",
-          "waitingHours": 1237.9227691666667,
+          "waitingHours": 1260.3684483333334,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/75"
         },
         {
@@ -69,7 +69,7 @@
           "title": "[Tracking] SearchSpace distillation coverage and knowledge consolidation",
           "author": "Dong1017",
           "createdAt": "2026-10-22T12:34:08Z",
-          "waitingHours": 1218.7836025,
+          "waitingHours": 1241.2292816666666,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/91"
         },
         {
@@ -77,7 +77,7 @@
           "title": "[Research Radar] AI inference performance & RSI — daily categorized insights",
           "author": "david6666666",
           "createdAt": "2026-10-27T08:32:26Z",
-          "waitingHours": 1102.8119358333333,
+          "waitingHours": 1125.257615,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/177"
         },
         {
@@ -85,7 +85,7 @@
           "title": "task: pre-registered campaign on experience and context compaction for agents on the #75 task (Qwen3-TTS 0.6B, RTX 4090), with exploratory results",
           "author": "ZX271848",
           "createdAt": "2026-10-28T10:49:34Z",
-          "waitingHours": 1076.526380277778,
+          "waitingHours": 1098.9720594444445,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/220"
         },
         {
@@ -93,7 +93,7 @@
           "title": "task: parallel optimization rounds with orthogonal lanes for multi-agent harnesses",
           "author": "david6666666",
           "createdAt": "2026-10-29T07:50:06Z",
-          "waitingHours": 1055.5174913888889,
+          "waitingHours": 1077.9631705555555,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/249"
         },
         {
@@ -101,7 +101,7 @@
           "title": "[Draft RFC / Experimental] Async Workbench：独立 manager 与 loop worker 的上下文和生命周期",
           "author": "Dong1017",
           "createdAt": "2026-11-01T01:56:59Z",
-          "waitingHours": 989.4027691666666,
+          "waitingHours": 1011.8484483333333,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/295"
         },
         {
@@ -109,7 +109,7 @@
           "title": "[Roadmap] InferRSI：总体架构 / Apps / Knowledge / Harness / Benchmark",
           "author": "david6666666",
           "createdAt": "2026-11-02T08:23:36Z",
-          "waitingHours": 958.9591580555556,
+          "waitingHours": 981.4048372222222,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/316"
         },
         {
@@ -117,7 +117,7 @@
           "title": "[Task] Deploy Minimax H3 in 5070 and enhance the performance using InferRSI",
           "author": "congw729",
           "createdAt": "2026-11-03T09:41:03Z",
-          "waitingHours": 933.6683247222222,
+          "waitingHours": 956.1140038888889,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/331"
         },
         {
@@ -125,7 +125,7 @@
           "title": "tracking: grow reusable engineering optimization tasks",
           "author": "Bounty-hunter",
           "createdAt": "2026-11-03T14:49:08Z",
-          "waitingHours": 928.5336025,
+          "waitingHours": 950.9792816666667,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/336"
         },
         {
@@ -133,7 +133,7 @@
           "title": "task: connect engineering tasks to existing Agent execution and evaluation",
           "author": "Bounty-hunter",
           "createdAt": "2026-11-03T14:49:10Z",
-          "waitingHours": 928.5330469444444,
+          "waitingHours": 950.9787261111111,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/337"
         },
         {
@@ -141,7 +141,7 @@
           "title": "task: 支持每个优化迭代的知识库命中归因统计",
           "author": "jiangkuaixue123",
           "createdAt": "2026-11-04T06:18:37Z",
-          "waitingHours": 913.0422136111112,
+          "waitingHours": 935.4878927777778,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/344"
         },
         {
@@ -149,7 +149,7 @@
           "title": "task: Dashboard 增强：每轮改动说明、动态 workflow 与耗时、测试进度",
           "author": "jiangkuaixue123",
           "createdAt": "2026-11-04T06:18:40Z",
-          "waitingHours": 913.0413802777778,
+          "waitingHours": 935.4870594444444,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/345"
         },
         {
@@ -157,7 +157,7 @@
           "title": "task: distill Ascend ModelAgent (model-agent) into source-grounded candidate skills",
           "author": "wuhang2014",
           "createdAt": "2026-11-04T12:20:41Z",
-          "waitingHours": 907.0077691666667,
+          "waitingHours": 929.4534483333333,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/352"
         },
         {
@@ -165,8 +165,24 @@
           "title": "task: 【Hao AI Lab · Towards Verifiable LLM Infra】 将 vstack 的规格冻结与模型保真检查纳入 RSI evidence 工作流",
           "author": "david6666666",
           "createdAt": "2026-11-12T02:20:59Z",
-          "waitingHours": 725.0027691666667,
+          "waitingHours": 747.4484483333333,
           "url": "https://github.com/InferMatrixLab/InferRSI/issues/402"
+        },
+        {
+          "number": 416,
+          "title": "[Roadmap] vLLM-Omni Model Optimization",
+          "author": "amy-why-3459",
+          "createdAt": "2026-11-12T11:34:38Z",
+          "waitingHours": 738.2209483333334,
+          "url": "https://github.com/InferMatrixLab/InferRSI/issues/416"
+        },
+        {
+          "number": 419,
+          "title": "task: 让 RSI 用更少代价获得更好的实测优化结果",
+          "author": "Bounty-hunter",
+          "createdAt": "2026-11-13T01:29:10Z",
+          "waitingHours": 724.3120594444445,
+          "url": "https://github.com/InferMatrixLab/InferRSI/issues/419"
         }
       ]
     }
