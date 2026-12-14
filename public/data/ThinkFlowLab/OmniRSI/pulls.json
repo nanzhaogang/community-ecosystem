@@ -1,18 +1,219 @@
 {
-  "generatedAt": "2026-12-13T05:47:53.414Z",
+  "generatedAt": "2026-12-14T05:24:44.585Z",
   "items": [
+    {
+      "number": 1447,
+      "title": "release: require verified Buildkite A2 E2E results before publishing",
+      "author": "zengchuang-hw",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": true,
+      "createdAt": "2026-12-14T04:19:09Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 1.0932180555555555,
+      "comments": 0,
+      "labels": [
+        "area:process"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/1447"
+    },
+    {
+      "number": 1445,
+      "title": "feat(apps): add Ascend physical device-view confinement builder and plan validator",
+      "author": "Liuchenbing-2026",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-14T03:56:19Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 1.473773611111111,
+      "comments": 0,
+      "labels": [
+        "area:apps"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/1445"
+    },
+    {
+      "number": 1444,
+      "title": "feat(box,harness): route resident diagnostic profiling over controller UDS with verified drain",
+      "author": "Liuchenbing-2026",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-14T03:56:04Z",
+      "mergedAt": "2026-12-14T04:28:03Z",
+      "closedAt": "2026-12-14T04:28:03Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/1444"
+    },
+    {
+      "number": 1443,
+      "title": "feat(profiler,cli): add clock-safe cross-rank archive summary and --cross-rank flag",
+      "author": "Liuchenbing-2026",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-14T03:55:56Z",
+      "mergedAt": "2026-12-14T04:27:23Z",
+      "closedAt": "2026-12-14T04:27:23Z",
+      "waitingHours": null,
+      "comments": 0,
+      "labels": [
+        "area:harness"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/1443"
+    },
+    {
+      "number": 1442,
+      "title": "feat(box): hot-swap standard generator context managers",
+      "author": "lirx-pd",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": true,
+      "createdAt": "2026-12-14T03:47:09Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 1.626551388888889,
+      "comments": 1,
+      "labels": [
+        "area:box"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/1442"
+    },
+    {
+      "number": 1441,
+      "title": "feat(box): retain transaction failure diagnostics",
+      "author": "lirx-pd",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-14T03:46:52Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 1.631273611111111,
+      "comments": 7,
+      "labels": [],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/1441"
+    },
+    {
+      "number": 1440,
+      "title": "tools: check the verified PR merge when the event base differs",
+      "author": "Dong1017",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-14T03:17:20Z",
+      "mergedAt": "2026-12-14T03:49:30Z",
+      "closedAt": "2026-12-14T03:49:30Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "area:process",
+        "area:usability"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/1440"
+    },
+    {
+      "number": 1439,
+      "title": "docs: refresh WeChat group QR code",
+      "author": "david6666666",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-14T01:46:47Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 3.6326625,
+      "comments": 2,
+      "labels": [],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/1439"
+    },
+    {
+      "number": 1438,
+      "title": "feat(harness): bind Kineto scope domains in paired Analyzer replay",
+      "author": "Inference1",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-13T15:09:17Z",
+      "mergedAt": "2026-12-13T15:34:23Z",
+      "closedAt": "2026-12-13T15:34:23Z",
+      "waitingHours": null,
+      "comments": 4,
+      "labels": [
+        "area:harness"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/1438"
+    },
+    {
+      "number": 1437,
+      "title": "perf(harness,apps): share paired profile replay across Analyzer policies",
+      "author": "HaoooLee",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-13T15:03:49Z",
+      "mergedAt": "2026-12-14T01:38:49Z",
+      "closedAt": "2026-12-14T01:38:49Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/1437"
+    },
+    {
+      "number": 1434,
+      "title": "perf(harness): reuse exact sign-test bounds across paired profile metrics",
+      "author": "Inference1",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-13T12:28:41Z",
+      "mergedAt": "2026-12-13T14:16:52Z",
+      "closedAt": "2026-12-13T14:16:52Z",
+      "waitingHours": null,
+      "comments": 4,
+      "labels": [
+        "area:harness"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/1434"
+    },
+    {
+      "number": 1432,
+      "title": "feat(knowledge): pin scoped Records and verify what installed readers deliver",
+      "author": "Dong1017",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-13T07:30:04Z",
+      "mergedAt": "2026-12-13T12:42:25Z",
+      "closedAt": "2026-12-13T12:42:25Z",
+      "waitingHours": null,
+      "comments": 8,
+      "labels": [
+        "area:harness",
+        "area:knowledge",
+        "area:process",
+        "area:benchmark",
+        "area:apps"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/pull/1432"
+    },
     {
       "number": 1427,
       "title": "feat(knowledge): scope all 48 authored Records and preserve the pinned release",
       "author": "Dong1017",
       "contributionType": "external",
-      "state": "open",
-      "isDraft": true,
+      "state": "merged",
+      "isDraft": false,
       "createdAt": "2026-12-13T05:33:16Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 0.24372611111111112,
-      "comments": 0,
+      "mergedAt": "2026-12-13T07:02:51Z",
+      "closedAt": "2026-12-13T07:02:51Z",
+      "waitingHours": null,
+      "comments": 3,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1427"
     },
@@ -21,13 +222,13 @@
       "title": "docs(knowledge): guide async resident Box rounds and CPU overlap in task-performance skill",
       "author": "jiangkuaixue123",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-13T04:18:52Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 1.483726111111111,
-      "comments": 1,
+      "mergedAt": "2026-12-13T06:56:54Z",
+      "closedAt": "2026-12-13T06:56:54Z",
+      "waitingHours": null,
+      "comments": 3,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1426"
     },
@@ -42,7 +243,7 @@
       "mergedAt": "2026-12-13T05:22:48Z",
       "closedAt": "2026-12-13T05:22:48Z",
       "waitingHours": null,
-      "comments": 12,
+      "comments": 13,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1425"
     },
@@ -93,7 +294,7 @@
       "mergedAt": "2026-12-12T17:52:26Z",
       "closedAt": "2026-12-12T17:52:26Z",
       "waitingHours": null,
-      "comments": 4,
+      "comments": 8,
       "labels": [
         "area:process",
         "area:usability"
@@ -127,13 +328,13 @@
       "title": "tools: advise when a PR body states no verification method",
       "author": "Dong1017",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-12T16:38:27Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 13.157337222222223,
-      "comments": 6,
+      "mergedAt": "2026-12-14T03:25:18Z",
+      "closedAt": "2026-12-14T03:25:18Z",
+      "waitingHours": null,
+      "comments": 22,
       "labels": [
         "area:process"
       ],
@@ -150,7 +351,7 @@
       "mergedAt": "2026-12-12T17:52:29Z",
       "closedAt": "2026-12-12T17:52:29Z",
       "waitingHours": null,
-      "comments": 5,
+      "comments": 6,
       "labels": [
         "area:process",
         "area:usability"
@@ -162,13 +363,13 @@
       "title": "feat(harness,box,apps): add Phase 1 async resident Box round, progress.json, and read-only wait",
       "author": "jiangkuaixue123",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-12T16:31:48Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 13.268170555555555,
-      "comments": 12,
+      "mergedAt": "2026-12-13T07:18:10Z",
+      "closedAt": "2026-12-13T07:18:10Z",
+      "waitingHours": null,
+      "comments": 18,
       "labels": [
         "area:harness",
         "area:apps",
@@ -220,8 +421,8 @@
       "createdAt": "2026-12-12T16:13:14Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 13.577615,
-      "comments": 1,
+      "waitingHours": 37.191829166666665,
+      "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1415"
     },
@@ -235,8 +436,8 @@
       "createdAt": "2026-12-12T16:11:34Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 13.605392777777778,
-      "comments": 0,
+      "waitingHours": 37.21960694444444,
+      "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1414"
     },
@@ -424,12 +625,12 @@
       "author": "Dong1017",
       "contributionType": "external",
       "state": "open",
-      "isDraft": true,
+      "isDraft": false,
       "createdAt": "2026-12-12T09:04:30Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 20.723170555555555,
-      "comments": 0,
+      "waitingHours": 44.337384722222225,
+      "comments": 1,
       "labels": [
         "area:knowledge"
       ],
@@ -505,9 +706,11 @@
       "createdAt": "2026-12-12T00:46:16Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 29.027059444444443,
+      "waitingHours": 52.64127361111111,
       "comments": 0,
-      "labels": [],
+      "labels": [
+        "area:box"
+      ],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1386"
     },
     {
@@ -520,9 +723,11 @@
       "createdAt": "2026-12-11T17:46:50Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 36.017615,
+      "waitingHours": 59.63182916666667,
       "comments": 0,
-      "labels": [],
+      "labels": [
+        "area:apps"
+      ],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1385"
     },
     {
@@ -612,9 +817,11 @@
       "createdAt": "2026-12-11T08:07:06Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 45.679837222222226,
-      "comments": 1,
-      "labels": [],
+      "waitingHours": 69.29405138888889,
+      "comments": 3,
+      "labels": [
+        "area:apps"
+      ],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1376"
     },
     {
@@ -808,7 +1015,7 @@
       "createdAt": "2026-12-10T13:10:59Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 64.615115,
+      "waitingHours": 88.22932916666667,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1357"
@@ -933,8 +1140,8 @@
       "createdAt": "2026-12-10T09:49:53Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 67.96678166666666,
-      "comments": 19,
+      "waitingHours": 91.58099583333333,
+      "comments": 21,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1341"
     },
@@ -997,9 +1204,11 @@
       "createdAt": "2026-12-10T09:17:11Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 68.51178166666666,
+      "waitingHours": 92.12599583333333,
       "comments": 0,
-      "labels": [],
+      "labels": [
+        "area:harness"
+      ],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1337"
     },
     {
@@ -1030,7 +1239,7 @@
       "createdAt": "2026-12-10T07:15:21Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 70.54233722222222,
+      "waitingHours": 94.15655138888889,
       "comments": 105,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1333"
@@ -1374,9 +1583,11 @@
       "createdAt": "2026-12-09T14:04:01Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 87.73122611111111,
-      "comments": 13,
-      "labels": [],
+      "waitingHours": 111.34544027777778,
+      "comments": 15,
+      "labels": [
+        "area:harness"
+      ],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1284"
     },
     {
@@ -1434,9 +1645,11 @@
       "createdAt": "2026-12-09T14:03:45Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 87.73567055555556,
-      "comments": 13,
-      "labels": [],
+      "waitingHours": 111.34988472222223,
+      "comments": 15,
+      "labels": [
+        "area:harness"
+      ],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1280"
     },
     {
@@ -1603,8 +1816,8 @@
       "createdAt": "2026-12-09T11:29:54Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 90.29983722222222,
-      "comments": 10,
+      "waitingHours": 113.9140513888889,
+      "comments": 27,
       "labels": [
         "area:harness",
         "area:benchmark",
@@ -1729,7 +1942,7 @@
       "createdAt": "2026-12-09T09:48:46Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 91.98539277777778,
+      "waitingHours": 115.59960694444445,
       "comments": 14,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1259"
@@ -1771,13 +1984,13 @@
       "title": "ci: add Qwen Image A2 agent E2E on Buildkite",
       "author": "yenuo26",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-09T08:51:07Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 92.94622611111112,
-      "comments": 30,
+      "mergedAt": "2026-12-14T02:29:09Z",
+      "closedAt": "2026-12-14T02:29:09Z",
+      "waitingHours": null,
+      "comments": 41,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1255"
     },
@@ -1980,9 +2193,11 @@
       "createdAt": "2026-12-09T02:15:26Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 99.54094833333333,
+      "waitingHours": 123.1551625,
       "comments": 1,
-      "labels": [],
+      "labels": [
+        "area:benchmark"
+      ],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1235"
     },
     {
@@ -2245,7 +2460,7 @@
       "createdAt": "2026-12-08T06:32:53Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 119.250115,
+      "waitingHours": 142.86432916666666,
       "comments": 1,
       "labels": [
         "area:knowledge"
@@ -2655,7 +2870,7 @@
       "createdAt": "2026-12-07T07:58:43Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 141.81955944444445,
+      "waitingHours": 165.43377361111112,
       "comments": 5,
       "labels": [
         "area:knowledge"
@@ -2875,7 +3090,7 @@
       "createdAt": "2026-12-06T16:50:52Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 156.95039277777778,
+      "waitingHours": 180.56460694444445,
       "comments": 1,
       "labels": [
         "area:harness",
@@ -3445,7 +3660,7 @@
       "createdAt": "2026-12-04T08:22:42Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 213.4198372222222,
+      "waitingHours": 237.03405138888888,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1070"
@@ -3494,7 +3709,7 @@
       "createdAt": "2026-12-04T05:06:33Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 216.6890038888889,
+      "waitingHours": 240.30321805555556,
       "comments": 2,
       "labels": [
         "area:harness"
@@ -3544,7 +3759,7 @@
       "createdAt": "2026-12-04T03:09:02Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 218.647615,
+      "waitingHours": 242.26182916666667,
       "comments": 0,
       "labels": [
         "area:harness"
@@ -3578,7 +3793,7 @@
       "createdAt": "2026-12-04T03:02:15Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 218.76067055555555,
+      "waitingHours": 242.37488472222222,
       "comments": 0,
       "labels": [
         "area:apps"
@@ -3934,7 +4149,7 @@
       "createdAt": "2026-12-03T09:21:18Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 236.44317055555555,
+      "waitingHours": 260.0573847222222,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/pull/1008"
@@ -3983,7 +4198,7 @@
       "createdAt": "2026-12-03T08:21:51Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 237.4340038888889,
+      "waitingHours": 261.04821805555554,
       "comments": 69,
       "labels": [
         "area:knowledge"
@@ -4066,7 +4281,7 @@
       "createdAt": "2026-12-03T04:27:05Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 241.34678166666666,
+      "waitingHours": 264.96099583333336,
       "comments": 4,
       "labels": [
         "area:apps"
@@ -4355,7 +4570,7 @@
       "createdAt": "2026-12-02T17:18:55Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 252.48289277777778,
+      "waitingHours": 276.0971069444444,
       "comments": 7,
       "labels": [
         "area:harness"
@@ -4407,7 +4622,7 @@
       "createdAt": "2026-12-02T16:59:12Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 252.8115038888889,
+      "waitingHours": 276.42571805555554,
       "comments": 0,
       "labels": [
         "area:apps"
@@ -4477,7 +4692,7 @@
       "createdAt": "2026-12-02T14:18:32Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 255.48928166666667,
+      "waitingHours": 279.10349583333334,
       "comments": 7,
       "labels": [
         "area:knowledge"
@@ -4801,7 +5016,7 @@
       "createdAt": "2026-12-01T08:38:45Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 285.15233722222223,
+      "waitingHours": 308.7665513888889,
       "comments": 5,
       "labels": [
         "area:harness"
@@ -5166,7 +5381,7 @@
       "createdAt": "2026-11-30T14:56:32Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 302.85594833333334,
+      "waitingHours": 326.4701625,
       "comments": 1,
       "labels": [
         "area:harness"
@@ -5217,7 +5432,7 @@
       "createdAt": "2026-11-30T11:52:36Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 305.9215038888889,
+      "waitingHours": 329.53571805555555,
       "comments": 1,
       "labels": [
         "area:harness"
@@ -6519,7 +6734,7 @@
       "createdAt": "2026-11-27T13:14:15Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 376.56067055555553,
+      "waitingHours": 400.1748847222222,
       "comments": 3,
       "labels": [
         "area:usability",
@@ -6639,7 +6854,7 @@
       "createdAt": "2026-11-27T10:27:40Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 379.33705944444444,
+      "waitingHours": 402.9512736111111,
       "comments": 1,
       "labels": [
         "area:harness"
@@ -7575,7 +7790,7 @@
       "createdAt": "2026-11-25T16:31:17Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 421.2767816666667,
+      "waitingHours": 444.8909958333333,
       "comments": 0,
       "labels": [
         "area:harness"
@@ -7838,7 +8053,7 @@
       "createdAt": "2026-11-25T06:25:46Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 431.36872611111113,
+      "waitingHours": 454.9829402777778,
       "comments": 6,
       "labels": [
         "kind:task",
@@ -9577,8 +9792,8 @@
       "createdAt": "2026-11-19T07:30:44Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 574.2859483333333,
-      "comments": 92,
+      "waitingHours": 597.9001625,
+      "comments": 95,
       "labels": [
         "kind:task",
         "area:knowledge"
@@ -9989,7 +10204,7 @@
       "createdAt": "2026-11-17T09:31:07Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 620.2795594444444,
+      "waitingHours": 643.8937736111111,
       "comments": 12,
       "labels": [
         "kind:task",
@@ -11274,7 +11489,7 @@
       "createdAt": "2026-11-04T08:41:20Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 933.1092816666667,
+      "waitingHours": 956.7234958333333,
       "comments": 4,
       "labels": [
         "kind:task",
@@ -11436,7 +11651,7 @@
       "createdAt": "2026-11-03T04:59:34Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 960.8053927777778,
+      "waitingHours": 984.4196069444445,
       "comments": 28,
       "labels": [
         "kind:task",

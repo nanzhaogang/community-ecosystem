@@ -1,6 +1,361 @@
 {
-  "generatedAt": "2026-12-13T05:47:53.414Z",
+  "generatedAt": "2026-12-14T05:24:44.585Z",
   "items": [
+    {
+      "number": 2512,
+      "title": "test(application): keep the spec sweep assertion line-ending agnostic",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-14T04:02:02Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 1.3784958333333333,
+      "comments": 1,
+      "labels": [
+        "release:internal"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2512"
+    },
+    {
+      "number": 2509,
+      "title": "fix(desktop): surface frozen payload integrity failures on the loading page",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "closed",
+      "isDraft": false,
+      "createdAt": "2026-12-14T02:19:15Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-14T02:20:50Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2509"
+    },
+    {
+      "number": 2508,
+      "title": "fix(desktop): surface startup failures instead of hanging the loading page",
+      "author": "nanzhaogang",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-14T02:18:19Z",
+      "mergedAt": "2026-12-14T04:58:38Z",
+      "closedAt": "2026-12-14T04:58:38Z",
+      "waitingHours": null,
+      "comments": 9,
+      "labels": [
+        "bug",
+        "release:fix",
+        "bot-reviewed",
+        "priority:P1",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2508"
+    },
+    {
+      "number": 2507,
+      "title": "feat(desktop): retire the legacy web UI and migrate its coverage",
+      "author": "zhaochen39",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-14T01:47:56Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 3.6134958333333334,
+      "comments": 5,
+      "labels": [
+        "release:breaking",
+        "needs-human",
+        "bot-reviewed",
+        "area:desktop",
+        "area:web",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2507"
+    },
+    {
+      "number": 2504,
+      "title": "test(swarm): migrate the seven external ST suites and the launcher consent case to deferred-tool discovery",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-13T17:42:33Z",
+      "mergedAt": "2026-12-13T18:51:18Z",
+      "closedAt": "2026-12-13T18:51:18Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "release:internal"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2504"
+    },
+    {
+      "number": 2503,
+      "title": "test(swarm-wiki): re-pin the Wiki ST suite to the deferred tool_search contract",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-13T17:32:27Z",
+      "mergedAt": "2026-12-13T18:19:23Z",
+      "closedAt": "2026-12-13T18:19:23Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "release:internal"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2503"
+    },
+    {
+      "number": 2502,
+      "title": "test(packaging): fix the post-Hyperbot fixture layout and the skipped-task barrier",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-13T17:31:15Z",
+      "mergedAt": "2026-12-13T18:18:29Z",
+      "closedAt": "2026-12-13T18:18:29Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "release:internal"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2502"
+    },
+    {
+      "number": 2500,
+      "title": "fix(ci): make Windows D7 print its process evidence and poll every swept reference",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-13T14:34:11Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 14.8426625,
+      "comments": 1,
+      "labels": [
+        "release:fix",
+        "needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2500"
+    },
+    {
+      "number": 2497,
+      "title": "fix(desktop): align the remote hosts page with the shared panel (#2401)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-13T13:26:53Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 15.964329166666667,
+      "comments": 1,
+      "labels": [
+        "release:fix",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2497"
+    },
+    {
+      "number": 2496,
+      "title": "fix(desktop): align the export-history list with the shared panel (#2401)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-13T13:23:01Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 16.02877361111111,
+      "comments": 2,
+      "labels": [
+        "bot-reviewed",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2496"
+    },
+    {
+      "number": 2495,
+      "title": "fix(desktop): align the session-management list with the shared panel (#2401)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-13T13:21:39Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 16.05155138888889,
+      "comments": 1,
+      "labels": [
+        "release:fix",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2495"
+    },
+    {
+      "number": 2494,
+      "title": "fix(desktop): make the about page's copy actions icon buttons (#2401)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-13T13:15:26Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 16.1551625,
+      "comments": 5,
+      "labels": [
+        "feature",
+        "release:fix",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2494"
+    },
+    {
+      "number": 2493,
+      "title": "fix(desktop): align the timeouts page with the shared row panel (#2401)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-13T13:01:18Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 16.390718055555556,
+      "comments": 5,
+      "labels": [
+        "release:fix",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2493"
+    },
+    {
+      "number": 2492,
+      "title": "feat(desktop): keep a quota and its unlimited toggle in one row (#2401)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-13T12:51:17Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 16.5576625,
+      "comments": 10,
+      "labels": [
+        "release:fix",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2492"
+    },
+    {
+      "number": 2491,
+      "title": "feat(desktop): draw the usage page as one panel per group (#2401)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-13T12:39:58Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 16.74627361111111,
+      "comments": 10,
+      "labels": [
+        "feature",
+        "release:feature",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2491"
+    },
+    {
+      "number": 2490,
+      "title": "feat(desktop): draw the general settings page as one panel per group (#2401)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-13T12:37:37Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 16.785440277777777,
+      "comments": 13,
+      "labels": [
+        "feature",
+        "release:feature",
+        "bot-reviewed",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2490"
+    },
+    {
+      "number": 2489,
+      "title": "fix(desktop): draw one light panel per settings group (#2401)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-13T12:33:52Z",
+      "mergedAt": "2026-12-14T02:32:21Z",
+      "closedAt": "2026-12-14T02:32:22Z",
+      "waitingHours": null,
+      "comments": 5,
+      "labels": [
+        "release:fix",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2489"
+    },
+    {
+      "number": 2488,
+      "title": "fix(hyperbot): structure pre-dispatch rejection and recover abandoned executions (#2468)",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-13T12:18:22Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 17.10627361111111,
+      "comments": 6,
+      "labels": [
+        "feature",
+        "bot-reviewed",
+        "priority:P2",
+        "area:api"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2488"
+    },
     {
       "number": 2487,
       "title": "fix: stabilize nightly Evolve and Windows installer validation",
@@ -134,7 +489,7 @@
       "createdAt": "2026-12-12T09:37:58Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 20.16539277777778,
+      "waitingHours": 43.779606944444446,
       "comments": 9,
       "labels": [
         "release:feature",
@@ -149,16 +504,15 @@
       "title": "ci(perf): run the Linux first-chat smoke on package runs too",
       "author": "qingkwl",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-12T09:27:48Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 20.334837222222223,
+      "mergedAt": "2026-12-14T02:00:44Z",
+      "closedAt": "2026-12-14T02:00:44Z",
+      "waitingHours": null,
       "comments": 10,
       "labels": [
         "release:internal",
-        "needs-human",
         "bot-reviewed",
         "performance",
         "priority:P2",
@@ -196,7 +550,7 @@
       "createdAt": "2026-12-12T08:34:52Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 21.217059444444445,
+      "waitingHours": 44.83127361111111,
       "comments": 2,
       "labels": [
         "release:internal",
@@ -240,7 +594,7 @@
       "createdAt": "2026-12-12T07:24:11Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 22.395115,
+      "waitingHours": 46.00932916666667,
       "comments": 5,
       "labels": [
         "release:feature",
@@ -259,8 +613,8 @@
       "createdAt": "2026-12-12T06:34:56Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 23.215948333333333,
-      "comments": 4,
+      "waitingHours": 46.8301625,
+      "comments": 6,
       "labels": [
         "bug",
         "release:internal",
@@ -383,7 +737,7 @@
       "createdAt": "2026-12-11T12:36:01Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 41.19789277777778,
+      "waitingHours": 64.81210694444445,
       "comments": 2,
       "labels": [
         "release:internal",
@@ -520,7 +874,7 @@
       "createdAt": "2026-12-11T10:13:23Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 43.575115,
+      "waitingHours": 67.18932916666667,
       "comments": 0,
       "labels": [
         "release:fix",
@@ -539,7 +893,7 @@
       "createdAt": "2026-12-11T10:13:12Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 43.57817055555556,
+      "waitingHours": 67.19238472222223,
       "comments": 0,
       "labels": [
         "release:fix",
@@ -558,7 +912,7 @@
       "createdAt": "2026-12-11T10:13:05Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 43.580115,
+      "waitingHours": 67.19432916666666,
       "comments": 1,
       "labels": [
         "bug",
@@ -627,7 +981,7 @@
       "createdAt": "2026-12-11T09:31:18Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 44.27650388888889,
+      "waitingHours": 67.89071805555555,
       "comments": 2,
       "labels": [
         "release:performance",
@@ -796,7 +1150,7 @@
       "createdAt": "2026-12-11T05:19:57Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 48.465670555555555,
+      "waitingHours": 72.07988472222222,
       "comments": 4,
       "labels": [
         "release:internal",
@@ -859,8 +1213,8 @@
       "createdAt": "2026-12-11T03:40:08Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 50.129281666666664,
-      "comments": 18,
+      "waitingHours": 73.74349583333333,
+      "comments": 29,
       "labels": [
         "release:fix",
         "needs-human",
@@ -877,13 +1231,13 @@
       "title": "feat(desktop): redesign the sandbox network page and align it with the design (#2426)",
       "author": "yuanzhou75",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-11T03:12:06Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 50.59650388888889,
-      "comments": 23,
+      "mergedAt": "2026-12-14T02:27:00Z",
+      "closedAt": "2026-12-14T02:27:01Z",
+      "waitingHours": null,
+      "comments": 31,
       "labels": [
         "feature",
         "release:feature",
@@ -947,12 +1301,12 @@
       "title": "fix(desktop): wider workspace panel, taller artifact rows and a more compact document table",
       "author": "HongyeZhou",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-11T02:40:24Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 51.12483722222222,
+      "mergedAt": "2026-12-13T09:41:39Z",
+      "closedAt": "2026-12-13T09:41:39Z",
+      "waitingHours": null,
       "comments": 4,
       "labels": [
         "bug",
@@ -974,8 +1328,8 @@
       "createdAt": "2026-12-11T02:24:42Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 51.38650388888889,
-      "comments": 4,
+      "waitingHours": 75.00071805555555,
+      "comments": 5,
       "labels": [
         "bug",
         "release:fix",
@@ -1058,13 +1412,13 @@
       "title": "test(desktop): wait for the loaded Session title before GJ-02 double-clicks it",
       "author": "sciencediscovery-bot[bot]",
       "contributionType": "unknown",
-      "state": "open",
+      "state": "closed",
       "isDraft": false,
       "createdAt": "2026-12-10T22:10:40Z",
       "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 55.62039277777778,
-      "comments": 1,
+      "closedAt": "2026-12-13T14:09:22Z",
+      "waitingHours": null,
+      "comments": 2,
       "labels": [
         "release:internal",
         "area:desktop"
@@ -1203,7 +1557,7 @@
       "createdAt": "2026-12-10T12:32:18Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 65.25983722222222,
+      "waitingHours": 88.87405138888889,
       "comments": 2,
       "labels": [
         "release:fix",
@@ -1806,7 +2160,7 @@
       "createdAt": "2026-12-10T02:00:58Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 75.78205944444444,
+      "waitingHours": 99.39627361111111,
       "comments": 2,
       "labels": [
         "bug",
@@ -2138,7 +2492,7 @@
       "createdAt": "2026-12-09T13:41:41Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 88.10344833333333,
+      "waitingHours": 111.7176625,
       "comments": 2,
       "labels": [
         "release:docs",
@@ -2232,7 +2586,7 @@
       "createdAt": "2026-12-09T10:59:42Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 90.80317055555555,
+      "waitingHours": 114.41738472222222,
       "comments": 4,
       "labels": [
         "release:fix",
@@ -2273,7 +2627,7 @@
       "createdAt": "2026-12-09T10:01:05Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 91.780115,
+      "waitingHours": 115.39432916666667,
       "comments": 2,
       "labels": [
         "release:feature",
@@ -2353,7 +2707,7 @@
       "createdAt": "2026-12-09T08:49:50Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 92.967615,
+      "waitingHours": 116.58182916666667,
       "comments": 9,
       "labels": [
         "release:internal",
@@ -2496,7 +2850,7 @@
       "createdAt": "2026-12-09T03:41:52Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 98.10039277777778,
+      "waitingHours": 121.71460694444444,
       "comments": 0,
       "labels": [
         "release:fix",
@@ -3439,7 +3793,7 @@
       "createdAt": "2026-12-08T09:28:47Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 116.31844833333334,
+      "waitingHours": 139.9326625,
       "comments": 3,
       "labels": [
         "feature",
@@ -3594,7 +3948,7 @@
       "createdAt": "2026-12-08T08:31:02Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 117.28094833333333,
+      "waitingHours": 140.8951625,
       "comments": 7,
       "labels": [
         "release:fix",
@@ -3684,7 +4038,7 @@
       "createdAt": "2026-12-08T07:51:23Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 117.94178166666667,
+      "waitingHours": 141.55599583333333,
       "comments": 4,
       "labels": [
         "release:fix",
@@ -3838,8 +4192,8 @@
       "createdAt": "2026-12-08T06:24:25Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 119.39122611111111,
-      "comments": 2,
+      "waitingHours": 143.00544027777778,
+      "comments": 3,
       "labels": [
         "release:fix",
         "needs-human",
@@ -3904,8 +4258,8 @@
       "createdAt": "2026-12-08T06:02:46Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 119.75205944444444,
-      "comments": 3,
+      "waitingHours": 143.3662736111111,
+      "comments": 4,
       "labels": [
         "release:fix",
         "UI",
@@ -3992,7 +4346,7 @@
       "createdAt": "2026-12-08T05:33:16Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 120.24372611111112,
+      "waitingHours": 143.85794027777777,
       "comments": 4,
       "labels": [
         "release:feature",
@@ -4011,7 +4365,7 @@
       "createdAt": "2026-12-08T05:28:59Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 120.315115,
+      "waitingHours": 143.92932916666666,
       "comments": 7,
       "labels": [
         "release:fix",
@@ -4225,7 +4579,7 @@
       "createdAt": "2026-12-08T01:36:19Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 124.19289277777777,
+      "waitingHours": 147.80710694444446,
       "comments": 32,
       "labels": [
         "feature",
@@ -4689,7 +5043,7 @@
       "createdAt": "2026-12-07T11:40:48Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 138.11817055555557,
+      "waitingHours": 161.73238472222224,
       "comments": 0,
       "labels": [
         "release:feature",
@@ -4856,12 +5210,12 @@
       "title": "feat: make Hyperbot the default agent backend",
       "author": "Birfy",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-07T09:21:19Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 140.4428927777778,
+      "mergedAt": "2026-12-13T14:04:15Z",
+      "closedAt": "2026-12-13T14:04:15Z",
+      "waitingHours": null,
       "comments": 40,
       "labels": [
         "feature",
@@ -4955,7 +5309,7 @@
       "createdAt": "2026-12-07T05:05:13Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 144.7112261111111,
+      "waitingHours": 168.32544027777777,
       "comments": 0,
       "labels": [
         "release:feature",
@@ -4974,7 +5328,7 @@
       "createdAt": "2026-12-07T05:05:10Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 144.71205944444444,
+      "waitingHours": 168.3262736111111,
       "comments": 1,
       "labels": [
         "feature",
@@ -4995,7 +5349,7 @@
       "createdAt": "2026-12-07T05:05:07Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 144.71289277777777,
+      "waitingHours": 168.32710694444444,
       "comments": 1,
       "labels": [
         "feature",
@@ -5016,7 +5370,7 @@
       "createdAt": "2026-12-07T05:04:30Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 144.72317055555555,
+      "waitingHours": 168.33738472222223,
       "comments": 1,
       "labels": [
         "release:internal",
@@ -5035,7 +5389,7 @@
       "createdAt": "2026-12-07T05:04:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 144.7240038888889,
+      "waitingHours": 168.33821805555556,
       "comments": 3,
       "labels": [
         "feature",
@@ -5122,7 +5476,7 @@
       "createdAt": "2026-12-06T11:57:32Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 161.83928166666666,
+      "waitingHours": 185.45349583333333,
       "comments": 16,
       "labels": [
         "release:fix",
@@ -5881,7 +6235,7 @@
       "createdAt": "2026-12-04T01:58:11Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 219.82844833333334,
+      "waitingHours": 243.4426625,
       "comments": 5,
       "labels": [
         "release:internal",
@@ -6224,7 +6578,7 @@
       "createdAt": "2026-12-03T06:34:37Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 239.22122611111112,
+      "waitingHours": 262.83544027777776,
       "comments": 1,
       "labels": [
         "release:performance",
@@ -6457,7 +6811,7 @@
       "createdAt": "2026-12-02T15:59:52Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 253.80039277777777,
+      "waitingHours": 277.4146069444445,
       "comments": 3,
       "labels": [
         "release:fix",
@@ -6477,7 +6831,7 @@
       "createdAt": "2026-12-02T15:59:48Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 253.8015038888889,
+      "waitingHours": 277.41571805555554,
       "comments": 3,
       "labels": [
         "release:fix",
@@ -6497,7 +6851,7 @@
       "createdAt": "2026-12-02T15:28:32Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 254.322615,
+      "waitingHours": 277.93682916666666,
       "comments": 4,
       "labels": [
         "release:fix",
@@ -6612,7 +6966,7 @@
       "createdAt": "2026-12-02T15:16:34Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 254.52205944444444,
+      "waitingHours": 278.1362736111111,
       "comments": 4,
       "labels": [
         "release:fix",
@@ -6764,7 +7118,7 @@
       "createdAt": "2026-12-02T09:53:19Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 259.9095594444444,
+      "waitingHours": 283.5237736111111,
       "comments": 14,
       "labels": [
         "release:feature",
@@ -6785,7 +7139,7 @@
       "createdAt": "2026-12-02T08:09:14Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 261.64428166666664,
+      "waitingHours": 285.2584958333333,
       "comments": 25,
       "labels": [
         "feature",
@@ -7245,7 +7599,7 @@
       "createdAt": "2026-12-01T15:57:41Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 277.83678166666664,
+      "waitingHours": 301.4509958333333,
       "comments": 0,
       "labels": [
         "release:internal"
@@ -7674,8 +8028,8 @@
       "createdAt": "2026-12-01T07:23:01Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 286.4145594444444,
-      "comments": 21,
+      "waitingHours": 310.0287736111111,
+      "comments": 22,
       "labels": [
         "bug",
         "release:fix",
@@ -10144,7 +10498,7 @@
       "createdAt": "2026-11-26T10:25:38Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 403.37094833333333,
+      "waitingHours": 426.9851625,
       "comments": 3,
       "labels": [
         "release:fix",
@@ -12433,7 +12787,7 @@
       "createdAt": "2026-11-18T21:03:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 584.7406705555555,
+      "waitingHours": 608.3548847222222,
       "comments": 5,
       "labels": [
         "bug",
@@ -13619,7 +13973,7 @@
       "createdAt": "2026-11-12T07:37:43Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 742.1695594444444,
+      "waitingHours": 765.7837736111111,
       "comments": 5,
       "labels": [
         "release:internal",
@@ -14820,7 +15174,7 @@
       "createdAt": "2026-11-09T12:59:12Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 808.8115038888889,
+      "waitingHours": 832.4257180555555,
       "comments": 4,
       "labels": [
         "release:fix",
@@ -15529,7 +15883,7 @@
       "createdAt": "2026-11-06T13:27:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 880.3406705555556,
+      "waitingHours": 903.9548847222222,
       "comments": 1,
       "labels": [
         "feature",
@@ -16684,7 +17038,7 @@
       "createdAt": "2026-11-04T02:33:34Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 939.2387261111111,
+      "waitingHours": 962.8529402777777,
       "comments": 15,
       "labels": [
         "feature",
@@ -17913,7 +18267,7 @@
       "createdAt": "2026-11-02T08:53:22Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 980.9087261111112,
+      "waitingHours": 1004.5229402777778,
       "comments": 4,
       "labels": [
         "feature",
@@ -18199,7 +18553,7 @@
       "createdAt": "2026-10-29T23:30:24Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1062.2915038888889,
+      "waitingHours": 1085.9057180555556,
       "comments": 1,
       "labels": [
         "release:feature",
@@ -18392,7 +18746,7 @@
       "createdAt": "2026-10-29T05:05:11Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1080.7117816666666,
+      "waitingHours": 1104.3259958333333,
       "comments": 10,
       "labels": [
         "release:fix"
@@ -19530,7 +19884,7 @@
       "createdAt": "2026-10-25T13:23:00Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1168.4148372222223,
+      "waitingHours": 1192.029051388889,
       "comments": 5,
       "labels": [
         "release:feature",
@@ -20021,7 +20375,7 @@
       "createdAt": "2026-10-23T11:45:19Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1218.0428927777778,
+      "waitingHours": 1241.6571069444444,
       "comments": 1,
       "labels": [
         "release:feature",
@@ -20356,7 +20710,7 @@
       "createdAt": "2026-10-22T05:33:40Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1248.2370594444444,
+      "waitingHours": 1271.851273611111,
       "comments": 7,
       "labels": [
         "release:internal",
@@ -20613,7 +20967,7 @@
       "createdAt": "2026-10-20T08:03:22Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1293.7420594444445,
+      "waitingHours": 1317.3562736111112,
       "comments": 0,
       "labels": [
         "release:feature",
@@ -20976,7 +21330,7 @@
       "createdAt": "2026-10-18T12:14:25Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1337.5578927777779,
+      "waitingHours": 1361.1721069444445,
       "comments": 0,
       "labels": [
         "release:internal"
@@ -21242,7 +21596,7 @@
       "createdAt": "2026-10-17T11:28:22Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1362.3253927777778,
+      "waitingHours": 1385.9396069444444,
       "comments": 0,
       "labels": [
         "release:fix",
@@ -21793,7 +22147,7 @@
       "createdAt": "2026-10-15T08:37:16Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1413.1770594444445,
+      "waitingHours": 1436.7912736111111,
       "comments": 6,
       "labels": [
         "release:feature",
@@ -21813,7 +22167,7 @@
       "createdAt": "2026-10-15T06:39:38Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1415.137615,
+      "waitingHours": 1438.7518291666668,
       "comments": 22,
       "labels": [
         "release:feature",
@@ -21850,7 +22204,7 @@
       "createdAt": "2026-10-14T14:58:01Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1430.8312261111112,
+      "waitingHours": 1454.4454402777778,
       "comments": 7,
       "labels": [
         "bug",
@@ -21993,7 +22347,7 @@
       "createdAt": "2026-10-13T10:31:49Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1459.267892777778,
+      "waitingHours": 1482.8821069444443,
       "comments": 3,
       "labels": [
         "release:fix",
@@ -22275,7 +22629,7 @@
       "createdAt": "2026-10-11T07:31:55Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1510.266226111111,
+      "waitingHours": 1533.8804402777778,
       "comments": 6,
       "labels": [
         "release:internal",
@@ -22956,7 +23310,7 @@
       "createdAt": "2026-09-25T13:04:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1888.724003888889,
+      "waitingHours": 1912.3382180555554,
       "comments": 6,
       "labels": [
         "release:feature"
@@ -23340,7 +23694,7 @@
       "createdAt": "2026-09-23T14:49:55Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1934.9662261111112,
+      "waitingHours": 1958.5804402777778,
       "comments": 0,
       "labels": [
         "release:internal",
