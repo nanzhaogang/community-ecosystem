@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-16T07:15:58.690Z",
+  "generatedAt": "2026-12-16T22:28:10.484Z",
   "items": [
+    {
+      "number": 283,
+      "title": "[Refactor] Centralize batch selection in LoopBatchBuilder and skip unsupported scheduling policies",
+      "author": "bjf-frz",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-16T08:21:37Z",
+      "closedAt": null,
+      "waitingHours": 14.109301111111112,
+      "comments": 0,
+      "labels": [],
+      "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/283"
+    },
     {
       "number": 281,
       "title": "[Refactor] Move model-specific LoopLayout mappings out of the shared core",
@@ -10,7 +24,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T11:20:40Z",
       "closedAt": null,
-      "waitingHours": 19.921858333333333,
+      "waitingHours": 35.12513444444444,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/281"
@@ -24,7 +38,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T07:00:25Z",
       "closedAt": null,
-      "waitingHours": 24.259358333333335,
+      "waitingHours": 39.46263444444445,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/280"
@@ -38,7 +52,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T14:15:38Z",
       "closedAt": null,
-      "waitingHours": 137.00574722222223,
+      "waitingHours": 152.20902333333333,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/269"
@@ -52,7 +66,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-06T16:29:50Z",
       "closedAt": null,
-      "waitingHours": 230.76908055555555,
+      "waitingHours": 245.97235666666666,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/250"
@@ -66,7 +80,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T08:43:13Z",
       "closedAt": null,
-      "waitingHours": 286.546025,
+      "waitingHours": 301.7493011111111,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/240"
@@ -80,7 +94,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T03:47:58Z",
       "closedAt": null,
-      "waitingHours": 291.46685833333333,
+      "waitingHours": 306.67013444444444,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/239"
@@ -94,7 +108,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T03:13:46Z",
       "closedAt": null,
-      "waitingHours": 292.0368583333333,
+      "waitingHours": 307.24013444444444,
       "comments": 30,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/238"
@@ -108,7 +122,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T01:46:10Z",
       "closedAt": null,
-      "waitingHours": 293.4968583333333,
+      "waitingHours": 308.7001344444445,
       "comments": 29,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/236"
@@ -122,7 +136,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T05:26:10Z",
       "closedAt": null,
-      "waitingHours": 313.8301916666667,
+      "waitingHours": 329.0334677777778,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/232"
@@ -136,7 +150,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-29T10:12:07Z",
       "closedAt": null,
-      "waitingHours": 405.06435833333336,
+      "waitingHours": 420.26763444444447,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/220"
@@ -150,7 +164,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-25T09:56:31Z",
       "closedAt": null,
-      "waitingHours": 501.32435833333335,
+      "waitingHours": 516.5276344444444,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/218"
@@ -284,7 +298,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T12:31:24Z",
       "closedAt": null,
-      "waitingHours": 1194.7429694444445,
+      "waitingHours": 1209.9462455555556,
       "comments": 33,
       "labels": [
         "RFC"
@@ -330,7 +344,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-09T09:18:13Z",
       "closedAt": null,
-      "waitingHours": 1629.9626916666666,
+      "waitingHours": 1645.1659677777777,
       "comments": 7,
       "labels": [
         "RFC"
@@ -346,7 +360,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-05T01:18:29Z",
       "closedAt": null,
-      "waitingHours": 1733.9582472222223,
+      "waitingHours": 1749.1615233333334,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/98"
@@ -408,7 +422,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-29T03:35:21Z",
       "closedAt": null,
-      "waitingHours": 1875.6771361111112,
+      "waitingHours": 1890.8804122222223,
       "comments": 21,
       "labels": [
         "RFC"
