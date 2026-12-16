@@ -1,6 +1,110 @@
 {
-  "generatedAt": "2026-12-15T11:47:54.465Z",
+  "generatedAt": "2026-12-16T07:15:58.690Z",
   "items": [
+    {
+      "number": 1491,
+      "title": "[RFC] Agent 驱动的多级筛选、两级低成本精度门禁",
+      "author": "lirx-pd",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-16T03:51:20Z",
+      "closedAt": null,
+      "waitingHours": 3.410747222222222,
+      "comments": 17,
+      "labels": [
+        "kind:rfc",
+        "status:proposed"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1491"
+    },
+    {
+      "number": 1487,
+      "title": "[RFC] RSI-native inference: what should move upstream from Box to vLLM, vLLM-Ascend and vLLM-Omni?",
+      "author": "Dong1017",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-16T02:34:04Z",
+      "closedAt": null,
+      "waitingHours": 4.698525,
+      "comments": 3,
+      "labels": [
+        "kind:rfc"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1487"
+    },
+    {
+      "number": 1486,
+      "title": "acceptance: MiniMax-H3 CUDA engineering task and paired iteration benchmarks",
+      "author": "david6666666",
+      "contributionType": "internal",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-16T02:28:23Z",
+      "closedAt": null,
+      "waitingHours": 4.793247222222222,
+      "comments": 8,
+      "labels": [
+        "kind:acceptance",
+        "area:harness",
+        "area:benchmark"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1486"
+    },
+    {
+      "number": 1483,
+      "title": "task: add a direct Codex control arm for Qwen-Image A2 optimization",
+      "author": "yenuo26",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-15T15:46:27Z",
+      "closedAt": null,
+      "waitingHours": 15.492136111111112,
+      "comments": 12,
+      "labels": [
+        "kind:task",
+        "status:proposed",
+        "area:benchmark"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1483"
+    },
+    {
+      "number": 1481,
+      "title": "task(benchmark): add Qwen4-35B-A3B 128K cold-prefill TTFT benchmark task (qwen4-35b-ttft-npu)",
+      "author": "jiangkuaixue123",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-15T14:15:20Z",
+      "closedAt": null,
+      "waitingHours": 17.01074722222222,
+      "comments": 11,
+      "labels": [
+        "kind:task",
+        "status:accepted",
+        "area:benchmark"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1481"
+    },
+    {
+      "number": 1480,
+      "title": "task: benchmark plain Codex and Codex with InferRSI on Qwen-Image 2.1 Turbo HTTP generation",
+      "author": "Bounty-hunter",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-15T13:37:26Z",
+      "closedAt": null,
+      "waitingHours": 17.64241388888889,
+      "comments": 7,
+      "labels": [
+        "kind:task",
+        "area:benchmark"
+      ],
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1480"
+    },
     {
       "number": 1475,
       "title": "rfc(profiler): report missing ranks against an explicit capture set",
@@ -10,7 +114,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T09:47:06Z",
       "closedAt": null,
-      "waitingHours": 2.0134625,
+      "waitingHours": 21.481302777777778,
       "comments": 6,
       "labels": [
         "kind:rfc",
@@ -27,7 +131,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T08:36:17Z",
       "closedAt": null,
-      "waitingHours": 3.1937402777777777,
+      "waitingHours": 22.661580555555556,
       "comments": 8,
       "labels": [
         "kind:rfc"
@@ -43,8 +147,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T08:35:32Z",
       "closedAt": null,
-      "waitingHours": 3.206240277777778,
-      "comments": 7,
+      "waitingHours": 22.674080555555555,
+      "comments": 9,
       "labels": [
         "kind:rfc",
         "area:harness",
@@ -62,8 +166,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T08:25:47Z",
       "closedAt": null,
-      "waitingHours": 3.368740277777778,
-      "comments": 15,
+      "waitingHours": 22.836580555555557,
+      "comments": 20,
       "labels": [
         "kind:task",
         "area:apps"
@@ -79,7 +183,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T07:37:28Z",
       "closedAt": null,
-      "waitingHours": 4.174018055555556,
+      "waitingHours": 23.64185833333333,
       "comments": 9,
       "labels": [
         "kind:task",
@@ -98,8 +202,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T07:37:06Z",
       "closedAt": null,
-      "waitingHours": 4.180129166666666,
-      "comments": 3,
+      "waitingHours": 23.647969444444445,
+      "comments": 4,
       "labels": [
         "kind:task",
         "status:accepted",
@@ -116,7 +220,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T06:48:16Z",
       "closedAt": null,
-      "waitingHours": 4.994018055555555,
+      "waitingHours": 24.461858333333332,
       "comments": 11,
       "labels": [
         "kind:bug",
@@ -133,7 +237,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T05:15:44Z",
       "closedAt": null,
-      "waitingHours": 6.536240277777778,
+      "waitingHours": 26.004080555555557,
       "comments": 8,
       "labels": [
         "kind:task",
@@ -170,11 +274,11 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T02:31:26Z",
       "closedAt": null,
-      "waitingHours": 9.27457361111111,
-      "comments": 8,
+      "waitingHours": 28.74241388888889,
+      "comments": 11,
       "labels": [
         "kind:rfc",
-        "status:proposed"
+        "status:accepted"
       ],
       "url": "https://github.com/InferMatrixLab/InferRSI/issues/1459"
     },
@@ -187,8 +291,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-14T13:09:10Z",
       "closedAt": null,
-      "waitingHours": 22.64568472222222,
-      "comments": 8,
+      "waitingHours": 42.113525,
+      "comments": 12,
       "labels": [
         "kind:tracking",
         "status:proposed"
@@ -204,8 +308,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-14T13:07:19Z",
       "closedAt": null,
-      "waitingHours": 22.676518055555555,
-      "comments": 7,
+      "waitingHours": 42.14435833333334,
+      "comments": 8,
       "labels": [
         "kind:rfc",
         "status:proposed"
@@ -221,7 +325,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-14T12:43:09Z",
       "closedAt": null,
-      "waitingHours": 23.079295833333333,
+      "waitingHours": 42.54713611111111,
       "comments": 11,
       "labels": [
         "kind:task"
@@ -255,7 +359,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-14T07:24:34Z",
       "closedAt": null,
-      "waitingHours": 28.389018055555557,
+      "waitingHours": 47.856858333333335,
       "comments": 17,
       "labels": [
         "kind:task",
@@ -272,7 +376,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-14T06:50:48Z",
       "closedAt": null,
-      "waitingHours": 28.951795833333332,
+      "waitingHours": 48.41963611111111,
       "comments": 6,
       "labels": [
         "kind:rfc",
@@ -289,7 +393,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-14T04:03:05Z",
       "closedAt": null,
-      "waitingHours": 31.747073611111112,
+      "waitingHours": 51.21491388888889,
       "comments": 6,
       "labels": [
         "kind:task",
@@ -357,7 +461,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-13T06:22:08Z",
       "closedAt": null,
-      "waitingHours": 53.42957361111111,
+      "waitingHours": 72.89741388888889,
       "comments": 8,
       "labels": [
         "kind:task",
@@ -428,7 +532,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-12T15:27:21Z",
       "closedAt": null,
-      "waitingHours": 68.34262916666667,
+      "waitingHours": 87.81046944444445,
       "comments": 6,
       "labels": [
         "kind:task",
@@ -444,11 +548,11 @@
       "title": "rfc(harness,box): 支持高频热补丁轮次下 Agent 思考编码与常驻 Box 测评流水重叠",
       "author": "jiangkuaixue123",
       "contributionType": "external",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-12-12T14:07:08Z",
-      "closedAt": null,
-      "waitingHours": 69.67957361111111,
+      "closedAt": "2026-12-16T06:49:24Z",
+      "waitingHours": null,
       "comments": 18,
       "labels": [
         "kind:rfc",
@@ -488,8 +592,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-12T10:04:41Z",
       "closedAt": null,
-      "waitingHours": 73.72040694444445,
-      "comments": 6,
+      "waitingHours": 93.18824722222222,
+      "comments": 8,
       "labels": [
         "kind:task",
         "area:harness",
@@ -640,7 +744,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T17:41:47Z",
       "closedAt": null,
-      "waitingHours": 90.10207361111111,
+      "waitingHours": 109.56991388888889,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/issues/1384"
@@ -668,7 +772,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T09:57:20Z",
       "closedAt": null,
-      "waitingHours": 97.84290694444445,
+      "waitingHours": 117.31074722222222,
       "comments": 6,
       "labels": [
         "kind:tracking",
@@ -705,7 +809,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T00:36:29Z",
       "closedAt": null,
-      "waitingHours": 107.19040694444445,
+      "waitingHours": 126.65824722222223,
       "comments": 4,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/issues/1370"
@@ -719,7 +823,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-11T00:36:21Z",
       "closedAt": null,
-      "waitingHours": 107.19262916666666,
+      "waitingHours": 126.66046944444444,
       "comments": 4,
       "labels": [
         "area:harness"
@@ -753,7 +857,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T14:56:37Z",
       "closedAt": null,
-      "waitingHours": 116.85485138888889,
+      "waitingHours": 136.32269166666666,
       "comments": 4,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/issues/1362"
@@ -767,7 +871,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T14:56:35Z",
       "closedAt": null,
-      "waitingHours": 116.85540694444444,
+      "waitingHours": 136.32324722222222,
       "comments": 5,
       "labels": [
         "area:knowledge"
@@ -783,7 +887,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T14:56:25Z",
       "closedAt": null,
-      "waitingHours": 116.85818472222222,
+      "waitingHours": 136.326025,
       "comments": 4,
       "labels": [
         "area:harness"
@@ -819,7 +923,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T12:43:03Z",
       "closedAt": null,
-      "waitingHours": 119.0809625,
+      "waitingHours": 138.54880277777778,
       "comments": 3,
       "labels": [
         "kind:tracking",
@@ -838,7 +942,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T12:40:23Z",
       "closedAt": null,
-      "waitingHours": 119.12540694444445,
+      "waitingHours": 138.59324722222223,
       "comments": 3,
       "labels": [
         "kind:docs",
@@ -856,7 +960,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T12:40:22Z",
       "closedAt": null,
-      "waitingHours": 119.12568472222222,
+      "waitingHours": 138.593525,
       "comments": 3,
       "labels": [
         "kind:task",
@@ -875,7 +979,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T12:40:21Z",
       "closedAt": null,
-      "waitingHours": 119.1259625,
+      "waitingHours": 138.59380277777777,
       "comments": 3,
       "labels": [
         "kind:task",
@@ -894,7 +998,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T12:39:58Z",
       "closedAt": null,
-      "waitingHours": 119.13235138888889,
+      "waitingHours": 138.60019166666666,
       "comments": 3,
       "labels": [
         "kind:rfc",
@@ -950,7 +1054,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T08:53:56Z",
       "closedAt": null,
-      "waitingHours": 122.89957361111111,
+      "waitingHours": 142.36741388888888,
       "comments": 6,
       "labels": [
         "kind:task",
@@ -967,7 +1071,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T08:44:08Z",
       "closedAt": null,
-      "waitingHours": 123.06290694444445,
+      "waitingHours": 142.53074722222223,
       "comments": 10,
       "labels": [
         "kind:rfc"
@@ -1000,7 +1104,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T03:53:28Z",
       "closedAt": null,
-      "waitingHours": 127.90735138888888,
+      "waitingHours": 147.37519166666667,
       "comments": 5,
       "labels": [
         "kind:rfc",
@@ -1017,7 +1121,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T03:53:25Z",
       "closedAt": null,
-      "waitingHours": 127.90818472222222,
+      "waitingHours": 147.376025,
       "comments": 7,
       "labels": [
         "kind:rfc"
@@ -1033,7 +1137,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T03:53:23Z",
       "closedAt": null,
-      "waitingHours": 127.90874027777778,
+      "waitingHours": 147.37658055555556,
       "comments": 8,
       "labels": [
         "kind:bug",
@@ -1050,7 +1154,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T03:53:20Z",
       "closedAt": null,
-      "waitingHours": 127.90957361111111,
+      "waitingHours": 147.3774138888889,
       "comments": 6,
       "labels": [
         "kind:bug",
@@ -1067,7 +1171,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T03:53:17Z",
       "closedAt": null,
-      "waitingHours": 127.91040694444445,
+      "waitingHours": 147.37824722222223,
       "comments": 6,
       "labels": [
         "kind:bug",
@@ -1084,7 +1188,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T03:53:15Z",
       "closedAt": null,
-      "waitingHours": 127.9109625,
+      "waitingHours": 147.37880277777776,
       "comments": 6,
       "labels": [
         "kind:bug",
@@ -1169,7 +1273,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T03:37:13Z",
       "closedAt": null,
-      "waitingHours": 128.17818472222223,
+      "waitingHours": 147.646025,
       "comments": 5,
       "labels": [
         "kind:bug"
@@ -1249,7 +1353,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T16:32:13Z",
       "closedAt": null,
-      "waitingHours": 139.26151805555557,
+      "waitingHours": 158.72935833333332,
       "comments": 4,
       "labels": [
         "kind:bug",
@@ -1266,7 +1370,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T16:32:10Z",
       "closedAt": null,
-      "waitingHours": 139.2623513888889,
+      "waitingHours": 158.73019166666666,
       "comments": 9,
       "labels": [
         "kind:bug",
@@ -1283,7 +1387,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T16:32:08Z",
       "closedAt": null,
-      "waitingHours": 139.26290694444444,
+      "waitingHours": 158.73074722222222,
       "comments": 5,
       "labels": [
         "kind:bug",
@@ -1300,7 +1404,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T16:32:06Z",
       "closedAt": null,
-      "waitingHours": 139.2634625,
+      "waitingHours": 158.73130277777778,
       "comments": 4,
       "labels": [
         "kind:bug"
@@ -1316,7 +1420,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T16:32:03Z",
       "closedAt": null,
-      "waitingHours": 139.26429583333334,
+      "waitingHours": 158.73213611111112,
       "comments": 4,
       "labels": [
         "kind:bug",
@@ -1333,7 +1437,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T16:32:01Z",
       "closedAt": null,
-      "waitingHours": 139.2648513888889,
+      "waitingHours": 158.73269166666665,
       "comments": 4,
       "labels": [
         "kind:bug",
@@ -1366,7 +1470,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T14:54:32Z",
       "closedAt": null,
-      "waitingHours": 140.8895736111111,
+      "waitingHours": 160.35741388888889,
       "comments": 5,
       "labels": [
         "kind:bug",
@@ -1383,7 +1487,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T14:54:30Z",
       "closedAt": null,
-      "waitingHours": 140.89012916666667,
+      "waitingHours": 160.35796944444445,
       "comments": 4,
       "labels": [
         "kind:bug",
@@ -1400,7 +1504,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T14:54:27Z",
       "closedAt": null,
-      "waitingHours": 140.8909625,
+      "waitingHours": 160.35880277777778,
       "comments": 4,
       "labels": [
         "kind:bug"
@@ -1416,7 +1520,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T14:54:25Z",
       "closedAt": null,
-      "waitingHours": 140.89151805555557,
+      "waitingHours": 160.35935833333335,
       "comments": 4,
       "labels": [
         "kind:bug",
@@ -1465,7 +1569,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T08:58:27Z",
       "closedAt": null,
-      "waitingHours": 146.82429583333334,
+      "waitingHours": 166.29213611111112,
       "comments": 4,
       "labels": [
         "kind:rfc",
@@ -1482,7 +1586,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T08:44:20Z",
       "closedAt": null,
-      "waitingHours": 147.05957361111112,
+      "waitingHours": 166.5274138888889,
       "comments": 11,
       "labels": [
         "kind:rfc",
@@ -1499,8 +1603,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T07:51:46Z",
       "closedAt": null,
-      "waitingHours": 147.93568472222222,
-      "comments": 179,
+      "waitingHours": 167.403525,
+      "comments": 184,
       "labels": [
         "kind:rfc",
         "area:process",
@@ -1517,7 +1621,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T05:12:51Z",
       "closedAt": null,
-      "waitingHours": 150.58429583333333,
+      "waitingHours": 170.0521361111111,
       "comments": 20,
       "labels": [
         "kind:task",
@@ -1592,7 +1696,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T02:27:26Z",
       "closedAt": null,
-      "waitingHours": 153.34124027777779,
+      "waitingHours": 172.80908055555557,
       "comments": 5,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/issues/1237"
@@ -1606,7 +1710,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-09T02:08:06Z",
       "closedAt": null,
-      "waitingHours": 153.6634625,
+      "waitingHours": 173.1313027777778,
       "comments": 5,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/issues/1233"
@@ -1791,7 +1895,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T12:18:28Z",
       "closedAt": null,
-      "waitingHours": 167.49068472222223,
+      "waitingHours": 186.958525,
       "comments": 11,
       "labels": [
         "kind:rfc"
@@ -1807,7 +1911,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T12:18:24Z",
       "closedAt": null,
-      "waitingHours": 167.49179583333333,
+      "waitingHours": 186.9596361111111,
       "comments": 15,
       "labels": [
         "kind:rfc",
@@ -1878,7 +1982,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T09:08:17Z",
       "closedAt": null,
-      "waitingHours": 170.66040694444445,
+      "waitingHours": 190.12824722222223,
       "comments": 8,
       "labels": [
         "kind:bug",
@@ -1984,7 +2088,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T07:46:39Z",
       "closedAt": null,
-      "waitingHours": 172.0209625,
+      "waitingHours": 191.48880277777778,
       "comments": 18,
       "labels": [
         "kind:rfc"
@@ -2019,7 +2123,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T07:41:31Z",
       "closedAt": null,
-      "waitingHours": 172.10651805555557,
+      "waitingHours": 191.57435833333332,
       "comments": 18,
       "labels": [
         "kind:rfc",
@@ -2038,7 +2142,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T07:38:07Z",
       "closedAt": null,
-      "waitingHours": 172.1631847222222,
+      "waitingHours": 191.631025,
       "comments": 3,
       "labels": [
         "area:harness",
@@ -2055,7 +2159,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T07:38:00Z",
       "closedAt": null,
-      "waitingHours": 172.16512916666667,
+      "waitingHours": 191.63296944444446,
       "comments": 3,
       "labels": [
         "area:harness",
@@ -2072,7 +2176,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T07:37:53Z",
       "closedAt": null,
-      "waitingHours": 172.1670736111111,
+      "waitingHours": 191.6349138888889,
       "comments": 3,
       "labels": [
         "area:harness",
@@ -2089,8 +2193,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T07:37:47Z",
       "closedAt": null,
-      "waitingHours": 172.16874027777777,
-      "comments": 27,
+      "waitingHours": 191.63658055555555,
+      "comments": 29,
       "labels": [
         "area:harness",
         "status:proposed"
@@ -2140,7 +2244,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T01:23:04Z",
       "closedAt": null,
-      "waitingHours": 178.41401805555554,
+      "waitingHours": 197.88185833333333,
       "comments": 3,
       "labels": [
         "kind:task",
@@ -2157,7 +2261,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-08T01:22:57Z",
       "closedAt": null,
-      "waitingHours": 178.4159625,
+      "waitingHours": 197.8838027777778,
       "comments": 12,
       "labels": [
         "kind:task"
@@ -2231,7 +2335,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T12:40:48Z",
       "closedAt": null,
-      "waitingHours": 191.1184625,
+      "waitingHours": 210.58630277777777,
       "comments": 12,
       "labels": [
         "kind:tracking",
@@ -2284,7 +2388,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T11:50:36Z",
       "closedAt": null,
-      "waitingHours": 191.95512916666667,
+      "waitingHours": 211.42296944444445,
       "comments": 6,
       "labels": [
         "kind:bug",
@@ -2407,7 +2511,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T07:50:42Z",
       "closedAt": null,
-      "waitingHours": 195.9534625,
+      "waitingHours": 215.42130277777778,
       "comments": 7,
       "labels": [
         "kind:bug",
@@ -2425,7 +2529,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T07:50:15Z",
       "closedAt": null,
-      "waitingHours": 195.9609625,
+      "waitingHours": 215.42880277777778,
       "comments": 8,
       "labels": [
         "kind:bug",
@@ -2573,7 +2677,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T02:23:27Z",
       "closedAt": null,
-      "waitingHours": 201.40762916666668,
+      "waitingHours": 220.87546944444443,
       "comments": 19,
       "labels": [
         "area:harness",
@@ -2590,7 +2694,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-07T01:46:40Z",
       "closedAt": null,
-      "waitingHours": 202.02068472222223,
+      "waitingHours": 221.488525,
       "comments": 10,
       "labels": [
         "kind:bug",
@@ -2607,8 +2711,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-06T15:38:22Z",
       "closedAt": null,
-      "waitingHours": 212.15901805555555,
-      "comments": 19,
+      "waitingHours": 231.62685833333333,
+      "comments": 24,
       "labels": [
         "kind:task",
         "area:harness",
@@ -2663,7 +2767,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-06T14:12:09Z",
       "closedAt": null,
-      "waitingHours": 213.5959625,
+      "waitingHours": 233.06380277777777,
       "comments": 5,
       "labels": [
         "kind:task",
@@ -2681,7 +2785,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-06T11:14:12Z",
       "closedAt": null,
-      "waitingHours": 216.56179583333332,
+      "waitingHours": 236.0296361111111,
       "comments": 9,
       "labels": [
         "kind:task",
@@ -2788,7 +2892,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T17:51:22Z",
       "closedAt": null,
-      "waitingHours": 257.9423513888889,
+      "waitingHours": 277.41019166666666,
       "comments": 11,
       "labels": [
         "kind:acceptance",
@@ -2860,8 +2964,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T09:34:14Z",
       "closedAt": null,
-      "waitingHours": 266.22790694444444,
-      "comments": 16,
+      "waitingHours": 285.6957472222222,
+      "comments": 18,
       "labels": [
         "kind:task",
         "status:accepted"
@@ -2982,7 +3086,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T08:15:36Z",
       "closedAt": null,
-      "waitingHours": 267.5384625,
+      "waitingHours": 287.00630277777776,
       "comments": 12,
       "labels": [
         "kind:task",
@@ -3017,7 +3121,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T08:08:41Z",
       "closedAt": null,
-      "waitingHours": 267.6537402777778,
+      "waitingHours": 287.12158055555557,
       "comments": 25,
       "labels": [
         "kind:rfc",
@@ -3035,7 +3139,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T08:08:20Z",
       "closedAt": null,
-      "waitingHours": 267.6595736111111,
+      "waitingHours": 287.1274138888889,
       "comments": 15,
       "labels": [
         "kind:rfc",
@@ -3053,7 +3157,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T08:08:03Z",
       "closedAt": null,
-      "waitingHours": 267.6642958333333,
+      "waitingHours": 287.1321361111111,
       "comments": 18,
       "labels": [
         "kind:rfc",
@@ -3090,7 +3194,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T07:25:05Z",
       "closedAt": null,
-      "waitingHours": 268.3804069444444,
+      "waitingHours": 287.8482472222222,
       "comments": 5,
       "labels": [
         "kind:bug",
@@ -3127,7 +3231,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T05:05:26Z",
       "closedAt": null,
-      "waitingHours": 270.70790694444446,
+      "waitingHours": 290.17574722222224,
       "comments": 14,
       "labels": [
         "kind:bug",
@@ -3234,7 +3338,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T03:06:42Z",
       "closedAt": null,
-      "waitingHours": 272.68679583333335,
+      "waitingHours": 292.15463611111113,
       "comments": 11,
       "labels": [
         "kind:bug",
@@ -3290,7 +3394,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T03:01:07Z",
       "closedAt": null,
-      "waitingHours": 272.7798513888889,
+      "waitingHours": 292.24769166666664,
       "comments": 11,
       "labels": [
         "kind:bug",
@@ -3342,7 +3446,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T01:37:35Z",
       "closedAt": null,
-      "waitingHours": 274.1720736111111,
+      "waitingHours": 293.6399138888889,
       "comments": 6,
       "labels": [
         "kind:rfc",
@@ -3378,8 +3482,8 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T13:50:46Z",
       "closedAt": null,
-      "waitingHours": 285.95235138888887,
-      "comments": 40,
+      "waitingHours": 305.42019166666665,
+      "comments": 42,
       "labels": [
         "kind:rfc",
         "area:harness",
@@ -3489,7 +3593,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T11:02:19Z",
       "closedAt": null,
-      "waitingHours": 288.7598513888889,
+      "waitingHours": 308.22769166666666,
       "comments": 9,
       "labels": [
         "kind:bug",
@@ -3506,7 +3610,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T10:46:22Z",
       "closedAt": null,
-      "waitingHours": 289.0256847222222,
+      "waitingHours": 308.493525,
       "comments": 7,
       "labels": [
         "kind:rfc",
@@ -3578,7 +3682,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T09:15:03Z",
       "closedAt": null,
-      "waitingHours": 290.54762916666664,
+      "waitingHours": 310.0154694444444,
       "comments": 5,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/issues/1007"
@@ -3715,7 +3819,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T04:23:00Z",
       "closedAt": null,
-      "waitingHours": 295.41512916666665,
+      "waitingHours": 314.8829694444444,
       "comments": 7,
       "labels": [
         "kind:rfc",
@@ -3909,7 +4013,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T18:23:32Z",
       "closedAt": null,
-      "waitingHours": 305.4062402777778,
+      "waitingHours": 324.87408055555557,
       "comments": 8,
       "labels": [
         "kind:bug",
@@ -3960,7 +4064,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T17:40:00Z",
       "closedAt": null,
-      "waitingHours": 306.13179583333334,
+      "waitingHours": 325.5996361111111,
       "comments": 10,
       "labels": [
         "kind:bug",
@@ -4012,7 +4116,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T17:17:58Z",
       "closedAt": null,
-      "waitingHours": 306.49901805555555,
+      "waitingHours": 325.96685833333333,
       "comments": 5,
       "labels": [
         "kind:bug",
@@ -4048,7 +4152,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T17:09:28Z",
       "closedAt": null,
-      "waitingHours": 306.6406847222222,
+      "waitingHours": 326.108525,
       "comments": 7,
       "labels": [
         "kind:bug",
@@ -4083,7 +4187,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T15:25:21Z",
       "closedAt": null,
-      "waitingHours": 308.3759625,
+      "waitingHours": 327.8438027777778,
       "comments": 17,
       "labels": [
         "kind:rfc",
@@ -4100,7 +4204,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T12:07:23Z",
       "closedAt": null,
-      "waitingHours": 311.67540694444443,
+      "waitingHours": 331.1432472222222,
       "comments": 6,
       "labels": [
         "kind:task",
@@ -4190,7 +4294,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T03:25:25Z",
       "closedAt": null,
-      "waitingHours": 320.3748513888889,
+      "waitingHours": 339.84269166666667,
       "comments": 6,
       "labels": [
         "area:harness",
@@ -4208,7 +4312,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T02:46:39Z",
       "closedAt": null,
-      "waitingHours": 321.0209625,
+      "waitingHours": 340.4888027777778,
       "comments": 6,
       "labels": [
         "kind:acceptance",
@@ -4261,7 +4365,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-02T01:50:36Z",
       "closedAt": null,
-      "waitingHours": 321.95512916666667,
+      "waitingHours": 341.42296944444445,
       "comments": 10,
       "labels": [
         "kind:rfc",
@@ -4475,7 +4579,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T11:46:33Z",
       "closedAt": null,
-      "waitingHours": 360.02262916666666,
+      "waitingHours": 379.49046944444444,
       "comments": 13,
       "labels": [
         "kind:rfc",
@@ -4511,7 +4615,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T11:17:04Z",
       "closedAt": null,
-      "waitingHours": 360.51401805555554,
+      "waitingHours": 379.9818583333333,
       "comments": 8,
       "labels": [
         "kind:task",
@@ -4529,7 +4633,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T11:06:43Z",
       "closedAt": null,
-      "waitingHours": 360.68651805555555,
+      "waitingHours": 380.15435833333333,
       "comments": 7,
       "labels": [
         "kind:task",
@@ -4673,7 +4777,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-30T09:08:02Z",
       "closedAt": null,
-      "waitingHours": 362.6645736111111,
+      "waitingHours": 382.1324138888889,
       "comments": 33,
       "labels": [
         "kind:rfc",
@@ -4833,7 +4937,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-28T02:54:40Z",
       "closedAt": null,
-      "waitingHours": 416.8873513888889,
+      "waitingHours": 436.35519166666666,
       "comments": 4,
       "labels": [
         "kind:acceptance"
@@ -4866,7 +4970,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-27T09:49:12Z",
       "closedAt": null,
-      "waitingHours": 433.9784625,
+      "waitingHours": 453.44630277777776,
       "comments": 28,
       "labels": [
         "kind:acceptance"
@@ -5013,7 +5117,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-27T03:57:59Z",
       "closedAt": null,
-      "waitingHours": 439.8320736111111,
+      "waitingHours": 459.2999138888889,
       "comments": 4,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/InferRSI/issues/752"
@@ -5062,7 +5166,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-27T02:46:47Z",
       "closedAt": null,
-      "waitingHours": 441.0187402777778,
+      "waitingHours": 460.4865805555556,
       "comments": 12,
       "labels": [
         "kind:rfc",
@@ -5079,7 +5183,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-26T14:46:04Z",
       "closedAt": null,
-      "waitingHours": 453.03068472222225,
+      "waitingHours": 472.498525,
       "comments": 155,
       "labels": [
         "kind:acceptance",
@@ -5286,7 +5390,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-25T13:37:33Z",
       "closedAt": null,
-      "waitingHours": 478.17262916666664,
+      "waitingHours": 497.6404694444444,
       "comments": 8,
       "labels": [
         "kind:task",
@@ -5303,7 +5407,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-25T13:23:27Z",
       "closedAt": null,
-      "waitingHours": 478.40762916666665,
+      "waitingHours": 497.87546944444443,
       "comments": 14,
       "labels": [
         "kind:task",
@@ -5396,7 +5500,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-25T10:05:47Z",
       "closedAt": null,
-      "waitingHours": 481.70207361111113,
+      "waitingHours": 501.1699138888889,
       "comments": 15,
       "labels": [
         "kind:rfc",
@@ -5414,7 +5518,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-25T10:03:59Z",
       "closedAt": null,
-      "waitingHours": 481.7320736111111,
+      "waitingHours": 501.1999138888889,
       "comments": 23,
       "labels": [
         "kind:acceptance",
@@ -5540,7 +5644,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-25T05:08:45Z",
       "closedAt": null,
-      "waitingHours": 486.65262916666666,
+      "waitingHours": 506.12046944444444,
       "comments": 8,
       "labels": [
         "kind:acceptance",
@@ -5557,7 +5661,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-25T03:59:08Z",
       "closedAt": null,
-      "waitingHours": 487.8129069444444,
+      "waitingHours": 507.2807472222222,
       "comments": 5,
       "labels": [
         "kind:rfc",
@@ -5628,7 +5732,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-25T01:22:13Z",
       "closedAt": null,
-      "waitingHours": 490.4281847222222,
+      "waitingHours": 509.896025,
       "comments": 6,
       "labels": [
         "kind:task"
@@ -5960,7 +6064,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-24T02:46:13Z",
       "closedAt": null,
-      "waitingHours": 513.0281847222222,
+      "waitingHours": 532.496025,
       "comments": 248,
       "labels": [
         "kind:acceptance",
@@ -5994,7 +6098,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-23T08:01:18Z",
       "closedAt": null,
-      "waitingHours": 531.7767958333334,
+      "waitingHours": 551.2446361111112,
       "comments": 23,
       "labels": [
         "kind:task"
@@ -6343,7 +6447,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-21T06:09:16Z",
       "closedAt": null,
-      "waitingHours": 581.6440180555555,
+      "waitingHours": 601.1118583333333,
       "comments": 9,
       "labels": [
         "kind:tracking",
@@ -6483,7 +6587,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-19T09:07:32Z",
       "closedAt": null,
-      "waitingHours": 626.6729069444444,
+      "waitingHours": 646.1407472222222,
       "comments": 4,
       "labels": [
         "kind:task",
@@ -6552,7 +6656,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-19T02:56:22Z",
       "closedAt": null,
-      "waitingHours": 632.8590180555556,
+      "waitingHours": 652.3268583333333,
       "comments": 17,
       "labels": [
         "kind:task",
@@ -6587,7 +6691,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-18T14:42:20Z",
       "closedAt": null,
-      "waitingHours": 645.0929069444444,
+      "waitingHours": 664.5607472222222,
       "comments": 5,
       "labels": [
         "kind:acceptance",
@@ -6762,7 +6866,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-17T02:50:53Z",
       "closedAt": null,
-      "waitingHours": 680.9504069444445,
+      "waitingHours": 700.4182472222222,
       "comments": 33,
       "labels": [
         "kind:rfc",
@@ -6850,7 +6954,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-16T03:54:06Z",
       "closedAt": null,
-      "waitingHours": 703.8967958333334,
+      "waitingHours": 723.3646361111112,
       "comments": 25,
       "labels": [
         "kind:rfc",
@@ -7111,7 +7215,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-13T01:29:10Z",
       "closedAt": null,
-      "waitingHours": 778.3123513888889,
+      "waitingHours": 797.7801916666666,
       "comments": 11,
       "labels": [
         "kind:task",
@@ -7145,7 +7249,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-12T11:34:38Z",
       "closedAt": null,
-      "waitingHours": 792.2212402777777,
+      "waitingHours": 811.6890805555555,
       "comments": 4,
       "labels": [
         "kind:tracking",
@@ -7356,7 +7460,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-12T02:20:59Z",
       "closedAt": null,
-      "waitingHours": 801.4487402777778,
+      "waitingHours": 820.9165805555556,
       "comments": 3,
       "labels": [
         "kind:task",
@@ -7750,7 +7854,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-04T12:20:41Z",
       "closedAt": null,
-      "waitingHours": 983.4537402777778,
+      "waitingHours": 1002.9215805555556,
       "comments": 6,
       "labels": [
         "kind:task",
@@ -7821,7 +7925,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-04T06:18:40Z",
       "closedAt": null,
-      "waitingHours": 989.4873513888889,
+      "waitingHours": 1008.9551916666667,
       "comments": 4,
       "labels": [
         "kind:task",
@@ -7836,12 +7940,12 @@
       "title": "task: 支持每个优化迭代的知识库命中归因统计",
       "author": "jiangkuaixue123",
       "contributionType": "external",
-      "state": "open",
+      "state": "closed",
       "isPullRequest": false,
       "createdAt": "2026-11-04T06:18:37Z",
-      "closedAt": null,
-      "waitingHours": 989.4881847222222,
-      "comments": 26,
+      "closedAt": "2026-12-15T13:57:49Z",
+      "waitingHours": null,
+      "comments": 27,
       "labels": [
         "kind:task",
         "area:harness",
@@ -7878,7 +7982,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-03T14:49:10Z",
       "closedAt": null,
-      "waitingHours": 1004.9790180555556,
+      "waitingHours": 1024.4468583333332,
       "comments": 10,
       "labels": [
         "kind:task",
@@ -7896,7 +8000,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-03T14:49:08Z",
       "closedAt": null,
-      "waitingHours": 1004.9795736111112,
+      "waitingHours": 1024.4474138888888,
       "comments": 8,
       "labels": [
         "kind:task",
@@ -7973,7 +8077,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-03T09:41:03Z",
       "closedAt": null,
-      "waitingHours": 1010.1142958333334,
+      "waitingHours": 1029.5821361111111,
       "comments": 7,
       "labels": [
         "kind:task",
@@ -8029,7 +8133,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-02T08:23:36Z",
       "closedAt": null,
-      "waitingHours": 1035.4051291666667,
+      "waitingHours": 1054.8729694444444,
       "comments": 13,
       "labels": [
         "kind:tracking",
@@ -8173,7 +8277,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-01T01:56:59Z",
       "closedAt": null,
-      "waitingHours": 1065.8487402777778,
+      "waitingHours": 1085.3165805555554,
       "comments": 4,
       "labels": [
         "kind:rfc",
@@ -8381,7 +8485,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-29T07:50:06Z",
       "closedAt": null,
-      "waitingHours": 1131.9634625,
+      "waitingHours": 1151.4313027777778,
       "comments": 8,
       "labels": [
         "kind:task",
@@ -8547,7 +8651,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-28T10:49:34Z",
       "closedAt": null,
-      "waitingHours": 1152.972351388889,
+      "waitingHours": 1172.4401916666666,
       "comments": 4,
       "labels": [
         "kind:rfc",
@@ -8788,8 +8892,8 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T08:32:26Z",
       "closedAt": null,
-      "waitingHours": 1179.2579069444444,
-      "comments": 49,
+      "waitingHours": 1198.7257472222223,
+      "comments": 50,
       "labels": [
         "kind:task",
         "area:knowledge",
@@ -9211,7 +9315,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-22T12:34:08Z",
       "closedAt": null,
-      "waitingHours": 1295.2295736111112,
+      "waitingHours": 1314.6974138888888,
       "comments": 48,
       "labels": [
         "kind:tracking",
@@ -9279,7 +9383,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-21T17:25:47Z",
       "closedAt": null,
-      "waitingHours": 1314.3687402777778,
+      "waitingHours": 1333.8365805555557,
       "comments": 5,
       "labels": [
         "kind:acceptance",
@@ -9314,7 +9418,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-21T09:21:03Z",
       "closedAt": null,
-      "waitingHours": 1322.4476291666667,
+      "waitingHours": 1341.9154694444444,
       "comments": 48,
       "labels": [
         "kind:tracking",
@@ -9708,7 +9812,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-11T00:56:41Z",
       "closedAt": null,
-      "waitingHours": 1570.853740277778,
+      "waitingHours": 1590.3215805555556,
       "comments": 2,
       "labels": [
         "kind:acceptance",
