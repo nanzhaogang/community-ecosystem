@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-22T20:39:07.798Z",
+  "generatedAt": "2026-12-23T20:21:48.305Z",
   "repo": {
-    "stars": 244,
+    "stars": 245,
     "forks": 57,
     "watchers": 3,
-    "openIssuesAndPrs": 47
+    "openIssuesAndPrs": 40
   },
   "contributors": {
     "total": 44,
-    "activeLast30d": 20,
-    "newLast30d": 12,
+    "activeLast30d": 19,
+    "newLast30d": 10,
     "composition": {
       "internal": 20,
       "external": 24,
@@ -17,23 +17,23 @@
     }
   },
   "pulls": {
-    "total": 202,
-    "open": 28,
-    "merged": 106,
-    "closedUnmerged": 68,
+    "total": 203,
+    "open": 20,
+    "merged": 114,
+    "closedUnmerged": 69,
     "composition": {
       "internal": 119,
-      "external": 83,
+      "external": 84,
       "unknown": 0
     }
   },
   "issues": {
-    "total": 49,
-    "open": 19,
+    "total": 50,
+    "open": 20,
     "closed": 30,
     "composition": {
       "internal": 43,
-      "external": 6,
+      "external": 7,
       "unknown": 0
     },
     "longOpen": {
@@ -45,7 +45,7 @@
           "title": "[RFC]: Training support and verl/vime integration for looped-transformer inference optimization",
           "author": "bjf-frz",
           "createdAt": "2026-09-29T03:35:21Z",
-          "waitingHours": 2033.0629994444444,
+          "waitingHours": 2056.774251388889,
           "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/70"
         },
         {
@@ -53,7 +53,7 @@
           "title": "Ouro LoopCD preemption",
           "author": "prettygirlisnotme",
           "createdAt": "2026-10-05T01:18:29Z",
-          "waitingHours": 1891.3441105555555,
+          "waitingHours": 1915.0553625,
           "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/98"
         },
         {
@@ -61,7 +61,7 @@
           "title": "[RFC]: PD coordination and KV transfer contracts",
           "author": "YouHengfei",
           "createdAt": "2026-10-09T09:18:13Z",
-          "waitingHours": 1787.348555,
+          "waitingHours": 1811.0598069444445,
           "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/111"
         },
         {
@@ -69,7 +69,7 @@
           "title": "[RFC]: FlashLoop integration — token-sparse prefill, sparse decode attention, and KV residual quantization",
           "author": "bjf-frz",
           "createdAt": "2026-10-27T12:31:24Z",
-          "waitingHours": 1352.1288327777777,
+          "waitingHours": 1375.8400847222222,
           "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/156"
         }
       ]

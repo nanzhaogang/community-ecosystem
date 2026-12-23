@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-22T20:39:07.798Z",
+  "generatedAt": "2026-12-23T20:21:48.305Z",
   "items": [
+    {
+      "number": 301,
+      "title": "[RFC]: Consolidate Core/Worker/Model Architectural Boundaries on vllm-rlt-plugin2",
+      "author": "jiaran-king",
+      "contributionType": "external",
+      "state": "open",
+      "isPullRequest": false,
+      "createdAt": "2026-12-23T02:54:21Z",
+      "closedAt": null,
+      "waitingHours": 17.457584722222222,
+      "comments": 0,
+      "labels": [],
+      "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/301"
+    },
     {
       "number": 298,
       "title": "[Performance] Ouro-1.4B sparse decode on H20 — benchmark results and Plugin2 follow-up",
@@ -10,7 +24,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-22T09:30:37Z",
       "closedAt": null,
-      "waitingHours": 11.141888333333334,
+      "waitingHours": 34.853140277777776,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/298"
@@ -24,7 +38,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-22T02:35:00Z",
       "closedAt": null,
-      "waitingHours": 18.06883277777778,
+      "waitingHours": 41.78008472222222,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/297"
@@ -38,7 +52,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-17T08:14:52Z",
       "closedAt": null,
-      "waitingHours": 132.40438833333334,
+      "waitingHours": 156.11564027777777,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/287"
@@ -52,7 +66,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-17T06:49:16Z",
       "closedAt": null,
-      "waitingHours": 133.831055,
+      "waitingHours": 157.54230694444445,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/286"
@@ -66,7 +80,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-16T08:21:37Z",
       "closedAt": null,
-      "waitingHours": 156.29188833333333,
+      "waitingHours": 180.0031402777778,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/283"
@@ -80,7 +94,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T11:20:40Z",
       "closedAt": null,
-      "waitingHours": 177.30772166666668,
+      "waitingHours": 201.0189736111111,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/281"
@@ -94,7 +108,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-15T07:00:25Z",
       "closedAt": null,
-      "waitingHours": 181.64522166666666,
+      "waitingHours": 205.3564736111111,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/280"
@@ -108,7 +122,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-10T14:15:38Z",
       "closedAt": null,
-      "waitingHours": 294.39161055555553,
+      "waitingHours": 318.1028625,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/269"
@@ -122,7 +136,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-06T16:29:50Z",
       "closedAt": null,
-      "waitingHours": 388.1549438888889,
+      "waitingHours": 411.86619583333334,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/250"
@@ -136,7 +150,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T08:43:13Z",
       "closedAt": null,
-      "waitingHours": 443.93188833333335,
+      "waitingHours": 467.6431402777778,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/240"
@@ -150,7 +164,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T03:47:58Z",
       "closedAt": null,
-      "waitingHours": 448.85272166666664,
+      "waitingHours": 472.5639736111111,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/239"
@@ -164,7 +178,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T03:13:46Z",
       "closedAt": null,
-      "waitingHours": 449.4227216666667,
+      "waitingHours": 473.1339736111111,
       "comments": 30,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/238"
@@ -178,7 +192,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-04T01:46:10Z",
       "closedAt": null,
-      "waitingHours": 450.88272166666667,
+      "waitingHours": 474.5939736111111,
       "comments": 31,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/236"
@@ -192,7 +206,7 @@
       "isPullRequest": false,
       "createdAt": "2026-12-03T05:26:10Z",
       "closedAt": null,
-      "waitingHours": 471.216055,
+      "waitingHours": 494.92730694444447,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/232"
@@ -220,7 +234,7 @@
       "isPullRequest": false,
       "createdAt": "2026-11-25T09:56:31Z",
       "closedAt": null,
-      "waitingHours": 658.7102216666667,
+      "waitingHours": 682.4214736111111,
       "comments": 2,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/218"
@@ -354,7 +368,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-27T12:31:24Z",
       "closedAt": null,
-      "waitingHours": 1352.1288327777777,
+      "waitingHours": 1375.8400847222222,
       "comments": 33,
       "labels": [
         "RFC"
@@ -400,7 +414,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-09T09:18:13Z",
       "closedAt": null,
-      "waitingHours": 1787.348555,
+      "waitingHours": 1811.0598069444445,
       "comments": 7,
       "labels": [
         "RFC"
@@ -416,7 +430,7 @@
       "isPullRequest": false,
       "createdAt": "2026-10-05T01:18:29Z",
       "closedAt": null,
-      "waitingHours": 1891.3441105555555,
+      "waitingHours": 1915.0553625,
       "comments": 1,
       "labels": [],
       "url": "https://github.com/InferMatrixLab/vllm-rlt/issues/98"
@@ -478,7 +492,7 @@
       "isPullRequest": false,
       "createdAt": "2026-09-29T03:35:21Z",
       "closedAt": null,
-      "waitingHours": 2033.0629994444444,
+      "waitingHours": 2056.774251388889,
       "comments": 21,
       "labels": [
         "RFC"
