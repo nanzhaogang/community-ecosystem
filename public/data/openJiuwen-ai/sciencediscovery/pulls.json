@@ -1,6 +1,432 @@
 {
-  "generatedAt": "2026-12-23T20:21:48.305Z",
+  "generatedAt": "2026-12-24T20:25:26.120Z",
   "items": [
+    {
+      "number": 2837,
+      "title": "fix(desktop): accept truthful degraded bioRxiv disclosures",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-24T12:29:38Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 7.930033333333333,
+      "comments": 32,
+      "labels": [
+        "release:internal",
+        "needs-human"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2837"
+    },
+    {
+      "number": 2836,
+      "title": "fix(e2e): accept Chinese bioRxiv outage disclosures and non-Methods limitation notes",
+      "author": "zhaochen39",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T12:28:18Z",
+      "mergedAt": "2026-12-24T14:46:24Z",
+      "closedAt": "2026-12-24T14:46:24Z",
+      "waitingHours": null,
+      "comments": 4,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2836"
+    },
+    {
+      "number": 2833,
+      "title": "feat(desktop): open feedback compose/history from a fused info menu",
+      "author": "nanzhaogang",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T11:58:16Z",
+      "mergedAt": "2026-12-24T13:21:04Z",
+      "closedAt": "2026-12-24T13:21:04Z",
+      "waitingHours": null,
+      "comments": 3,
+      "labels": [
+        "feature",
+        "bot-reviewed",
+        "UI",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2833"
+    },
+    {
+      "number": 2832,
+      "title": "fix(api): settle review-feedback delivery before a failed run ends",
+      "author": "zhaochen39",
+      "contributionType": "external",
+      "state": "closed",
+      "isDraft": false,
+      "createdAt": "2026-12-24T10:21:28Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-24T10:39:28Z",
+      "waitingHours": null,
+      "comments": 5,
+      "labels": [
+        "bug",
+        "release:fix",
+        "bot-reviewed",
+        "priority:P2",
+        "source:nightly",
+        "area:api"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2832"
+    },
+    {
+      "number": 2831,
+      "title": "Fix research session recovery and verify bioRxiv outages in Nightly",
+      "author": "moShangLouTou",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T10:02:42Z",
+      "mergedAt": "2026-12-24T10:52:04Z",
+      "closedAt": "2026-12-24T10:52:04Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "priority:P2",
+        "area:desktop",
+        "area:api"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2831"
+    },
+    {
+      "number": 2829,
+      "title": "fix(api): finalize live review feedback before failed run status",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T09:56:39Z",
+      "mergedAt": "2026-12-24T10:34:23Z",
+      "closedAt": "2026-12-24T10:34:23Z",
+      "waitingHours": null,
+      "comments": 2,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2829"
+    },
+    {
+      "number": 2828,
+      "title": "feat(sessions): move a Session between projects and out of 会话",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T09:51:41Z",
+      "mergedAt": "2026-12-24T13:41:34Z",
+      "closedAt": "2026-12-24T13:41:34Z",
+      "waitingHours": null,
+      "comments": 5,
+      "labels": [
+        "feature",
+        "release:feature",
+        "bot-reviewed",
+        "UI",
+        "area:desktop",
+        "area:api",
+        "area:memory"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2828"
+    },
+    {
+      "number": 2825,
+      "title": "fix(desktop): let the rail's Sessions and Settings entries restore their folded columns",
+      "author": "ink999107",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T09:37:41Z",
+      "mergedAt": "2026-12-24T13:41:34Z",
+      "closedAt": "2026-12-24T13:41:34Z",
+      "waitingHours": null,
+      "comments": 5,
+      "labels": [
+        "bug",
+        "release:fix",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2825"
+    },
+    {
+      "number": 2823,
+      "title": "feat(sandbox): mount composer local context read-only for the Session",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-24T09:10:02Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 11.2567,
+      "comments": 2,
+      "labels": [
+        "feature",
+        "release:feature",
+        "bot-reviewed",
+        "priority:P1",
+        "area:desktop",
+        "area:api",
+        "area:runner"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2823"
+    },
+    {
+      "number": 2821,
+      "title": "test(api): select loop-guard ST receipts by tool call id",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T07:47:27Z",
+      "mergedAt": "2026-12-24T08:26:04Z",
+      "closedAt": "2026-12-24T08:26:04Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "release:internal"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2821"
+    },
+    {
+      "number": 2818,
+      "title": "fix(evolve): allow the built-in runner for local-only NPU sessions",
+      "author": "wyhohyw",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T06:53:50Z",
+      "mergedAt": "2026-12-24T08:25:48Z",
+      "closedAt": "2026-12-24T08:25:48Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "release:fix",
+        "bot-reviewed",
+        "area:api"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2818"
+    },
+    {
+      "number": 2815,
+      "title": "Restore bundled workflow profiles and persist run workflow diagnostics",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T03:37:26Z",
+      "mergedAt": "2026-12-24T07:12:56Z",
+      "closedAt": "2026-12-24T07:12:56Z",
+      "waitingHours": null,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "priority:P2",
+        "area:api"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2815"
+    },
+    {
+      "number": 2814,
+      "title": "fix(e2e): retry transient model catalog readiness timeouts in Windows L5",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T03:10:58Z",
+      "mergedAt": "2026-12-24T03:58:49Z",
+      "closedAt": "2026-12-24T03:58:49Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2814"
+    },
+    {
+      "number": 2812,
+      "title": "test(e2e): temporarily disable unstable Windows BiomniBench da-13-3",
+      "author": "zhaochen39",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T02:50:30Z",
+      "mergedAt": "2026-12-24T06:23:44Z",
+      "closedAt": "2026-12-24T06:23:44Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "needs-human",
+        "bot-reviewed",
+        "priority:P2",
+        "area:desktop",
+        "area:ci"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2812"
+    },
+    {
+      "number": 2811,
+      "title": "feat(mcp,runner,api): add governed sandbox Programmatic Tool Calling (PTC) bridge",
+      "author": "moShangLouTou",
+      "contributionType": "external",
+      "state": "open",
+      "isDraft": false,
+      "createdAt": "2026-12-24T02:42:01Z",
+      "mergedAt": null,
+      "closedAt": null,
+      "waitingHours": 17.723644444444446,
+      "comments": 5,
+      "labels": [
+        "feature",
+        "needs-human",
+        "bot-reviewed",
+        "UI",
+        "priority:P2",
+        "area:desktop",
+        "area:api",
+        "area:runner",
+        "area:mcp",
+        "area:provenance",
+        "area:memory"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2811"
+    },
+    {
+      "number": 2810,
+      "title": "fix(api): deliver live reviewer feedback and record delivery decisions",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T02:03:24Z",
+      "mergedAt": "2026-12-24T06:52:16Z",
+      "closedAt": "2026-12-24T06:52:16Z",
+      "waitingHours": null,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "priority:P2",
+        "area:api"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2810"
+    },
+    {
+      "number": 2809,
+      "title": "fix(workspace): add artifact loading state and avoid N*M version fan-out",
+      "author": "moShangLouTou",
+      "contributionType": "external",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T01:58:42Z",
+      "mergedAt": "2026-12-24T06:15:04Z",
+      "closedAt": "2026-12-24T06:15:04Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "release:fix",
+        "bot-reviewed",
+        "performance",
+        "priority:P2",
+        "area:desktop",
+        "area:api"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2809"
+    },
+    {
+      "number": 2808,
+      "title": "fix: optional claim cite maps and keep report reference reservations",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T01:23:20Z",
+      "mergedAt": "2026-12-24T06:52:16Z",
+      "closedAt": "2026-12-24T06:52:16Z",
+      "waitingHours": null,
+      "comments": 4,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "priority:P2",
+        "area:api",
+        "area:memory"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2808"
+    },
+    {
+      "number": 2807,
+      "title": "fix(api): fail closed on structured report citations",
+      "author": "yuanzhou75",
+      "contributionType": "internal",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T01:14:12Z",
+      "mergedAt": "2026-12-24T06:51:39Z",
+      "closedAt": "2026-12-24T06:51:39Z",
+      "waitingHours": null,
+      "comments": 14,
+      "labels": [
+        "bug",
+        "bot-reviewed",
+        "priority:P2",
+        "area:api"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2807"
+    },
+    {
+      "number": 2802,
+      "title": "fix(e2e): recover missing declared artifacts with evidence-bounded repair",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T00:34:27Z",
+      "mergedAt": "2026-12-24T01:18:06Z",
+      "closedAt": "2026-12-24T01:18:06Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "release:fix"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2802"
+    },
+    {
+      "number": 2801,
+      "title": "fix(e2e): gate Windows L5 J5 on Runner Shell readiness and cancel pending blocks",
+      "author": "sciencediscovery-bot[bot]",
+      "contributionType": "unknown",
+      "state": "merged",
+      "isDraft": false,
+      "createdAt": "2026-12-24T00:29:55Z",
+      "mergedAt": "2026-12-24T01:39:23Z",
+      "closedAt": "2026-12-24T01:39:23Z",
+      "waitingHours": null,
+      "comments": 1,
+      "labels": [
+        "release:internal"
+      ],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2801"
+    },
     {
       "number": 2798,
       "title": "test(api): isolate research tool plans from background wakes",
@@ -12,7 +438,7 @@
       "mergedAt": "2026-12-23T17:19:17Z",
       "closedAt": "2026-12-23T17:19:17Z",
       "waitingHours": null,
-      "comments": 1,
+      "comments": 2,
       "labels": [
         "bot-reviewed",
         "priority:P2",
@@ -69,7 +495,7 @@
       "mergedAt": "2026-12-23T16:30:04Z",
       "closedAt": "2026-12-23T16:30:04Z",
       "waitingHours": null,
-      "comments": 1,
+      "comments": 2,
       "labels": [
         "bot-reviewed"
       ],
@@ -128,7 +554,7 @@
       "mergedAt": "2026-12-23T14:55:49Z",
       "closedAt": "2026-12-23T14:55:49Z",
       "waitingHours": null,
-      "comments": 2,
+      "comments": 3,
       "labels": [
         "release:internal",
         "bot-reviewed",
@@ -225,14 +651,17 @@
       "author": "ink999107",
       "contributionType": "internal",
       "state": "open",
-      "isDraft": true,
+      "isDraft": false,
       "createdAt": "2026-12-23T09:42:54Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 10.648418055555556,
-      "comments": 0,
+      "waitingHours": 34.70892222222222,
+      "comments": 8,
       "labels": [
-        "release:feature"
+        "release:feature",
+        "bot-reviewed",
+        "area:desktop",
+        "area:api"
       ],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2783"
     },
@@ -241,12 +670,12 @@
       "title": "fix(hyperbot): default native tool iterations to unlimited",
       "author": "moShangLouTou",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-23T08:50:39Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 11.51925138888889,
+      "mergedAt": "2026-12-24T01:47:07Z",
+      "closedAt": "2026-12-24T01:47:07Z",
+      "waitingHours": null,
       "comments": 2,
       "labels": [
         "bug",
@@ -377,7 +806,7 @@
       "createdAt": "2026-12-23T05:03:57Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 15.297584722222222,
+      "waitingHours": 39.35808888888889,
       "comments": 4,
       "labels": [
         "feature",
@@ -595,7 +1024,7 @@
       "createdAt": "2026-12-22T13:23:33Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 30.970918055555554,
+      "waitingHours": 55.031422222222226,
       "comments": 0,
       "labels": [
         "release:fix"
@@ -712,7 +1141,7 @@
       "createdAt": "2026-12-22T11:30:56Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 32.8478625,
+      "waitingHours": 56.908366666666666,
       "comments": 5,
       "labels": [
         "bot-reviewed",
@@ -775,8 +1204,8 @@
       "createdAt": "2026-12-22T08:18:57Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 36.047584722222226,
-      "comments": 19,
+      "waitingHours": 60.10808888888889,
+      "comments": 22,
       "labels": [
         "needs-human",
         "bot-reviewed",
@@ -1003,12 +1432,12 @@
       "title": "fix: land nightly triage remedies for bridge duplicates, evaluator startup, clone retries and citations",
       "author": "Highlehabao",
       "contributionType": "external",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-22T06:34:56Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 37.781195833333335,
+      "mergedAt": "2026-12-24T01:39:23Z",
+      "closedAt": "2026-12-24T01:39:23Z",
+      "waitingHours": null,
       "comments": 6,
       "labels": [
         "bug",
@@ -1211,12 +1640,12 @@
       "title": "Use Hyperbot by default in Docker Compose",
       "author": "Birfy",
       "contributionType": "internal",
-      "state": "open",
+      "state": "merged",
       "isDraft": false,
       "createdAt": "2026-12-22T03:14:38Z",
-      "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 41.119529166666666,
+      "mergedAt": "2026-12-24T08:27:40Z",
+      "closedAt": "2026-12-24T08:27:40Z",
+      "waitingHours": null,
       "comments": 4,
       "labels": [
         "feature",
@@ -1309,12 +1738,12 @@
       "title": "fix(swarm): verify and preserve live MCP tool catalogs",
       "author": "zhaochen39",
       "contributionType": "external",
-      "state": "open",
+      "state": "closed",
       "isDraft": false,
       "createdAt": "2026-12-22T02:18:30Z",
       "mergedAt": null,
-      "closedAt": null,
-      "waitingHours": 42.05508472222222,
+      "closedAt": "2026-12-24T01:38:30Z",
+      "waitingHours": null,
       "comments": 4,
       "labels": [
         "bug",
@@ -1424,7 +1853,7 @@
       "createdAt": "2026-12-21T13:39:56Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 54.6978625,
+      "waitingHours": 78.75836666666666,
       "comments": 1,
       "labels": [
         "bug",
@@ -1651,7 +2080,7 @@
       "createdAt": "2026-12-21T08:22:37Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 59.98647361111111,
+      "waitingHours": 84.04697777777778,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2683"
@@ -1666,7 +2095,7 @@
       "createdAt": "2026-12-21T08:22:34Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 59.98730694444444,
+      "waitingHours": 84.04781111111112,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2682"
@@ -1681,7 +2110,7 @@
       "createdAt": "2026-12-21T08:22:31Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 59.98814027777778,
+      "waitingHours": 84.04864444444445,
       "comments": 0,
       "labels": [],
       "url": "https://github.com/openJiuwen-ai/sciencediscovery/pull/2681"
@@ -1696,8 +2125,8 @@
       "createdAt": "2026-12-21T08:22:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 59.98925138888889,
-      "comments": 1,
+      "waitingHours": 84.04975555555555,
+      "comments": 4,
       "labels": [
         "release:internal",
         "needs-human",
@@ -1789,7 +2218,7 @@
       "createdAt": "2026-12-21T07:22:25Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 60.989806944444446,
+      "waitingHours": 85.05031111111111,
       "comments": 2,
       "labels": [
         "release:fix",
@@ -2059,7 +2488,7 @@
       "createdAt": "2026-12-19T07:51:42Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 108.50175138888889,
+      "waitingHours": 132.56225555555557,
       "comments": 4,
       "labels": [
         "release:internal",
@@ -2311,7 +2740,7 @@
       "createdAt": "2026-12-18T02:11:43Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 138.16814027777778,
+      "waitingHours": 162.22864444444446,
       "comments": 4,
       "labels": [
         "release:fix"
@@ -2534,7 +2963,7 @@
       "createdAt": "2026-12-17T07:08:43Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 157.2181402777778,
+      "waitingHours": 181.27864444444444,
       "comments": 1,
       "labels": [
         "bug",
@@ -3066,7 +3495,7 @@
       "createdAt": "2026-12-15T13:31:22Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 198.84064027777777,
+      "waitingHours": 222.90114444444444,
       "comments": 3,
       "labels": [
         "documentation",
@@ -3508,8 +3937,8 @@
       "createdAt": "2026-12-14T12:21:51Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 223.9992513888889,
-      "comments": 7,
+      "waitingHours": 248.05975555555557,
+      "comments": 8,
       "labels": [
         "feature",
         "bot-reviewed",
@@ -3551,7 +3980,7 @@
       "createdAt": "2026-12-14T12:16:16Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 224.09230694444443,
+      "waitingHours": 248.1528111111111,
       "comments": 6,
       "labels": [
         "feature",
@@ -3927,7 +4356,7 @@
       "createdAt": "2026-12-13T14:34:11Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 245.79369583333335,
+      "waitingHours": 269.8542,
       "comments": 2,
       "labels": [
         "release:fix",
@@ -4339,7 +4768,7 @@
       "createdAt": "2026-12-12T08:34:52Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 275.78230694444443,
+      "waitingHours": 299.84281111111113,
       "comments": 2,
       "labels": [
         "release:internal",
@@ -4663,7 +5092,7 @@
       "createdAt": "2026-12-11T10:13:23Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 298.1403625,
+      "waitingHours": 322.2008666666667,
       "comments": 0,
       "labels": [
         "release:fix",
@@ -4682,7 +5111,7 @@
       "createdAt": "2026-12-11T10:13:12Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 298.14341805555557,
+      "waitingHours": 322.2039222222222,
       "comments": 0,
       "labels": [
         "release:fix",
@@ -4939,7 +5368,7 @@
       "createdAt": "2026-12-11T05:19:57Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 303.03091805555556,
+      "waitingHours": 327.0914222222222,
       "comments": 4,
       "labels": [
         "release:internal",
@@ -5118,7 +5547,7 @@
       "createdAt": "2026-12-11T02:24:42Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 305.9517513888889,
+      "waitingHours": 330.01225555555556,
       "comments": 6,
       "labels": [
         "bug",
@@ -6282,7 +6711,7 @@
       "createdAt": "2026-12-09T13:41:41Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 342.66869583333335,
+      "waitingHours": 366.7292,
       "comments": 3,
       "labels": [
         "release:docs",
@@ -6497,7 +6926,7 @@
       "createdAt": "2026-12-09T08:49:50Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 347.5328625,
+      "waitingHours": 371.59336666666667,
       "comments": 9,
       "labels": [
         "release:internal",
@@ -7583,7 +8012,7 @@
       "createdAt": "2026-12-08T09:28:47Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 370.8836958333333,
+      "waitingHours": 394.9442,
       "comments": 3,
       "labels": [
         "feature",
@@ -7982,7 +8411,7 @@
       "createdAt": "2026-12-08T06:24:25Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 373.9564736111111,
+      "waitingHours": 398.01697777777775,
       "comments": 4,
       "labels": [
         "release:fix",
@@ -8048,7 +8477,7 @@
       "createdAt": "2026-12-08T06:02:46Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 374.31730694444445,
+      "waitingHours": 398.3778111111111,
       "comments": 4,
       "labels": [
         "release:fix",
@@ -8136,7 +8565,7 @@
       "createdAt": "2026-12-08T05:33:16Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 374.8089736111111,
+      "waitingHours": 398.8694777777778,
       "comments": 4,
       "labels": [
         "release:feature",
@@ -8155,7 +8584,7 @@
       "createdAt": "2026-12-08T05:28:59Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 374.8803625,
+      "waitingHours": 398.9408666666667,
       "comments": 8,
       "labels": [
         "release:fix",
@@ -9104,7 +9533,7 @@
       "createdAt": "2026-12-07T05:05:13Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 399.2764736111111,
+      "waitingHours": 423.3369777777778,
       "comments": 0,
       "labels": [
         "release:feature",
@@ -9123,7 +9552,7 @@
       "createdAt": "2026-12-07T05:05:10Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 399.27730694444443,
+      "waitingHours": 423.33781111111114,
       "comments": 4,
       "labels": [
         "feature",
@@ -9144,7 +9573,7 @@
       "createdAt": "2026-12-07T05:05:07Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 399.27814027777777,
+      "waitingHours": 423.33864444444447,
       "comments": 3,
       "labels": [
         "feature",
@@ -9165,7 +9594,7 @@
       "createdAt": "2026-12-07T05:04:30Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 399.28841805555555,
+      "waitingHours": 423.3489222222222,
       "comments": 1,
       "labels": [
         "release:internal",
@@ -9184,7 +9613,7 @@
       "createdAt": "2026-12-07T05:04:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 399.2892513888889,
+      "waitingHours": 423.34975555555553,
       "comments": 3,
       "labels": [
         "feature",
@@ -10030,7 +10459,7 @@
       "createdAt": "2026-12-04T01:58:11Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 474.3936958333333,
+      "waitingHours": 498.4542,
       "comments": 5,
       "labels": [
         "release:internal",
@@ -10606,7 +11035,7 @@
       "createdAt": "2026-12-02T15:59:52Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 508.3656402777778,
+      "waitingHours": 532.4261444444444,
       "comments": 3,
       "labels": [
         "release:fix",
@@ -10626,7 +11055,7 @@
       "createdAt": "2026-12-02T15:59:48Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 508.3667513888889,
+      "waitingHours": 532.4272555555556,
       "comments": 3,
       "labels": [
         "release:fix",
@@ -10646,7 +11075,7 @@
       "createdAt": "2026-12-02T15:28:32Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 508.8878625,
+      "waitingHours": 532.9483666666666,
       "comments": 4,
       "labels": [
         "release:fix",
@@ -10761,7 +11190,7 @@
       "createdAt": "2026-12-02T15:16:34Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 509.08730694444444,
+      "waitingHours": 533.1478111111111,
       "comments": 4,
       "labels": [
         "release:fix",
@@ -10934,7 +11363,7 @@
       "createdAt": "2026-12-02T08:09:14Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 516.2095291666667,
+      "waitingHours": 540.2700333333333,
       "comments": 25,
       "labels": [
         "feature",
@@ -14293,7 +14722,7 @@
       "createdAt": "2026-11-26T10:25:38Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 657.9361958333334,
+      "waitingHours": 681.9967,
       "comments": 3,
       "labels": [
         "release:fix",
@@ -16582,7 +17011,7 @@
       "createdAt": "2026-11-18T21:03:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 839.3059180555556,
+      "waitingHours": 863.3664222222222,
       "comments": 6,
       "labels": [
         "bug",
@@ -17768,7 +18197,7 @@
       "createdAt": "2026-11-12T07:37:43Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 996.7348069444445,
+      "waitingHours": 1020.7953111111111,
       "comments": 5,
       "labels": [
         "release:internal",
@@ -19678,7 +20107,7 @@
       "createdAt": "2026-11-06T13:27:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1134.9059180555555,
+      "waitingHours": 1158.9664222222223,
       "comments": 1,
       "labels": [
         "feature",
@@ -20833,7 +21262,7 @@
       "createdAt": "2026-11-04T02:33:34Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1193.8039736111111,
+      "waitingHours": 1217.8644777777777,
       "comments": 15,
       "labels": [
         "feature",
@@ -22062,7 +22491,7 @@
       "createdAt": "2026-11-02T08:53:22Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1235.4739736111112,
+      "waitingHours": 1259.5344777777777,
       "comments": 4,
       "labels": [
         "feature",
@@ -22348,7 +22777,7 @@
       "createdAt": "2026-10-29T23:30:24Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1316.8567513888888,
+      "waitingHours": 1340.9172555555556,
       "comments": 1,
       "labels": [
         "release:feature",
@@ -23679,7 +24108,7 @@
       "createdAt": "2026-10-25T13:23:00Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1422.9800847222223,
+      "waitingHours": 1447.0405888888888,
       "comments": 5,
       "labels": [
         "release:feature",
@@ -24505,7 +24934,7 @@
       "createdAt": "2026-10-22T05:33:40Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 1502.8023069444444,
+      "waitingHours": 1526.8628111111111,
       "comments": 7,
       "labels": [
         "release:internal",
@@ -27105,7 +27534,7 @@
       "createdAt": "2026-09-25T13:04:27Z",
       "mergedAt": null,
       "closedAt": null,
-      "waitingHours": 2143.2892513888887,
+      "waitingHours": 2167.3497555555555,
       "comments": 6,
       "labels": [
         "release:feature"
